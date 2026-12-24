@@ -157,6 +157,12 @@ if (CMAKE_SYSTEM_NAME STREQUAL "iOS")
     list(FILTER Source_Files__Graphic EXCLUDE REGEX "graphic/Fast3D/backends/gfx_opengl*")
 endif()
 
+if (USE_SOFTRAST)
+    list(FILTER Source_Files__Graphic EXCLUDE REGEX "graphic/Fast3D/backends/gfx_(opengl|sdl2)")
+    # Interpolated values of pixels outside of a triangle wrap around, they are masked afterwards
+    set_source_files_properties(graphic/Fast3D/backends/gfx_soft.cpp ${CMAKE_CURRENT_SOURCE_DIR}/graphic/Fast3D/backends/gfx_soft.cpp PROPERTIES COMPILE_OPTIONS "-fwrapv")
+endif()
+
 source_group("graphic" FILES ${Source_Files__Graphic})
 source_group("graphic_debug" FILES ${Source_Files__Graphic_Debug})
 target_sources(libultraship PRIVATE ${Source_Files__Graphic})
@@ -280,7 +286,7 @@ if (CMAKE_SYSTEM_NAME STREQUAL "iOS")
     endif()
 else()
     target_compile_definitions(libultraship PRIVATE
-        ENABLE_OPENGL
+        $<$<NOT:$<BOOL:${USE_SOFTRAST}>>:ENABLE_OPENGL>
         $<$<CONFIG:Debug>:_DEBUG>
         $<$<NOT:$<CONFIG:Debug>>:NDEBUG>
         $<$<CONFIG:Debug>:SPDLOG_ACTIVE_LEVEL=0>

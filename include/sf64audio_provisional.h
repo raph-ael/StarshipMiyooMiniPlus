@@ -852,7 +852,7 @@ typedef struct {
 } AudioTableBase;
 
 typedef struct {
-    /* 0x00 */ uintptr_t romAddr;
+    /* 0x00 */ u64 romAddr; // @port: 64 bit resource hash, also on 32 bit systems
     /* 0x04 */ u32 size;
     /* 0x08 */ s8 medium;
     /* 0x09 */ s8 cachePolicy;

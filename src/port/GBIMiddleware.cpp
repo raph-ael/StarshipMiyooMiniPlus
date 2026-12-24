@@ -36,6 +36,25 @@ extern "C" void gSPVertex(Gfx* pkt, uintptr_t v, int n, int v0) {
     __gSPVertex(pkt, v, n, v0);
 }
 
+#ifdef USE_SOFTRAST
+#include <vector>
+static std::vector<uintptr_t> sPendingInvalidations;
+
+// If the display list of a frame is never executed, its texture invalidations still have to happen.
+extern "C" void SoftDropTextureInvalidations(bool apply) {
+    if (apply) {
+        for (uintptr_t addr : sPendingInvalidations) {
+            if (addr == 0) {
+                gfx_texture_cache_clear();
+            } else {
+                GameEngine_GetInterpreter()->TextureCacheDelete((const uint8_t*) addr);
+            }
+        }
+    }
+    sPendingInvalidations.clear();
+}
+#endif
+
 extern "C" void gSPInvalidateTexCache(Gfx* pkt, uintptr_t texAddr) {
     char* imgData = (char*)texAddr;
 
@@ -48,5 +67,8 @@ extern "C" void gSPInvalidateTexCache(Gfx* pkt, uintptr_t texAddr) {
             texAddr = (uintptr_t) res->GetRawPointer();
         }
     }
+#ifdef USE_SOFTRAST
+    sPendingInvalidations.push_back(texAddr);
+#endif
    __gSPInvalidateTexCache(pkt, texAddr);
 }

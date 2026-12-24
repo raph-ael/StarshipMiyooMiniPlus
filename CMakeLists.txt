@@ -122,8 +122,26 @@ add_compile_definitions(
     GBI_FLOATS=1
 )
 
+option(USE_SOFTRAST "Render in software, without GPU, GUI and asset extraction" OFF)
+option(MIYOO "Build for the Miyoo Mini Plus" OFF)
+if (USE_SOFTRAST)
+    add_compile_definitions(USE_SOFTRAST=1 EXCLUDE_MPQ_SUPPORT)
+    set(EXCLUDE_MPQ_SUPPORT TRUE CACHE BOOL "" FORCE)
+    set(CMAKE_C_FLAGS_RELEASE "-O3 -DNDEBUG -fno-math-errno")
+    set(CMAKE_CXX_FLAGS_RELEASE "-O3 -DNDEBUG -fno-math-errno")
+    if (SOFT_PROFILE)
+        add_compile_definitions(SOFT_PROFILE)
+    endif()
+    if (MIYOO)
+        add_compile_definitions(MIYOO=1)
+        add_compile_options(-fsigned-char) # like on x86
+    else()
+        add_compile_options(-mssse3)
+    endif()
+endif()
+
 # Find necessary libraries
-if (UNIX AND NOT APPLE)
+if (UNIX AND NOT APPLE AND NOT USE_SOFTRAST)
 find_package(OpenGL REQUIRED)
 endif()
 
@@ -173,6 +191,9 @@ list(FILTER ALL_FILES EXCLUDE REGEX "src/overlays/ovl_ending/fox_end2_data.c")
 list(FILTER ALL_FILES EXCLUDE REGEX "src/sys/sys_timer.c")
 list(FILTER ALL_FILES EXCLUDE REGEX "src/sys/sys_fault.c")
 list(FILTER ALL_FILES EXCLUDE REGEX "src/mods/object_ram.c")
+if (USE_SOFTRAST)
+    list(FILTER ALL_FILES EXCLUDE REGEX "src/port/extractor/.*")
+endif()
 
 if (CMAKE_SYSTEM_NAME STREQUAL "iOS")
     set(IOS_DIR ${CMAKE_CURRENT_SOURCE_DIR}/libultraship/ios)
@@ -279,7 +300,11 @@ include_directories(
   ${dr_libs_SOURCE_DIR}
 )
 
-add_subdirectory(libultraship ${CMAKE_CURRENT_SOURCE_DIR}/libultraship)
+if (USE_SOFTRAST)
+    add_subdirectory(libultraship) # keep host and device builds apart
+else()
+    add_subdirectory(libultraship ${CMAKE_CURRENT_SOURCE_DIR}/libultraship)
+endif()
 add_dependencies(${PROJECT_NAME} libultraship)
 target_link_libraries(${PROJECT_NAME} PRIVATE libultraship)
 
@@ -392,8 +417,12 @@ option(BUILD_STORMLIB "Build with StormLib support" OFF)
 option(BUILD_SM64 "Build with Super Mario 64 support" OFF)
 option(BUILD_MK64 "Build with Mario Kart 64 support" OFF)
 option(BUILD_FZERO "Build with F-Zero X support" OFF)
+if (USE_SOFTRAST)
+target_link_libraries(${PROJECT_NAME} PRIVATE "${ADDITIONAL_LIBRARY_DEPENDENCIES}")
+else()
 add_subdirectory(tools/Torch)
 target_link_libraries(${PROJECT_NAME} PRIVATE torch "${ADDITIONAL_LIBRARY_DEPENDENCIES}")
+endif()
 
 if(CMAKE_SYSTEM_NAME MATCHES "NintendoSwitch")
 
@@ -606,7 +635,7 @@ if (CMAKE_CXX_COMPILER_ID MATCHES "GNU|Clang|AppleClang")
   endif()
 endif()
 
-if(NOT CMAKE_SYSTEM_NAME STREQUAL "NintendoSwitch")
+if(NOT CMAKE_SYSTEM_NAME STREQUAL "NintendoSwitch" AND NOT USE_SOFTRAST)
 include(ExternalProject)
 ExternalProject_Add(TorchExternal
 	PREFIX TorchExternal
@@ -673,5 +702,8 @@ elseif(CMAKE_SYSTEM_NAME MATCHES "Darwin")
     set(CPACK_GENERATOR "Bundle")
 endif()
 
+if (USE_SOFTRAST)
+    return()
+endif()
 set(CPACK_PROJECT_CONFIG_FILE ${CMAKE_SOURCE_DIR}/cmake/configure-packaging.cmake)
 include(cmake/packaging.cmake)

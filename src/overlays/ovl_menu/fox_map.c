@@ -1,3 +1,6 @@
+#ifdef USE_SOFTRAST
+#include <stdlib.h>
+#endif
 /*
  * File: fox_map.c
  * System: Map
@@ -4185,6 +4188,12 @@ void Map_CurrentLevel_Setup(void) {
         default:
             break;
     }
+#ifdef USE_SOFTRAST
+    // For tests: start a certain level
+    if (getenv("SOFT_LEVEL") != NULL) {
+        gCurrentLevel = atoi(getenv("SOFT_LEVEL"));
+    }
+#endif
 }
 
 PlanetId Map_GetPlanetId(LevelId level) {

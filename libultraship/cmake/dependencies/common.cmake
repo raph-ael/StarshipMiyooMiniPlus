@@ -29,7 +29,7 @@ target_sources(ImGui
 
 target_sources(ImGui
     PRIVATE
-    ${imgui_SOURCE_DIR}/backends/imgui_impl_opengl3.cpp
+    $<$<NOT:$<BOOL:${USE_SOFTRAST}>>:${imgui_SOURCE_DIR}/backends/imgui_impl_opengl3.cpp>
     ${imgui_SOURCE_DIR}/backends/imgui_impl_sdl2.cpp
 )
 

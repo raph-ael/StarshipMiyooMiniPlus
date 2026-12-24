@@ -2,7 +2,15 @@
 #include "ui/ImguiUI.h"
 #include "StringHelper.h"
 
+#ifndef USE_SOFTRAST
 #include "extractor/GameExtractor.h"
+#else
+#include <chrono>
+#include <thread>
+#include <fstream>
+#include <Fast3D/backends/gfx_soft.h>
+#include <Fast3D/backends/gfx_soft_window.h>
+#endif
 #include "libultraship/src/Context.h"
 #include "libultraship/src/controller/controldevice/controller/mapping/ControllerDefaultMappings.h"
 #include "resource/type/ResourceType.h"
@@ -88,6 +96,10 @@ GameEngine::GameEngine() {
     if (std::filesystem::exists(main_path)) {
         archiveFiles.push_back(main_path);
     } else {
+#ifdef USE_SOFTRAST
+        fprintf(stderr, "sf64.o2r not found, please create it with the desktop version of Starship\n");
+        exit(1);
+#endif
         if (ShowYesNoBox("Starship - Asset Extraction", "Please provide a Starfox 64 ROM.\n\nSupported Versions:\nUS 1.0\nUS 1.1\n\nAssets will be extracted into an O2R file.") == IDYES) {
             if(!GenAssetFile()){
                 ShowMessage("Error", "An error occured, no O2R file was generated.\n\nExiting...");
@@ -270,6 +282,9 @@ GameEngine::GameEngine() {
 }
 
 bool GameEngine::GenAssetFile(bool exitOnFail) {
+#ifdef USE_SOFTRAST
+    return false;
+#else
     auto extractor = new GameExtractor();
 
     if (!extractor->SelectGameFromUI()) {
@@ -294,6 +309,7 @@ bool GameEngine::GenAssetFile(bool exitOnFail) {
     ShowMessage(("Starship - Extraction - Found " + game.value()).c_str(), "The extraction process will now begin.\n\nThis may take a few minutes.", SDL_MESSAGEBOX_INFORMATION);
 
     return extractor->GenerateOTR();
+#endif
 }
 
 void GameEngine::Create() {
@@ -315,6 +331,10 @@ void GameEngine::Destroy() {
         free(ptr);
     }
     MemoryPool.clear();
+#ifdef USE_SOFTRAST
+    Ship::Context::GetInstance()->GetWindow()->SaveWindowToConfig();
+    Ship::Context::GetInstance()->GetConsoleVariables()->Save();
+#endif
 #ifdef __SWITCH__
     Ship::Switch::Exit();
 #endif
@@ -478,6 +498,78 @@ void GameEngine::RunCommands(Gfx* Commands, const std::vector<std::unordered_map
     }
 }
 
+#ifdef USE_SOFTRAST
+extern "C" void SoftDropTextureInvalidations(bool apply);
+
+static uint64_t SoftNowNs() {
+    return std::chrono::duration_cast<std::chrono::nanoseconds>(std::chrono::steady_clock::now().time_since_epoch())
+        .count();
+}
+
+// Game logic always runs at its native rate. If rendering cannot keep up, frames are dropped.
+static void SoftProcessGfxCommands(Gfx* commands, std::shared_ptr<Fast::Fast3dWindow> wnd) {
+    static const bool unthrottled = getenv("SOFT_UNTHROTTLED") != nullptr;
+    static const int statsEvery = getenv("SOFT_STATS") ? atoi(getenv("SOFT_STATS")) : 0;
+    static const int maxSkip = getenv("SOFT_MAXSKIP") ? atoi(getenv("SOFT_MAXSKIP")) : 3;
+    static uint64_t deadline = 0, lastEnd = 0, statStart = 0;
+    static uint64_t logicNs = 0, drawNs = 0, sleepNs = 0;
+    static int skipped = 0, statFrames = 0, statDrawn = 0;
+
+    const uint64_t t0 = SoftNowNs();
+    const uint64_t period = 1000000000ull * std::max<int>(gVIsPerFrame, 1) / 60;
+    if (!lastEnd && getenv("SOFT_INVINCIBLE")) {
+        CVarSetInteger("gInvincible", 1);
+    }
+    if (lastEnd) {
+        logicNs += t0 - lastEnd;
+    } else {
+        deadline = statStart = t0;
+    }
+    deadline += period;
+    if (t0 > deadline + 250000000ull) {
+        deadline = t0; // too far behind (loading, or logic too slow): do not try to catch up
+    }
+    wnd->HandleEvents();
+    const bool late = !unthrottled && t0 > deadline;
+    if (late && skipped < maxSkip) {
+        skipped++;
+        SoftDropTextureInvalidations(true);
+    } else {
+        skipped = 0;
+        SoftDropTextureInvalidations(false);
+        static const std::unordered_map<Mtx*, MtxF> none;
+        wnd->GetInterpreterWeak().lock()->mInterpolationIndex = 0;
+        wnd->DrawAndRunGraphicsCommands(commands, none);
+        statDrawn++;
+    }
+    const uint64_t t1 = SoftNowNs();
+    drawNs += t1 - t0;
+    if (!unthrottled && t1 < deadline) {
+        std::this_thread::sleep_for(std::chrono::nanoseconds(deadline - t1));
+    }
+    lastEnd = SoftNowNs();
+    sleepNs += lastEnd - t1;
+    if (statsEvery && ++statFrames == statsEvery) {
+        const Fast::Soft::Stats s = Fast::Soft::TakeStats();
+        const double n = statFrames, d = std::max(statDrawn, 1), sec = (lastEnd - statStart) / 1e9;
+        long rss = 0, hwm = 0;
+        std::ifstream st("/proc/self/status");
+        for (std::string line; std::getline(st, line);) {
+            sscanf(line.c_str(), "VmRSS: %ld", &rss);
+            sscanf(line.c_str(), "VmHWM: %ld", &hwm);
+        }
+        fprintf(stderr,
+                "[stats] frame %d: logic %.1f fps, drawn %.1f fps | ms/frame: logic+audio %.2f draw %.2f (setup %.2f wait "
+                "%.2f) raster %.2f cpu | tris %.0f | rss %ld MB peak %ld MB\n",
+                Fast::SoftLogicFrame(), n / sec, statDrawn / sec, logicNs / n / 1e6, drawNs / d / 1e6, s.setupNs / d / 1e6,
+                s.waitNs / d / 1e6, s.rasterNs / d / 1e6, s.tris / d, rss / 1024, hwm / 1024);
+        statFrames = statDrawn = 0;
+        logicNs = drawNs = sleepNs = 0;
+        statStart = lastEnd;
+    }
+}
+#endif
+
 void GameEngine::ProcessGfxCommands(Gfx* commands) {
     auto wnd = std::dynamic_pointer_cast<Fast::Fast3dWindow>(Ship::Context::GetInstance()->GetWindow());
 
@@ -489,6 +581,10 @@ void GameEngine::ProcessGfxCommands(Gfx* commands) {
         wnd->EnableSRGBMode();
     }
     wnd->SetRendererUCode(UcodeHandlers::ucode_f3dex);
+#ifdef USE_SOFTRAST
+    SoftProcessGfxCommands(commands, wnd);
+    return;
+#endif
 
     std::vector<std::unordered_map<Mtx*, MtxF>> mtx_replacements;
     int target_fps = GameEngine::Instance->GetInterpolationFPS();
@@ -687,6 +783,13 @@ struct TimedEntry {
 std::vector<TimedEntry> gTimerTasks;
 
 uint64_t Timer_GetCurrentMillis() {
+#ifdef USE_SOFTRAST
+    // Benchmarks and image tests run on a virtual clock so that they are reproducible
+    static const bool virtualClock = getenv("SOFT_UNTHROTTLED") != nullptr;
+    if (virtualClock) {
+        return Fast::SoftLogicFrame() * 1000ull / 30;
+    }
+#endif
     return SDL_GetTicks();
 }
 

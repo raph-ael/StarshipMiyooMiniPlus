@@ -12,7 +12,7 @@
 #pragma GCC optimize ("unroll-loops")
 #endif
 
-#if defined(__SSE2__) || defined(__aarch64__)
+#if defined(__SSE2__) || defined(__aarch64__) || defined(__ARM_NEON)
 #define SSE2_AVAILABLE
 #else
 #pragma message("Warning: SSE2 support is not available. Code will not compile")
@@ -20,8 +20,29 @@
 
 #if defined(__SSE2__)
 #include <emmintrin.h>
-#elif defined(__aarch64__)
+#elif defined(__aarch64__) || defined(__ARM_NEON)
 #include "sse2neon.h"
+#ifdef __arm__
+// The versions of sse2neon dereference aligned pointers, which traps on 32 bit ARM
+static inline __m128i load_partial(const void* p, size_t n) {
+    uint8_t b[16] = { 0 };
+    memcpy(b, p, n);
+    return vreinterpretq_m128i_u8(vld1q_u8(b));
+}
+static inline __m128i load_u32(const void* p) {
+    uint32_t v;
+    memcpy(&v, p, 4);
+    return vreinterpretq_m128i_u32(vsetq_lane_u32(v, vdupq_n_u32(0), 0));
+}
+static inline __m128i load_u64(const void* p) {
+    return vreinterpretq_m128i_u8(vcombine_u8(vld1_u8((const uint8_t*) p), vdup_n_u8(0)));
+}
+#define _mm_loadu_si16(p) load_partial(p, 2)
+#define _mm_loadu_si32(p) load_u32(p)
+#define _mm_loadu_si64(p) load_u64(p)
+#define _mm_loadl_epi64(p) load_u64(p)
+#define _mm_storeu_si64(p, a) vst1_u8((uint8_t*) (p), vget_low_u8(vreinterpretq_u8_m128i(a)))
+#endif
 #endif
 
 #ifdef SSE2_AVAILABLE

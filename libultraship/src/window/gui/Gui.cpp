@@ -36,6 +36,9 @@
 #include "port/mobile/MobileImpl.h"
 #endif
 
+#ifdef USE_SOFTRAST
+#include <imgui_impl_sdl2.h>
+#endif
 #ifdef ENABLE_OPENGL
 #include <imgui_impl_opengl3.h>
 #include <imgui_impl_sdl2.h>
@@ -165,6 +168,9 @@ void Gui::Init(GuiWindowInitData windowImpl) {
 }
 
 void Gui::ImGuiWMInit() {
+#ifdef USE_SOFTRAST
+    return;
+#endif
     switch (Context::GetInstance()->GetWindow()->GetWindowBackend()) {
         case WindowBackend::FAST3D_SDL_OPENGL:
             SDL_SetHint(SDL_HINT_TOUCH_MOUSE_EVENTS, "1");
@@ -268,6 +274,9 @@ void Gui::LoadTextureFromRawImage(const std::string& name, const std::string& pa
 }
 
 bool Gui::SupportsViewports() {
+#ifdef USE_SOFTRAST
+    return false;
+#endif
 #ifdef __linux__
     const char* currentDesktop = std::getenv("XDG_CURRENT_DESKTOP");
     if (currentDesktop && std::string(currentDesktop) == "gamescope") {
@@ -753,6 +762,17 @@ void Gui::CheckSaveCvars() {
 }
 
 void Gui::StartDraw() {
+#ifdef USE_SOFTRAST
+    // No GUI: the game always fills the whole screen
+    auto interpreter = mInterpreter.lock();
+    interpreter->GetDimensions(&interpreter->mCurDimensions.width, &interpreter->mCurDimensions.height,
+                               &interpreter->mCurWindowPosX, &interpreter->mCurWindowPosY);
+    interpreter->mGameWindowViewport.x = 0;
+    interpreter->mGameWindowViewport.y = 0;
+    interpreter->mGameWindowViewport.width = interpreter->mCurDimensions.width;
+    interpreter->mGameWindowViewport.height = interpreter->mCurDimensions.height;
+    return;
+#endif
     // Initialize the frame.
     StartFrame();
     // Draw the gui menus
@@ -762,6 +782,10 @@ void Gui::StartDraw() {
 }
 
 void Gui::EndDraw() {
+#ifdef USE_SOFTRAST
+    CheckSaveCvars();
+    return;
+#endif
     // Draw the game framebuffer into ImGui
     DrawGame();
     // End the frame

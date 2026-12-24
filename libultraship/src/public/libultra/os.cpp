@@ -1,3 +1,6 @@
+#ifdef MIYOO
+#include "graphic/Fast3D/backends/gfx_soft_miyoo.h"
+#endif
 #include "libultraship/libultraship.h"
 #include <SDL2/SDL.h>
 #include <ratio>
@@ -42,6 +45,9 @@ void osContGetReadData(OSContPad* pad) {
     memset(pad, 0, sizeof(OSContPad) * __osMaxControllers);
 
     Ship::Context::GetInstance()->GetControlDeck()->WriteToPad(pad);
+#ifdef MIYOO
+    Miyoo::WritePad(&pad[0]);
+#endif
 }
 
 void osSetTime(OSTime time) {

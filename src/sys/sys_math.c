@@ -1,3 +1,6 @@
+#ifdef USE_SOFTRAST
+#include <stdlib.h>
+#endif
 #include "sys.h"
 #include "prevent_bss_reordering.h"
 
@@ -16,6 +19,11 @@ void Rand_Init(void) {
     sRandSeed1 = (s32) osGetTime() % 30000;
     sRandSeed2 = (s32) osGetTime() % 30000;
     sRandSeed3 = (s32) osGetTime() % 30000;
+#ifdef USE_SOFTRAST
+    if (getenv("SOFT_UNTHROTTLED") != NULL) { // reproducible tests
+        sRandSeed1 = sRandSeed2 = sRandSeed3 = 12345;
+    }
+#endif
 }
 
 f32 Rand_ZeroOne(void) {

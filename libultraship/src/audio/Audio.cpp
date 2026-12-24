@@ -2,6 +2,9 @@
 
 #include "Context.h"
 #include "controller/controldeck/ControlDeck.h"
+#ifdef MIYOO
+#include "graphic/Fast3D/backends/gfx_soft_miyoo.h"
+#endif
 
 namespace Ship {
 
@@ -17,6 +20,10 @@ void Audio::InitAudioPlayer() {
             break;
 #endif
         default:
+#ifdef MIYOO
+            mAudioPlayer = std::make_shared<Miyoo::AudioPlayer>(this->mAudioSettings);
+            break;
+#endif
             mAudioPlayer = std::make_shared<SDLAudioPlayer>(this->mAudioSettings);
     }
 

@@ -302,6 +302,9 @@ WindowBackend Config::GetWindowBackend() {
         return WindowBackend::FAST3D_SDL_METAL;
     }
 #endif
+#ifdef USE_SOFTRAST
+    return WindowBackend::FAST3D_SOFT;
+#endif
     return WindowBackend::FAST3D_SDL_OPENGL;
 }
 
@@ -317,6 +320,9 @@ void Config::SetWindowBackend(WindowBackend backend) {
             break;
         case WindowBackend::FAST3D_SDL_METAL:
             SetString("Window.Backend.Name", "Metal");
+            break;
+        case WindowBackend::FAST3D_SOFT:
+            SetString("Window.Backend.Name", "Software");
             break;
         default:
             SetString("Window.Backend.Name", "");
