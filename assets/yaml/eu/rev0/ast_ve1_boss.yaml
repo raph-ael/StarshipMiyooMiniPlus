@@ -1,0 +1,244 @@
+# Made by miyoo/tools/eu_yaml.py
+:config:
+  segments:
+    - [0x9, 0xa59f30]
+  header:
+    code:
+      - '#include "assets/ast_ve1_boss.h"'
+    header:
+      - '#include "gfx.h"'
+      - '#include "sf64object.h"'
+
+D_VE1_9000000:
+  { type: GFX, offset: 0x9000000, symbol: D_VE1_9000000 }
+
+D_VE1_90003E8:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x90003e8, symbol: D_VE1_90003E8 }
+
+D_VE1_90005E8:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x90005e8, symbol: D_VE1_90005E8 }
+
+D_VE1_90007F0:
+  { type: GFX, offset: 0x90007f0, symbol: D_VE1_90007F0 }
+
+D_VE1_9000AF0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x9000af0, symbol: D_VE1_9000AF0 }
+
+D_VE1_90012F0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x90012f0, symbol: D_VE1_90012F0 }
+
+D_VE1_9002CD8:
+  { type: SF64:ANIM, offset: 0x9002cd8, symbol: D_VE1_9002CD8 }
+
+aVe1BlockerDL:
+  { type: GFX, offset: 0x9002cf0, symbol: aVe1BlockerDL }
+
+D_VE1_9002F30:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 32, height: 32, offset: 0x9002f30, symbol: D_VE1_9002F30, tlut: 0x9003330 }
+
+D_VE1_9003330:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 176, offset: 0x9003330, symbol: D_VE1_9003330 }
+
+D_VE1_9003490:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 32, height: 32, offset: 0x9003490, symbol: D_VE1_9003490, tlut: 0x9003890 }
+
+D_VE1_9003890:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 176, offset: 0x9003890, symbol: D_VE1_9003890 }
+
+D_VE1_90039F0:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 32, height: 32, offset: 0x90039f0, symbol: D_VE1_90039F0, tlut: 0x9003df0 }
+
+D_VE1_9003DF0:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 176, offset: 0x9003df0, symbol: D_VE1_9003DF0 }
+
+aVe1TempleInterior1DL:
+  { type: GFX, offset: 0x9003f50, symbol: aVe1TempleInterior1DL }
+
+D_VE1_9004478:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 32, offset: 0x9004478, symbol: D_VE1_9004478 }
+
+D_VE1_9004878:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x9004878, symbol: D_VE1_9004878 }
+
+D_VE1_9005078:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 32, offset: 0x9005078, symbol: D_VE1_9005078 }
+
+D_VE1_9005478:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x9005478, symbol: D_VE1_9005478 }
+
+aVe1TempleEntranceDL:
+  { type: GFX, offset: 0x9005c80, symbol: aVe1TempleEntranceDL }
+
+D_VE1_9009700:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x9009700, symbol: D_VE1_9009700 }
+
+D_VE1_9009F00:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 32, offset: 0x9009f00, symbol: D_VE1_9009F00 }
+
+D_VE1_900A300:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x900a300, symbol: D_VE1_900A300 }
+
+D_VE1_900AB00:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 32, offset: 0x900ab00, symbol: D_VE1_900AB00 }
+
+D_VE1_900AF00:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x900af00, symbol: D_VE1_900AF00 }
+
+D_VE1_900B700:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x900b700, symbol: D_VE1_900B700 }
+
+D_VE1_900BF00:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x900bf00, symbol: D_VE1_900BF00 }
+
+D_VE1_900C700:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x900c700, symbol: D_VE1_900C700 }
+
+aVe1MonkeyStatueAnim:
+  { type: SF64:ANIM, offset: 0x900d098, symbol: aVe1MonkeyStatueAnim }
+
+aVe1MonkeyStatueSkel:
+  { type: SF64:SKELETON, offset: 0x900d164, symbol: aVe1MonkeyStatueSkel }
+
+D_VE1_900D180:
+  { type: GFX, offset: 0x900d180, symbol: D_VE1_900D180 }
+
+D_VE1_900D520:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x900d520, symbol: D_VE1_900D520 }
+
+aVe1Pillar1DL:
+  { type: GFX, offset: 0x900dd20, symbol: aVe1Pillar1DL }
+
+D_VE1_900DF20:
+  { type: GFX, offset: 0x900df20, symbol: D_VE1_900DF20 }
+
+D_VE1_900DFB8:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 64, height: 32, offset: 0x900dfb8, symbol: D_VE1_900DFB8 }
+
+aVe1TempleBgDL:
+  { type: GFX, offset: 0x900efc0, symbol: aVe1TempleBgDL }
+
+aVe1TempleInterior2DL:
+  { type: GFX, offset: 0x900f060, symbol: aVe1TempleInterior2DL }
+
+aVe1TempleInterior3DL:
+  { type: GFX, offset: 0x900f1d0, symbol: aVe1TempleInterior3DL }
+
+D_VE1_9010FC4:
+  { type: SF64:ANIM, offset: 0x9010fc4, symbol: D_VE1_9010FC4 }
+
+D_VE1_9010FD0:
+  { type: GFX, offset: 0x9010fd0, symbol: D_VE1_9010FD0 }
+
+aVe1PillarDL:
+  { type: GFX, offset: 0x9011200, symbol: aVe1PillarDL }
+
+D_VE1_9011980:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x9011980, symbol: D_VE1_9011980 }
+
+aVe1Pillar5DL:
+  { type: GFX, offset: 0x9012180, symbol: aVe1Pillar5DL }
+
+D_VE1_90123C0:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 32, height: 16, offset: 0x90123c0, symbol: D_VE1_90123C0, tlut: 0x90125c0 }
+
+D_VE1_90125C0:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 160, offset: 0x90125c0, symbol: D_VE1_90125C0 }
+
+D_VE1_9013880:
+  { type: GFX, offset: 0x9013880, symbol: D_VE1_9013880 }
+
+D_VE1_9013C20:
+  { type: GFX, offset: 0x9013c20, symbol: D_VE1_9013C20 }
+
+D_VE1_9014DF0:
+  { type: GFX, offset: 0x9014df0, symbol: D_VE1_9014DF0 }
+
+D_VE1_90150A0:
+  { type: GFX, offset: 0x90150a0, symbol: D_VE1_90150A0 }
+
+D_VE1_9015480:
+  { type: GFX, offset: 0x9015480, symbol: D_VE1_9015480 }
+
+D_VE1_9015900:
+  { type: GFX, offset: 0x9015900, symbol: D_VE1_9015900 }
+
+D_VE1_9015BB0:
+  { type: GFX, offset: 0x9015bb0, symbol: D_VE1_9015BB0 }
+
+D_VE1_9018BD0:
+  { type: SF64:ANIM, offset: 0x9018bd0, symbol: D_VE1_9018BD0 }
+
+D_VE1_901A4B8:
+  { type: SF64:ANIM, offset: 0x901a4b8, symbol: D_VE1_901A4B8 }
+
+D_VE1_901BDA8:
+  { type: SF64:ANIM, offset: 0x901bda8, symbol: D_VE1_901BDA8 }
+
+D_VE1_901C0F4:
+  { type: SF64:SKELETON, offset: 0x901c0f4, symbol: D_VE1_901C0F4 }
+
+D_VE1_901DA38:
+  { type: SF64:ANIM, offset: 0x901da38, symbol: D_VE1_901DA38 }
+
+aVe1Pillar3DL:
+  { type: GFX, offset: 0x901da50, symbol: aVe1Pillar3DL }
+
+D_VE1_901DC90:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 32, offset: 0x901dc90, symbol: D_VE1_901DC90 }
+
+D_VE1_901E350:
+  { type: GFX, offset: 0x901e350, symbol: D_VE1_901E350 }
+
+D_VE1_901F6D0:
+  { type: GFX, offset: 0x901f6d0, symbol: D_VE1_901F6D0 }
+
+D_VE1_901F990:
+  { type: GFX, offset: 0x901f990, symbol: D_VE1_901F990 }
+
+D_VE1_901FC40:
+  { type: GFX, offset: 0x901fc40, symbol: D_VE1_901FC40 }
+
+D_VE1_901FFB0:
+  { type: GFX, offset: 0x901ffb0, symbol: D_VE1_901FFB0 }
+
+D_VE1_9020E30:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x9020e30, symbol: D_VE1_9020E30 }
+
+D_VE1_9021630:
+  { type: GFX, offset: 0x9021630, symbol: D_VE1_9021630 }
+
+D_VE1_9021900:
+  { type: GFX, offset: 0x9021900, symbol: D_VE1_9021900 }
+
+D_VE1_9021B80:
+  { type: GFX, offset: 0x9021b80, symbol: D_VE1_9021B80 }
+
+D_VE1_9022820:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x9022820, symbol: D_VE1_9022820 }
+
+D_VE1_9022A20:
+  { type: GFX, offset: 0x9022a20, symbol: D_VE1_9022A20 }
+
+D_VE1_9022D80:
+  { type: GFX, offset: 0x9022d80, symbol: D_VE1_9022D80 }
+
+D_VE1_9023290:
+  { type: GFX, offset: 0x9023290, symbol: D_VE1_9023290 }
+
+D_VE1_90234D0:
+  { type: GFX, offset: 0x90234d0, symbol: D_VE1_90234D0 }
+
+D_VE1_9023880:
+  { type: GFX, offset: 0x9023880, symbol: D_VE1_9023880 }
+
+aVe1Pillar4DL:
+  { type: GFX, offset: 0x9023ad0, symbol: aVe1Pillar4DL }
+
+D_VE1_9024738:
+  { type: SF64:ANIM, offset: 0x9024738, symbol: D_VE1_9024738 }
+
+D_VE1_9024750:
+  { type: GFX, offset: 0x9024750, symbol: D_VE1_9024750 }
+
+D_VE1_9024940:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 4, height: 4, offset: 0x9024940, symbol: D_VE1_9024940 }

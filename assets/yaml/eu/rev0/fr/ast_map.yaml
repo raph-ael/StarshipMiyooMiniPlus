@@ -1,0 +1,107 @@
+# Made by miyoo/tools/eu_yaml.py
+:config:
+  segments:
+    - [0x6, 0xbd6c00]
+    - [0xb, 0xc37280]
+  header:
+    code:
+      - '#include "assets/ast_map.h"'
+    header:
+      - '#include "gfx.h"'
+      - '#include "sf64object.h"'
+
+D_MAP_600D590:
+  { type: TEXTURE, format: IA8, offset: 0xb00c810, width: 184, height: 14, ctype: u8, symbol: D_MAP_600D590 }
+
+aMapProceedNextCourseTex:
+  { type: TEXTURE, format: IA8, offset: 0xb000640, width: 112, height: 22, ctype: u8, symbol: aMapProceedNextCourseTex }
+
+aMapChangeCourseTex:
+  { type: TEXTURE, format: IA8, offset: 0xb001730, width: 112, height: 10, ctype: u8, symbol: aMapChangeCourseTex }
+
+aMapRetryCourseLose1UPTex:
+  { type: TEXTURE, format: IA8, offset: 0xb000fe0, width: 104, height: 18, ctype: u8, symbol: aMapRetryCourseLose1UPTex }
+
+aMapRetryCourseGameOverTex:
+  { type: TEXTURE, format: IA8, offset: 0xb000000, width: 80, height: 20, ctype: u8, symbol: aMapRetryCourseGameOverTex }
+
+D_MAP_6007B90:
+  { type: TEXTURE, format: IA8, offset: 0xb0074a0, width: 144, height: 24, ctype: u8, symbol: D_MAP_6007B90 }
+
+D_MAP_60030D0:
+  { type: TEXTURE, format: IA8, offset: 0xb0030b0, width: 128, height: 24, ctype: u8, symbol: D_MAP_60030D0 }
+
+D_MAP_60131A0:
+  { type: TEXTURE, format: IA8, offset: 0xb011e80, width: 184, height: 12, ctype: u8, symbol: D_MAP_60131A0 }
+
+D_MAP_6009AD0:
+  { type: TEXTURE, format: IA8, offset: 0xb009360, width: 168, height: 28, ctype: u8, symbol: D_MAP_6009AD0 }
+
+D_MAP_600B9B0:
+  { type: TEXTURE, format: IA8, offset: 0xb00af20, width: 168, height: 28, ctype: u8, symbol: D_MAP_600B9B0 }
+
+D_MAP_6001C80:
+  { type: TEXTURE, format: IA8, offset: 0xb001b90, width: 112, height: 13, ctype: u8, symbol: D_MAP_6001C80 }
+
+D_MAP_6011660:
+  { type: TEXTURE, format: IA8, offset: 0xb010750, width: 184, height: 12, ctype: u8, symbol: D_MAP_6011660 }
+
+D_MAP_6017640:
+  { type: TEXTURE, format: IA8, offset: 0xb015a80, width: 128, height: 28, ctype: u8, symbol: D_MAP_6017640 }
+
+D_MAP_6015CE0:
+  { type: TEXTURE, format: IA8, offset: 0xb013ff0, width: 96, height: 28, ctype: u8, symbol: D_MAP_6015CE0 }
+
+D_MAP_600E210:
+  { type: TEXTURE, format: IA8, offset: 0xb00d220, width: 168, height: 28, ctype: u8, symbol: D_MAP_600E210 }
+
+D_MAP_6014360:
+  { type: TEXTURE, format: IA8, offset: 0xb012db0, width: 184, height: 12, ctype: u8, symbol: D_MAP_6014360 }
+
+D_MAP_6004AC0:
+  { type: TEXTURE, format: IA8, offset: 0xb004b40, width: 160, height: 10, ctype: u8, symbol: D_MAP_6004AC0 }
+
+D_MAP_6006320:
+  { type: TEXTURE, format: IA8, offset: 0xb005940, width: 128, height: 25, ctype: u8, symbol: D_MAP_6006320 }
+
+D_MAP_6008990:
+  { type: TEXTURE, format: IA8, offset: 0xb008220, width: 232, height: 19, ctype: u8, symbol: D_MAP_6008990 }
+
+D_MAP_6003B50:
+  { type: TEXTURE, format: IA8, offset: 0xb003cb0, width: 248, height: 15, ctype: u8, symbol: D_MAP_6003B50 }
+
+D_MAP_60139E0:
+  { type: TEXTURE, format: IA8, offset: 0xb012720, width: 120, height: 14, ctype: u8, symbol: D_MAP_60139E0 }
+
+D_MAP_600AD30:
+  { type: TEXTURE, format: IA8, offset: 0xb00a5c0, width: 184, height: 13, ctype: u8, symbol: D_MAP_600AD30 }
+
+D_MAP_600CC10:
+  { type: TEXTURE, format: IA8, offset: 0xb00c180, width: 120, height: 14, ctype: u8, symbol: D_MAP_600CC10 }
+
+D_MAP_6002160:
+  { type: TEXTURE, format: IA8, offset: 0xb002140, width: 208, height: 19, ctype: u8, symbol: D_MAP_6002160 }
+
+D_MAP_6011EA0:
+  { type: TEXTURE, format: IA8, offset: 0xb010ff0, width: 248, height: 15, ctype: u8, symbol: D_MAP_6011EA0 }
+
+D_MAP_60105C0:
+  { type: TEXTURE, format: IA8, offset: 0xb00f6b0, width: 224, height: 19, ctype: u8, symbol: D_MAP_60105C0 }
+
+D_MAP_6018280:
+  { type: TEXTURE, format: IA8, offset: 0xb016880, width: 184, height: 19, ctype: u8, symbol: D_MAP_6018280 }
+
+D_MAP_6016760:
+  { type: TEXTURE, format: IA8, offset: 0xb014a70, width: 216, height: 19, ctype: u8, symbol: D_MAP_6016760 }
+
+D_MAP_600F390:
+  { type: TEXTURE, format: IA8, offset: 0xb00e480, width: 168, height: 19, ctype: u8, symbol: D_MAP_600F390 }
+
+D_MAP_6014BA0:
+  { type: TEXTURE, format: IA8, offset: 0xb013650, width: 176, height: 14, ctype: u8, symbol: D_MAP_6014BA0 }
+
+D_MAP_6005740:
+  { type: TEXTURE, format: IA8, offset: 0xb005180, width: 152, height: 13, ctype: u8, symbol: D_MAP_6005740 }
+
+D_MAP_6006E80:
+  { type: TEXTURE, format: IA8, offset: 0xb0065c0, width: 200, height: 19, ctype: u8, symbol: D_MAP_6006E80 }

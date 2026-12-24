@@ -41,6 +41,10 @@ static const ALIGN_ASSET(2) char aIntroInTex[] = "__OTR__ast_title/aIntroInTex";
 
 static const ALIGN_ASSET(2) char aIntroInTLUT[] = "__OTR__ast_title/aIntroInTLUT";
 
+static const ALIGN_ASSET(2) char aTitleFoxLogoDL[] = "__OTR__ast_title/aTitleFoxLogoDL";
+
+static const ALIGN_ASSET(2) char aTitleTrademarkTex[] = "__OTR__ast_title/aTitleTrademarkTex";
+
 static const ALIGN_ASSET(2) char a64LogoDL[] = "__OTR__ast_title/a64LogoDL";
 
 static const ALIGN_ASSET(2) char ast_title_seg6_vtx_14C28[] = "__OTR__ast_title/ast_title_seg6_vtx_14C28";

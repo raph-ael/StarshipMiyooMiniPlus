@@ -1,0 +1,203 @@
+# Made by miyoo/tools/eu_yaml.py
+:config:
+  segments:
+    - [0x8, 0xc68500]
+    - [0xa, 0xc6bf70]
+  header:
+    code:
+      - '#include "assets/ast_option.h"'
+    header:
+      - '#include "gfx.h"'
+      - '#include "sf64object.h"'
+
+D_OPT_8000000:
+  { type: TEXTURE, ctype: u8, format: CI4, width: 128, height: 26, offset: 0xa00aba0, symbol: D_OPT_8000000, tlut: 0xa00b220 }
+
+D_OPT_8000680:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 16, offset: 0xa00b220, symbol: D_OPT_8000680 }
+
+D_OPT_80006A0:
+  { type: TEXTURE, ctype: u8, format: CI4, width: 256, height: 34, offset: 0xa00b240, symbol: D_OPT_80006A0, tlut: 0xa00c340 }
+
+D_OPT_80017A0:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 16, offset: 0xa00c340, symbol: D_OPT_80017A0 }
+
+D_OPT_80017C0:
+  { type: TEXTURE, ctype: u8, format: CI4, width: 256, height: 66, offset: 0xa00c360, symbol: D_OPT_80017C0, tlut: 0xa00e460 }
+
+D_OPT_80038C0:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 16, offset: 0xa00e460, symbol: D_OPT_80038C0 }
+
+aNdTex:
+  { type: TEXTURE, ctype: u8, format: CI4, width: 16, height: 10, offset: 0x8001100, symbol: aNdTex, tlut: 0x8001150 }
+
+aNdTLUT:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 16, offset: 0x8001150, symbol: aNdTLUT }
+
+aRdTex:
+  { type: TEXTURE, ctype: u8, format: CI4, width: 16, height: 11, offset: 0x8001170, symbol: aRdTex, tlut: 0x80011c8 }
+
+aRdTLUT:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 16, offset: 0x80011c8, symbol: aRdTLUT }
+
+aSpeakerCenterTex:
+  { type: TEXTURE, ctype: u8, format: CI4, width: 16, height: 16, offset: 0x80011f0, symbol: aSpeakerCenterTex, tlut: 0x8001270 }
+
+aSpeakerCenterTLUT:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 16, offset: 0x8001270, symbol: aSpeakerCenterTLUT }
+
+aStTex:
+  { type: TEXTURE, ctype: u8, format: CI4, width: 16, height: 9, offset: 0x8001290, symbol: aStTex, tlut: 0x80012d8 }
+
+aStTLUT:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 16, offset: 0x80012d8, symbol: aStTLUT }
+
+aThTex:
+  { type: TEXTURE, ctype: u8, format: CI4, width: 16, height: 9, offset: 0x8001300, symbol: aThTex, tlut: 0x8001348 }
+
+aThTLUT:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 16, offset: 0x8001348, symbol: aThTLUT }
+
+aMainGameCardTex:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 72, height: 12, offset: 0xa000000, symbol: aMainGameCardTex }
+
+aTrainingCardTex:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 80, height: 12, offset: 0xa000360, symbol: aTrainingCardTex }
+
+aVsCardTex:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 32, height: 10, offset: 0xa000720, symbol: aVsCardTex }
+
+aRankingCardTex:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 64, height: 12, offset: 0xa000860, symbol: aRankingCardTex }
+
+aSoundCardTex:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 64, height: 10, offset: 0xa000b60, symbol: aSoundCardTex }
+
+aDataCardTex:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 80, height: 10, offset: 0xa000de0, symbol: aDataCardTex }
+
+aExpertCardTex:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 80, height: 12, offset: 0xa001100, symbol: aExpertCardTex }
+
+aVsPointMatchCardTex:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 96, height: 13, offset: 0xa0014c0, symbol: aVsPointMatchCardTex }
+
+aVsBattleRoyalCardTex:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 96, height: 11, offset: 0xa0019a0, symbol: aVsBattleRoyalCardTex }
+
+aVsTimeTrialCardTex:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 96, height: 10, offset: 0xa001dc0, symbol: aVsTimeTrialCardTex }
+
+D_OPT_8005CD0:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 112, height: 13, offset: 0xa002180, symbol: D_OPT_8005CD0 }
+
+D_OPT_8006280:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 48, height: 13, offset: 0xa002730, symbol: D_OPT_8006280 }
+
+D_OPT_80064F0:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 88, height: 14, offset: 0xa0029a0, symbol: D_OPT_80064F0 }
+
+D_OPT_80069C0:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 56, height: 15, offset: 0xa002e70, symbol: D_OPT_80069C0 }
+
+D_OPT_8006D10:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 24, height: 13, offset: 0xa0031c0, symbol: D_OPT_8006D10 }
+
+aBtoCancelTex:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 96, height: 10, offset: 0xa003300, symbol: aBtoCancelTex }
+
+D_OPT_8007210:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 88, height: 14, offset: 0xa0036c0, symbol: D_OPT_8007210 }
+
+D_OPT_80076E0:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 56, height: 14, offset: 0xa003b90, symbol: D_OPT_80076E0 }
+
+D_OPT_80079F0:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 128, height: 14, offset: 0xa003ea0, symbol: D_OPT_80079F0 }
+
+aAtoConfirmTex:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 96, height: 10, offset: 0xa0045a0, symbol: aAtoConfirmTex }
+
+D_OPT_80084B0:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 176, height: 13, offset: 0xa004960, symbol: D_OPT_80084B0 }
+
+D_OPT_8008DA0:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 160, height: 19, offset: 0xa005250, symbol: D_OPT_8008DA0 }
+
+D_OPT_8009980:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 32, height: 12, offset: 0xa005e30, symbol: D_OPT_8009980 }
+
+D_OPT_8009B00:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 40, height: 12, offset: 0xa005fb0, symbol: D_OPT_8009B00 }
+
+D_OPT_8009CE0:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 160, height: 41, offset: 0xa006190, symbol: D_OPT_8009CE0 }
+
+D_OPT_800B680:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 144, height: 41, offset: 0xa007b30, symbol: D_OPT_800B680 }
+
+D_OPT_800CD90:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 56, height: 13, offset: 0xa009240, symbol: D_OPT_800CD90 }
+
+D_OPT_800D070:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 16, height: 16, offset: 0x8000000, symbol: D_OPT_800D070 }
+
+D_OPT_800D170:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 8, height: 16, offset: 0x8000100, symbol: D_OPT_800D170 }
+
+D_OPT_800D1F0:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 80, height: 48, offset: 0x8000180, symbol: D_OPT_800D1F0 }
+
+D_OPT_800E0F0:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 8, height: 8, offset: 0x8001080, symbol: D_OPT_800E0F0 }
+
+aArrowTex:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 8, height: 8, offset: 0x80010c0, symbol: aArrowTex }
+
+D_OPT_800E170:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 188, height: 60, offset: 0xa00e480, symbol: D_OPT_800E170 }
+
+aSliderFrameTex:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 104, height: 10, offset: 0x8001370, symbol: aSliderFrameTex }
+
+aSliderTex:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x8001b90, symbol: aSliderTex }
+
+aSpeakerTex:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 32, height: 32, offset: 0x8001d90, symbol: aSpeakerTex, tlut: 0x8002190 }
+
+aSpeakerTLUT:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 32, offset: 0x8002190, symbol: aSpeakerTLUT }
+
+D_OPT_80147F0:
+  { type: GFX, offset: 0x80021d0, symbol: D_OPT_80147F0 }
+
+ast_option_seg8_vtx_00014B50:
+  { type: VTX, count: 124, offset: 0x8002530, symbol: ast_option_seg8_vtx_00014B50 }
+
+D_OPT_8015310:
+  { type: TEXTURE, ctype: u8, format: CI4, width: 16, height: 16, offset: 0x8002cf0, symbol: D_OPT_8015310, tlut: 0x8002d70 }
+
+D_OPT_8015390:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 16, offset: 0x8002d70, symbol: D_OPT_8015390 }
+
+D_OPT_80153B0:
+  { type: TEXTURE, ctype: u8, format: CI4, width: 16, height: 16, offset: 0x8002d90, symbol: D_OPT_80153B0, tlut: 0x8002e10 }
+
+D_OPT_8015430:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 16, offset: 0x8002e10, symbol: D_OPT_8015430 }
+
+D_OPT_8015450:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 8, height: 16, offset: 0x8002e30, symbol: D_OPT_8015450 }
+
+D_OPT_8015550:
+  { type: GFX, offset: 0x8002f30, symbol: D_OPT_8015550 }
+
+D_OPT_80155E8:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x8002fc8, symbol: D_OPT_80155E8 }
+
+aLightningDL:
+  { type: GFX, offset: 0x80037d0, symbol: aLightningDL }
+
+aLightningTex:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x8003868, symbol: aLightningTex }

@@ -28,6 +28,11 @@ class MemoryStream : public Stream {
     void Close() override;
 
   protected:
+    // A stream made from a buffer reads it in place. It is copied when something is written.
+    const char* Data() const { return mView ? mView : mBuffer.data(); }
+    void Own();
+
+    const char* mView = nullptr;
     std::vector<char> mBuffer;
     std::size_t mBufferSize;
 };

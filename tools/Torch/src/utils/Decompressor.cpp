@@ -29,6 +29,9 @@ DataChunk* Decompressor::Decode(const std::vector<uint8_t>& buffer, const uint32
 
             const auto decompressed = new uint8_t[head.dest_size];
             mio0_decode(in_buf, decompressed, nullptr);
+            if(ignoreCache){
+                return new DataChunk{ decompressed, head.dest_size };
+            }
             gCachedChunks[offset] = new DataChunk{ decompressed, head.dest_size };
             return gCachedChunks[offset];
         }

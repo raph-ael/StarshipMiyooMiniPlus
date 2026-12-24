@@ -86,8 +86,8 @@ If you want to playtest a continuous integration build, you can find them at the
 
 <a href="https://github.com/Kenix3/libultraship/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./docs/poweredbylus.darkmode.png">
-    <img alt="Powered by libultraship" src="./docs/poweredbylus.lightmode.png">
+    <source media="(prefers-color-scheme: dark)" srcset="./poweredbylus.darkmode.png">
+    <img alt="Powered by libultraship" src="./poweredbylus.lightmode.png">
   </picture>
 </a>
 

@@ -1,0 +1,177 @@
+# Made by miyoo/tools/eu_yaml.py
+:config:
+  segments:
+    - [0x6, 0xa246d0]
+  header:
+    code:
+      - '#include "assets/ast_venom_1.h"'
+    header:
+      - '#include "gfx.h"'
+      - '#include "sf64object.h"'
+      - '#include "sf64level.h"'
+      - '#include "sf64event.h"'
+      - '#include "sf64player.h"'
+      - '#include "sf64audio_external.h"'
+      - '#include "sf64mesg.h"'
+
+aVe1TitleCardTex:
+  { type: TEXTURE, format: IA8, width: 128, height: 28, offset: 0x6001820, ctype: u8, symbol: aVe1TitleCardTex }
+
+D_VE1_6001B80:
+  { type: TEXTURE, format: IA8, width: 128, height: 19, offset: 0x6002620, ctype: u8, symbol: D_VE1_6001B80 }
+
+aVe1EnemyGateDL:
+  { type: GFX, offset: 0x6004770, symbol: aVe1EnemyGateDL }
+
+D_VE1_60029F8:
+  { type: TEXTURE, format: CI8, width: 8, height: 16, offset: 0x6004c68, tlut: 0x6004ce8, ctype: u8, symbol: D_VE1_60029F8 }
+
+D_VE1_6002A78:
+  { type: TEXTURE, format: TLUT, colors: 24, offset: 0x6004ce8, ctype: u16, symbol: D_VE1_6002A78 }
+
+D_VE1_6002AA8:
+  { type: TEXTURE, format: CI8, width: 32, height: 32, offset: 0x6004d18, tlut: 0x6005118, ctype: u8, symbol: D_VE1_6002AA8 }
+
+D_VE1_6002EA8:
+  { type: TEXTURE, format: TLUT, colors: 232, offset: 0x6005118, ctype: u16, symbol: D_VE1_6002EA8 }
+
+D_VE1_6003078:
+  { type: TEXTURE, format: CI8, width: 32, height: 32, offset: 0x60052e8, tlut: 0x60056e8, ctype: u8, symbol: D_VE1_6003078 }
+
+D_VE1_6003478:
+  { type: TEXTURE, format: TLUT, colors: 204, offset: 0x60056e8, ctype: u16, symbol: D_VE1_6003478 }
+
+aVe1WatchPostDL:
+  { type: GFX, offset: 0x6005880, symbol: aVe1WatchPostDL }
+
+D_VE1_6003B10:
+  { type: TEXTURE, format: RGBA16, width: 32, height: 32, offset: 0x6005d80, ctype: u16, symbol: D_VE1_6003B10 }
+
+aVe1EnemyGateDoorLeftDL:
+  { type: GFX, offset: 0x6006580, symbol: aVe1EnemyGateDoorLeftDL }
+
+aVe1EnemyGateDoorRightDL:
+  { type: GFX, offset: 0x6006660, symbol: aVe1EnemyGateDoorRightDL }
+
+D_VE1_60044D0:
+  { type: TEXTURE, format: CI8, width: 16, height: 16, offset: 0x6006740, tlut: 0x6006840, ctype: u8, symbol: D_VE1_60044D0 }
+
+D_VE1_60045D0:
+  { type: TEXTURE, format: TLUT, colors: 144, offset: 0x6006840, ctype: u16, symbol: D_VE1_60045D0 }
+
+D_VE1_60046F0:
+  { type: GFX, offset: 0x6006960, symbol: D_VE1_60046F0 }
+
+D_VE1_6004780:
+  { type: TEXTURE, format: RGBA16, width: 64, height: 32, offset: 0x60069f0, ctype: u16, symbol: D_VE1_6004780 }
+
+aVe1GeneratorDL:
+  { type: GFX, offset: 0x60079f0, symbol: aVe1GeneratorDL }
+
+D_VE1_6005E50:
+  { type: TEXTURE, format: TLUT, colors: 160, offset: 0x60080c0, ctype: u16, symbol: D_VE1_6005E50 }
+
+D_VE1_6005D50:
+  { type: TEXTURE, format: CI8, width: 16, height: 16, offset: 0x6007fc0, tlut: 0x60080c0, ctype: u8, symbol: D_VE1_6005D50 }
+
+D_VE1_6005F90:
+  { type: TEXTURE, format: CI8, width: 32, height: 32, offset: 0x6008200, tlut: 0x6008600, ctype: u8, symbol: D_VE1_6005F90 }
+
+D_VE1_6006390:
+  { type: TEXTURE, format: TLUT, colors: 208, offset: 0x6008600, ctype: u16, symbol: D_VE1_6006390 }
+
+D_VE1_6006530:
+  { type: TEXTURE, format: CI8, width: 16, height: 16, offset: 0x60087a0, ctype: u8, symbol: D_VE1_6006530 }
+
+D_VE1_6006630:
+  { type: TEXTURE, format: TLUT, colors: 80, offset: 0x60088a0, ctype: u16, symbol: D_VE1_6006630 }
+
+D_VE1_60066D0:
+  { type: GFX, offset: 0x6008940, symbol: D_VE1_60066D0 }
+
+D_VE1_6006750:
+  { type: TEXTURE, format: RGBA16, width: 32, height: 32, offset: 0x60089c0, ctype: u16, symbol: D_VE1_6006750 }
+
+aVe1HallwayObstacleDL:
+  { type: GFX, offset: 0x60091c0, symbol: aVe1HallwayObstacleDL }
+
+aVe1SceneryWall3DL:
+  { type: GFX, offset: 0x6009680, symbol: aVe1SceneryWall3DL }
+
+D_VE1_60074E8:
+  { type: TEXTURE, format: RGBA16, width: 32, height: 32, offset: 0x6009758, ctype: u16, symbol: D_VE1_60074E8 }
+
+aVe1Wall2DL:
+  { type: GFX, offset: 0x6009f60, symbol: aVe1Wall2DL }
+
+aVe1Wall1DL:
+  { type: GFX, offset: 0x600a000, symbol: aVe1Wall1DL }
+
+D_VE1_6007E30:
+  { type: SF64:ENVIRONMENT, offset: 0x600a0a0, symbol: D_VE1_6007E30 }
+
+D_VE1_6007E74:
+  { type: SF64:OBJECT_INIT, offset: 0x600a0e4, symbol: D_VE1_6007E74 }
+
+aVe1EventScript:
+  { type: SF64:SCRIPT, offset: 0x601d454, symbol: aVe1EventScript }
+
+D_VE1_6010088:
+  { type: SF64:OBJECT_INIT, offset: 0x60122f8, symbol: D_VE1_6010088 }
+
+aVe1Pillar5Hitbox:
+  { type: SF64:HITBOX, offset: 0x601d6ac, symbol: aVe1Pillar5Hitbox }
+
+D_VE1_601B474:
+  { type: SF64:HITBOX, offset: 0x601d6e4, symbol: D_VE1_601B474 }
+
+D_VE1_601B4C4:
+  { type: SF64:HITBOX, offset: 0x601d734, symbol: D_VE1_601B4C4 }
+
+Ve1Wall1Hitbox:
+  { type: SF64:HITBOX, offset: 0x601d750, symbol: Ve1Wall1Hitbox }
+
+aVe1Wall2Hitbox:
+  { type: SF64:HITBOX, offset: 0x601d76c, symbol: aVe1Wall2Hitbox }
+
+aVe1SceneryWall3Hitbox:
+  { type: SF64:HITBOX, offset: 0x601d788, symbol: aVe1SceneryWall3Hitbox }
+
+aVe1HallwayObstacleHitbox:
+  { type: SF64:HITBOX, offset: 0x601d7f4, symbol: aVe1HallwayObstacleHitbox }
+
+aVe1GeneratorHitbox:
+  { type: SF64:HITBOX, offset: 0x601d864, symbol: aVe1GeneratorHitbox }
+
+aVe1WatchPostHitbox:
+  { type: SF64:HITBOX, offset: 0x601d8b4, symbol: aVe1WatchPostHitbox }
+
+aVe1TempleEntranceHitbox:
+  { type: SF64:HITBOX, offset: 0x601d8e8, symbol: aVe1TempleEntranceHitbox }
+
+aVe1TempleInterior1Hitbox:
+  { type: SF64:HITBOX, offset: 0x601d934, symbol: aVe1TempleInterior1Hitbox }
+
+aVe1TempleInterior2Hitbox:
+  { type: SF64:HITBOX, offset: 0x601d980, symbol: aVe1TempleInterior2Hitbox }
+
+aVe1TempleInterior3Hitbox:
+  { type: SF64:HITBOX, offset: 0x601d9cc, symbol: aVe1TempleInterior3Hitbox }
+
+aVe1Pillar1Hitbox:
+  { type: SF64:HITBOX, offset: 0x601da68, symbol: aVe1Pillar1Hitbox }
+
+aVe1Pillar2Hitbox:
+  { type: SF64:HITBOX, offset: 0x601daa0, symbol: aVe1Pillar2Hitbox }
+
+aVe1Pillar3Hitbox:
+  { type: SF64:HITBOX, offset: 0x601dad8, symbol: aVe1Pillar3Hitbox }
+
+aVe1Pillar4Hitbox:
+  { type: SF64:HITBOX, offset: 0x601db10, symbol: aVe1Pillar4Hitbox }
+
+aVe1MonkeyStatueHitbox:
+  { type: SF64:HITBOX, offset: 0x601db48, symbol: aVe1MonkeyStatueHitbox }
+
+aVe1EnemyGateHitbox:
+  { type: SF64:HITBOX, offset: 0x601dbb4, symbol: aVe1EnemyGateHitbox }

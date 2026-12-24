@@ -1504,7 +1504,10 @@ void Option_Sound_Draw(void) {
 
     colorGB = D_menu_801B9270[3];
     gDPSetPrimColor(gMasterDisp++, 0, 0, 255, colorGB, colorGB, 255);
-    Lib_TextureRect_IA8(&gMasterDisp, D_OPT_8006D10, 24, 13, D_menu_801AEFA8[5], D_menu_801AEFD4[5], 1.0f, 1.0f);
+    // The wide French text would touch the slider
+    Lib_TextureRect_IA8(&gMasterDisp, D_OPT_8006D10, 24, 13,
+                        D_menu_801AEFA8[5] - ((Language_Get() == LANGUAGE_FRENCH) ? 12.0f : 0.0f), D_menu_801AEFD4[5],
+                        1.0f, 1.0f);
 
     if (D_menu_801B9288 == 0) {
         gDPSetPrimColor(gMasterDisp++, 0, 0, 255, 255, 255, 255);
@@ -3458,7 +3461,8 @@ void Option_VsSelectionArrows_Draw(f32 xPos, f32 yPos, f32 offset, s32 r, s32 g,
 void Option_AcceptCancel_Draw(void) {
     RCP_SetupDL(&gMasterDisp, SETUPDL_83_OPTIONAL);
     gDPSetPrimColor(gMasterDisp++, 0, 0, 255, 255, 255, 255);
-    Lib_TextureRect_IA8(&gMasterDisp, aAtoConfirmTex, 96, 10, 62.0f, 213.0f, 1.0f, 1.0f);
+    Lib_TextureRect_IA8(&gMasterDisp, aAtoConfirmTex, 96, 10, (Language_Get() == LANGUAGE_FRENCH) ? 46.0f : 62.0f, 213.0f,
+                        1.0f, 1.0f);
     Lib_TextureRect_IA8(&gMasterDisp, aBtoCancelTex, 96, 10, 166.0f, 213.0f, 1.0f, 1.0f);
 }
 

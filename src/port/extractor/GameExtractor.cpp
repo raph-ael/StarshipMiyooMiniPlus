@@ -1,5 +1,6 @@
 #include "GameExtractor.h"
 
+#include <filesystem>
 #include <fstream>
 
 #include "Context.h"
@@ -55,6 +56,8 @@ std::optional<std::string> GameExtractor::ValidateChecksum() const {
 
 bool GameExtractor::GenerateOTR() const {
     Companion::Instance = new Companion(this->mGameData, ArchiveType::O2R, false);
+    // There is game data already: take only the voices from a European ROM
+    Companion::Instance->VoicesOnly = std::filesystem::exists("sf64.o2r");
 
     try {
         Companion::Instance->Init(ExportType::Binary);

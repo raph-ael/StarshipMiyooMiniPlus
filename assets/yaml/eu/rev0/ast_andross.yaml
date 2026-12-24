@@ -1,0 +1,267 @@
+# Made by miyoo/tools/eu_yaml.py
+:config:
+  segments:
+    - [0xc, 0xce1a60]
+  header:
+    code:
+      - '#include "assets/ast_andross.h"'
+    header:
+      - '#include "gfx.h"'
+      - '#include "sf64object.h"'
+      - '#include "sf64level.h"'
+      - '#include "sf64event.h"'
+      - '#include "sf64player.h"'
+      - '#include "sf64audio_external.h"'
+      - '#include "sf64mesg.h"'
+
+aAndTitleCardTex:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 128, height: 28, offset: 0xc000e00, symbol: aAndTitleCardTex }
+
+D_ANDROSS_C001880:
+  { type: GFX, offset: 0xc002880, symbol: D_ANDROSS_C001880 }
+
+D_ANDROSS_C0019E8:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0xc0029e8, symbol: D_ANDROSS_C0019E8 }
+
+D_ANDROSS_C00208C:
+  { type: SF64:ANIM, offset: 0xc00308c, symbol: D_ANDROSS_C00208C }
+
+D_ANDROSS_C002654:
+  { type: SF64:ANIM, offset: 0xc003654, symbol: D_ANDROSS_C002654 }
+
+D_ANDROSS_C002B08:
+  { type: SF64:ANIM, offset: 0xc003b08, symbol: D_ANDROSS_C002B08 }
+
+D_ANDROSS_C002B20:
+  { type: GFX, offset: 0xc003b20, symbol: D_ANDROSS_C002B20 }
+
+D_ANDROSS_C002F00:
+  { type: GFX, offset: 0xc003f00, symbol: D_ANDROSS_C002F00 }
+
+D_ANDROSS_C0031D0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0xc0041d0, symbol: D_ANDROSS_C0031D0 }
+
+D_ANDROSS_C0039D0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0xc0049d0, symbol: D_ANDROSS_C0039D0 }
+
+D_ANDROSS_C0041D0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0xc0051d0, symbol: D_ANDROSS_C0041D0 }
+
+D_ANDROSS_C0043D0:
+  { type: GFX, offset: 0xc0053d0, symbol: D_ANDROSS_C0043D0 }
+
+D_ANDROSS_C004658:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0xc005658, symbol: D_ANDROSS_C004658 }
+
+D_ANDROSS_C004860:
+  { type: GFX, offset: 0xc005860, symbol: D_ANDROSS_C004860 }
+
+D_ANDROSS_C006F08:
+  { type: SF64:ANIM, offset: 0xc007f08, symbol: D_ANDROSS_C006F08 }
+
+D_ANDROSS_C007FC0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0xc008fc0, symbol: D_ANDROSS_C007FC0 }
+
+D_ANDROSS_C0087C0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0xc0097c0, symbol: D_ANDROSS_C0087C0 }
+
+D_ANDROSS_C00DE48:
+  { type: SF64:ANIM, offset: 0xc00ee48, symbol: D_ANDROSS_C00DE48 }
+
+D_ANDROSS_C00E598:
+  { type: SF64:ANIM, offset: 0xc00f598, symbol: D_ANDROSS_C00E598 }
+
+D_ANDROSS_C00F108:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 64, offset: 0xc010108, symbol: D_ANDROSS_C00F108 }
+
+D_ANDROSS_C010108:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 8, height: 8, offset: 0xc011108, symbol: D_ANDROSS_C010108 }
+
+D_ANDROSS_C010188:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0xc011188, symbol: D_ANDROSS_C010188 }
+
+D_ANDROSS_C010988:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 64, height: 32, offset: 0xc011988, symbol: D_ANDROSS_C010988 }
+
+D_ANDROSS_C011988:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0xc012988, symbol: D_ANDROSS_C011988 }
+
+D_ANDROSS_C012188:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0xc013188, symbol: D_ANDROSS_C012188 }
+
+D_ANDROSS_C012988:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0xc013988, symbol: D_ANDROSS_C012988 }
+
+D_ANDROSS_C013738:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0xc014738, symbol: D_ANDROSS_C013738 }
+
+D_ANDROSS_C013F38:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0xc014f38, symbol: D_ANDROSS_C013F38 }
+
+D_ANDROSS_C014738:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 64, height: 32, offset: 0xc015738, symbol: D_ANDROSS_C014738 }
+
+D_ANDROSS_C015740:
+  { type: GFX, offset: 0xc016740, symbol: D_ANDROSS_C015740 }
+
+D_ANDROSS_C016100:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0xc017100, symbol: D_ANDROSS_C016100 }
+
+D_ANDROSS_C017050:
+  { type: SF64:ANIM, offset: 0xc018050, symbol: D_ANDROSS_C017050 }
+
+D_ANDROSS_C017430:
+  { type: SF64:ANIM, offset: 0xc018430, symbol: D_ANDROSS_C017430 }
+
+D_ANDROSS_C017440:
+  { type: GFX, offset: 0xc018440, symbol: D_ANDROSS_C017440 }
+
+D_ANDROSS_C017598:
+  { type: VTX, count: 34, offset: 0xc018598, symbol: D_ANDROSS_C017598 }
+
+D_ANDROSS_C0177B8:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0xc0187b8, symbol: D_ANDROSS_C0177B8 }
+
+D_ANDROSS_C018BC4:
+  { type: SF64:ANIM, offset: 0xc019bc4, symbol: D_ANDROSS_C018BC4 }
+
+D_ANDROSS_C01C490:
+  { type: SF64:ANIM, offset: 0xc01d490, symbol: D_ANDROSS_C01C490 }
+
+D_ANDROSS_C01CC3C:
+  { type: SF64:SKELETON, offset: 0xc01dc3c, symbol: D_ANDROSS_C01CC3C }
+
+D_ANDROSS_C020128:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0xc021128, symbol: D_ANDROSS_C020128 }
+
+D_ANDROSS_C022520:
+  { type: GFX, offset: 0xc023520, symbol: D_ANDROSS_C022520 }
+
+D_ANDROSS_C022A10:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 8, height: 8, offset: 0xc023a10, symbol: D_ANDROSS_C022A10 }
+
+D_ANDROSS_C022A90:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0xc023a90, symbol: D_ANDROSS_C022A90 }
+
+D_ANDROSS_C023B54:
+  { type: SF64:ANIM, offset: 0xc024b54, symbol: D_ANDROSS_C023B54 }
+
+D_ANDROSS_C0240D0:
+  { type: SF64:ANIM, offset: 0xc0250d0, symbol: D_ANDROSS_C0240D0 }
+
+D_ANDROSS_C025C00:
+  { type: SF64:ANIM, offset: 0xc026c00, symbol: D_ANDROSS_C025C00 }
+
+D_ANDROSS_C029F74:
+  { type: SF64:ANIM, offset: 0xc02af74, symbol: D_ANDROSS_C029F74 }
+
+D_ANDROSS_C02E494:
+  { type: SF64:ANIM, offset: 0xc02f494, symbol: D_ANDROSS_C02E494 }
+
+D_ANDROSS_C02EDA0:
+  { type: SF64:ANIM, offset: 0xc02fda0, symbol: D_ANDROSS_C02EDA0 }
+
+D_ANDROSS_C02F634:
+  { type: SF64:ANIM, offset: 0xc030634, symbol: D_ANDROSS_C02F634 }
+
+D_ANDROSS_C030244:
+  { type: SF64:ANIM, offset: 0xc031244, symbol: D_ANDROSS_C030244 }
+
+D_ANDROSS_C033780:
+  { type: SF64:ANIM, offset: 0xc034780, symbol: D_ANDROSS_C033780 }
+
+D_ANDROSS_C033D98:
+  { type: SF64:ANIM, offset: 0xc034d98, symbol: D_ANDROSS_C033D98 }
+
+D_ANDROSS_C035110:
+  { type: SF64:ENVIRONMENT, offset: 0xc036110, symbol: D_ANDROSS_C035110 }
+
+D_ANDROSS_C035154:
+  { type: SF64:OBJECT_INIT, offset: 0xc036154, symbol: D_ANDROSS_C035154 }
+
+D_ANDROSS_C0356A4:
+  { type: SF64:OBJECT_INIT, offset: 0xc0366a4, symbol: D_ANDROSS_C0356A4 }
+
+D_ANDROSS_C0356CC:
+  { type: SF64:OBJECT_INIT, offset: 0xc0366cc, symbol: D_ANDROSS_C0356CC }
+
+D_ANDROSS_C036310:
+  { type: SF64:OBJECT_INIT, offset: 0xc037310, symbol: D_ANDROSS_C036310 }
+
+D_ANDROSS_C036B6C:
+  { type: SF64:OBJECT_INIT, offset: 0xc037b6c, symbol: D_ANDROSS_C036B6C }
+
+D_ANDROSS_C03733C:
+  { type: SF64:OBJECT_INIT, offset: 0xc03833c, symbol: D_ANDROSS_C03733C }
+
+D_ANDROSS_C037E3C:
+  { type: SF64:SCRIPT, offset: 0xc038e3c, symbol: D_ANDROSS_C037E3C }
+
+D_ANDROSS_C037FCC:
+  { type: SF64:HITBOX, offset: 0xc038fcc, symbol: D_ANDROSS_C037FCC }
+
+D_ANDROSS_C0380C0:
+  { type: SF64:HITBOX, offset: 0xc0390c0, symbol: D_ANDROSS_C0380C0 }
+
+D_ANDROSS_C0381B4:
+  { type: SF64:HITBOX, offset: 0xc0391b4, symbol: D_ANDROSS_C0381B4 }
+
+D_ANDROSS_C0382A8:
+  { type: SF64:HITBOX, offset: 0xc0392a8, symbol: D_ANDROSS_C0382A8 }
+
+D_ANDROSS_C03839C:
+  { type: SF64:HITBOX, offset: 0xc03939c, symbol: D_ANDROSS_C03839C }
+
+D_ANDROSS_C038490:
+  { type: SF64:HITBOX, offset: 0xc039490, symbol: D_ANDROSS_C038490 }
+
+D_ANDROSS_C038584:
+  { type: SF64:HITBOX, offset: 0xc039584, symbol: D_ANDROSS_C038584 }
+
+D_ANDROSS_C038678:
+  { type: SF64:HITBOX, offset: 0xc039678, symbol: D_ANDROSS_C038678 }
+
+D_ANDROSS_C03876C:
+  { type: SF64:HITBOX, offset: 0xc03976c, symbol: D_ANDROSS_C03876C }
+
+D_ANDROSS_C038860:
+  { type: SF64:HITBOX, offset: 0xc039860, symbol: D_ANDROSS_C038860 }
+
+D_ANDROSS_C038954:
+  { type: SF64:HITBOX, offset: 0xc039954, symbol: D_ANDROSS_C038954 }
+
+aAndDoorHitbox:
+  { type: SF64:HITBOX, offset: 0xc039a48, symbol: aAndDoorHitbox }
+
+D_ANDROSS_C038AC4:
+  { type: SF64:HITBOX, offset: 0xc039ac4, symbol: D_ANDROSS_C038AC4 }
+
+aAndPathHitbox:
+  { type: SF64:HITBOX, offset: 0xc039b40, symbol: aAndPathHitbox }
+
+aAndPathIntersectionHitbox:
+  { type: SF64:HITBOX, offset: 0xc039ba4, symbol: aAndPathIntersectionHitbox }
+
+aAndPassageHitbox:
+  { type: SF64:HITBOX, offset: 0xc039bd8, symbol: aAndPassageHitbox }
+
+D_ANDROSS_C038CCC:
+  { type: SF64:HITBOX, offset: 0xc039ccc, symbol: D_ANDROSS_C038CCC }
+
+aAndAndrossHitbox:
+  { type: SF64:HITBOX, offset: 0xc039dc0, symbol: aAndAndrossHitbox }
+
+aAndBrainHitbox:
+  { type: SF64:HITBOX, offset: 0xc039f24, symbol: aAndBrainHitbox }
+
+D_ANDROSS_C038FE8:
+  { type: VTX, count: 34, offset: 0xc039fe8, symbol: D_ANDROSS_C038FE8 }
+
+D_ANDROSS_C039208:
+  { type: GFX, offset: 0xc03a208, symbol: D_ANDROSS_C039208 }
+
+D_ANDROSS_C039290:
+  { type: TEXTURE, ctype: u32, format: RGBA32, width: 32, height: 32, offset: 0xc03a290, symbol: D_ANDROSS_C039290 }
+
+D_ANDROSS_C03A290:
+  { type: TEXTURE, ctype: u32, format: RGBA32, width: 32, height: 32, offset: 0xc03b290, symbol: D_ANDROSS_C03A290 }

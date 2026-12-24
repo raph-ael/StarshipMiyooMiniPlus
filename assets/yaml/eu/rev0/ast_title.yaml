@@ -1,0 +1,452 @@
+# Made by miyoo/tools/eu_yaml.py
+:config:
+  segments:
+    - [0x6, 0xb7bce0]
+  header:
+    code:
+      - '#include "assets/ast_title.h"'
+    header:
+      - '#include "gfx.h"'
+      - '#include "sf64object.h"'
+
+aTitleFoxLogo1Tex:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 32, height: 64, offset: 0x6012dc0, symbol: aTitleFoxLogo1Tex, tlut: 0x60135c0 }
+
+aTitleFoxLogo1TLUT:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 256, offset: 0x60135c0, symbol: aTitleFoxLogo1TLUT }
+
+aTitleFoxLogo2Tex:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 32, height: 64, offset: 0x60136a0, symbol: aTitleFoxLogo2Tex, tlut: 0x6013ea0 }
+
+aTitleFoxLogo2TLUT:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 256, offset: 0x6013ea0, symbol: aTitleFoxLogo2TLUT }
+
+aTitleFoxLogo3Tex:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 32, height: 64, offset: 0x6014060, symbol: aTitleFoxLogo3Tex, tlut: 0x6014860 }
+
+aTitleFoxLogo3TLUT:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 256, offset: 0x6014860, symbol: aTitleFoxLogo3TLUT }
+
+aTitleFoxLogo4Tex:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 32, height: 64, offset: 0x60149e0, symbol: aTitleFoxLogo4Tex, tlut: 0x60151e0 }
+
+aTitleFoxLogo4TLUT:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 256, offset: 0x60151e0, symbol: aTitleFoxLogo4TLUT }
+
+aTitleFoxLogo5Tex:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 32, height: 64, offset: 0x6015260, symbol: aTitleFoxLogo5Tex, tlut: 0x6015a60 }
+
+aTitleFoxLogo5TLUT:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 256, offset: 0x6015a60, symbol: aTitleFoxLogo5TLUT }
+
+aTitleFoxLogo6Tex:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 32, height: 64, offset: 0x6015b10, symbol: aTitleFoxLogo6Tex, tlut: 0x6016310 }
+
+aTitleFoxLogo6TLUT:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 256, offset: 0x6016310, symbol: aTitleFoxLogo6TLUT }
+
+aTitleFoxLogo7Tex:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 32, height: 64, offset: 0x6016450, symbol: aTitleFoxLogo7Tex, tlut: 0x6016c50 }
+
+aTitleFoxLogo7TLUT:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 256, offset: 0x6016c50, symbol: aTitleFoxLogo7TLUT }
+
+aTitleFoxLogo8Tex:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 32, height: 64, offset: 0x6016d40, symbol: aTitleFoxLogo8Tex, tlut: 0x6017540 }
+
+aTitleFoxLogo8TLUT:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 256, offset: 0x6017540, symbol: aTitleFoxLogo8TLUT }
+
+aTitleFoxLogoDL:
+  { type: GFX, offset: 0x60127F0, symbol: aTitleFoxLogoDL }
+
+# Lylat Wars
+aTitleStarfoxLogoTex:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 216, height: 43, offset: 0x601DD30, symbol: aTitleStarfoxLogoTex }
+
+aTitleTrademarkTex:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 32, height: 10, offset: 0x60126B0, symbol: aTitleTrademarkTex }
+
+aTitleN64LogoTex:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 128, height: 88, offset: 0x6017610, symbol: aTitleN64LogoTex }
+
+gTitleRadioStatic:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 44, height: 44, offset: 0x601ce10, symbol: gTitleRadioStatic }
+
+aTitleSunGlareTex:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x60225c0, symbol: aTitleSunGlareTex }
+
+a1997NintendoTex:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 120, height: 12, offset: 0x60024c0, symbol: a1997NintendoTex }
+
+aTitlePressStartTex:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 120, height: 13, offset: 0x6007bd0, symbol: aTitlePressStartTex }
+
+aTitleGreatFoxCardTex:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 144, height: 28, offset: 0x60081f0, symbol: aTitleGreatFoxCardTex }
+
+gTitleSlippyCard:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 144, height: 13, offset: 0x60091b0, symbol: gTitleSlippyCard }
+
+gTitlePeppyCard:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 120, height: 13, offset: 0x6009900, symbol: gTitlePeppyCard }
+
+gTitleFalcoCard:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 176, height: 13, offset: 0x6009f20, symbol: gTitleFalcoCard }
+
+gTitleFoxCard:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 176, height: 13, offset: 0x600a810, symbol: gTitleFoxCard }
+
+aTitleArwingCardTex:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 112, height: 26, offset: 0x600b100, symbol: aTitleArwingCardTex }
+
+aTitleNoControllerTex:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 176, height: 24, offset: 0x600bc60, symbol: aTitleNoControllerTex }
+
+gTitleUnusedNintendoCopyright:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 168, height: 18, offset: 0x6011ae0, symbol: gTitleUnusedNintendoCopyright }
+
+aIntroStarfoxLogoTex:
+  { type: TEXTURE, ctype: u8, format: CI4, width: 256, height: 13, offset: 0x6001d30, tlut: 0x60023b0, symbol: aIntroStarfoxLogoTex }
+
+aIntroStarfoxLogoTLUT:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 16, offset: 0x60023b0, symbol: aIntroStarfoxLogoTLUT }
+
+aIntroInTex:
+  { type: TEXTURE, ctype: u8, format: CI4, width: 32, height: 13, offset: 0x60023d0, tlut: 0x60023b0, symbol: aIntroInTex }
+
+aIntroInTLUT:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 16, offset: 0x60024a0, symbol: aIntroInTLUT }
+
+a64LogoDL:
+  { type: GFX, offset: 0x6022dc0, symbol: a64LogoDL }
+
+a64Logo1Tex:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 32, height: 64, offset: 0x60232d8, tlut: 0x6023ad8, symbol: a64Logo1Tex }
+
+a64Logo1TLUT:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 152, offset: 0x6023ad8, symbol: a64Logo1TLUT }
+
+a64Logo2Tex:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 32, height: 63, offset: 0x6023c08, tlut: 0x60243e8, symbol: a64Logo2Tex }
+
+a64Logo2TLUT:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 64, offset: 0x60243e8, symbol: a64Logo2TLUT }
+
+a64Logo3Tex:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 32, height: 64, offset: 0x6024468, tlut: 0x6024c68, symbol: a64Logo3Tex }
+
+a64Logo3TLUT:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 200, offset: 0x6024c68, symbol: a64Logo3TLUT }
+
+a64Logo4Tex:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 32, height: 63, offset: 0x6024df8, tlut: 0x60255d8, symbol: a64Logo4Tex }
+
+a64Logo4TLUT:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 144, offset: 0x60255d8, symbol: a64Logo4TLUT }
+
+a64Logo5Tex:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 32, height: 64, offset: 0x60256f8, tlut: 0x6025ef8, symbol: a64Logo5Tex }
+
+a64Logo5TLUT:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 136, offset: 0x6025ef8, symbol: a64Logo5TLUT }
+
+a64Logo6Tex:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 32, height: 64, offset: 0x6026008, tlut: 0x6026808, symbol: a64Logo6Tex }
+
+a64Logo6TLUT:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 200, offset: 0x6026808, symbol: a64Logo6TLUT }
+
+a64Logo7Tex:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 32, height: 64, offset: 0x6026998, tlut: 0x6027198, symbol: a64Logo7Tex }
+
+a64Logo7TLUT:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 76, offset: 0x6027198, symbol: a64Logo7TLUT }
+
+aTitleGreatFoxDeckDL:
+  { type: GFX, offset: 0x6027230, symbol: aTitleGreatFoxDeckDL }
+
+D_TITLE_60195C0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x6027ab0, symbol: D_TITLE_60195C0 }
+
+D_TITLE_6019DC0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x60282b0, symbol: D_TITLE_6019DC0 }
+
+D_TITLE_601A5C0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 64, height: 32, offset: 0x6028ab0, symbol: D_TITLE_601A5C0 }
+
+D_TITLE_601B5C0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x6029ab0, symbol: D_TITLE_601B5C0 }
+
+D_TITLE_601B7C0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x6029cb0, symbol: D_TITLE_601B7C0 }
+
+aTitleCsPassageWayWallTex:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x602a4b0, symbol: aTitleCsPassageWayWallTex }
+
+aTitleGreatFoxDeckLauncherDL:
+  { type: GFX, offset: 0x602acb0, symbol: aTitleGreatFoxDeckLauncherDL }
+
+D_TITLE_601CCD0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x602b1c0, symbol: D_TITLE_601CCD0 }
+
+D_TITLE_601CED0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 8, height: 8, offset: 0x602b3c0, symbol: D_TITLE_601CED0 }
+
+D_TITLE_601CF50:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x602b440, symbol: D_TITLE_601CF50 }
+
+aNoControllerBgTex:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 32, height: 32, offset: 0x602bc40, tlut: 0x602c040, symbol: aNoControllerBgTex }
+
+aNoControllerBgTLUT:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 8, offset: 0x602c040, symbol: aNoControllerBgTLUT }
+
+D_TITLE_601E424:
+  { type: SF64:ANIM, offset: 0x602c914, symbol: D_TITLE_601E424 }
+
+D_TITLE_601E430:
+  { type: GFX, offset: 0x602c920, symbol: D_TITLE_601E430 }
+
+D_TITLE_601E720:
+  { type: GFX, offset: 0x602cc10, symbol: D_TITLE_601E720 }
+
+D_TITLE_601EA00:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x602cef0, symbol: D_TITLE_601EA00 }
+
+D_TITLE_601F200:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x602d6f0, symbol: D_TITLE_601F200 }
+
+D_TITLE_601F400:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x602d8f0, symbol: D_TITLE_601F400 }
+
+D_TITLE_601F8E0:
+  { type: SF64:ANIM, offset: 0x602ddd0, symbol: D_TITLE_601F8E0 }
+
+D_TITLE_6020058:
+  { type: SF64:ANIM, offset: 0x602e548, symbol: D_TITLE_6020058 }
+
+D_TITLE_60214F8:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x602f9e8, symbol: D_TITLE_60214F8 }
+
+D_TITLE_6021D10:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x6030200, symbol: D_TITLE_6021D10 }
+
+D_TITLE_6021F10:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x6030400, symbol: D_TITLE_6021F10 }
+
+D_TITLE_6022B40:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x6031030, symbol: D_TITLE_6022B40 }
+
+D_TITLE_6023340:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x6031830, symbol: D_TITLE_6023340 }
+
+D_TITLE_6023B40:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x6032030, symbol: D_TITLE_6023B40 }
+
+D_TITLE_6024340:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x6032830, symbol: D_TITLE_6024340 }
+
+D_TITLE_60246F8:
+  { type: SF64:ANIM, offset: 0x6032be8, symbol: D_TITLE_60246F8 }
+
+D_TITLE_60257A8:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x6033c98, symbol: D_TITLE_60257A8 }
+
+D_TITLE_60259A8:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x6033e98, symbol: D_TITLE_60259A8 }
+
+D_TITLE_6025BA8:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x6034098, symbol: D_TITLE_6025BA8 }
+
+D_TITLE_6025DA8:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x6034298, symbol: D_TITLE_6025DA8 }
+
+D_TITLE_6025FA8:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x6034498, symbol: D_TITLE_6025FA8 }
+
+D_TITLE_6026D28:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x6035218, symbol: D_TITLE_6026D28 }
+
+D_TITLE_6026F28:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x6035418, symbol: D_TITLE_6026F28 }
+
+D_TITLE_6028508:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x60369f8, symbol: D_TITLE_6028508 }
+
+D_TITLE_6028708:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 8, height: 8, offset: 0x6036bf8, symbol: D_TITLE_6028708 }
+
+D_TITLE_6028788:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x6036c78, symbol: D_TITLE_6028788 }
+
+D_TITLE_6028988:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x6036e78, symbol: D_TITLE_6028988 }
+
+D_TITLE_6028A08:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x6036ef8, symbol: D_TITLE_6028A08 }
+
+D_TITLE_6028C08:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x60370f8, symbol: D_TITLE_6028C08 }
+
+D_TITLE_6029BE4:
+  { type: SF64:ANIM, offset: 0x60380d4, symbol: D_TITLE_6029BE4 }
+
+D_TITLE_602A710:
+  { type: SF64:ANIM, offset: 0x6038c00, symbol: D_TITLE_602A710 }
+
+aTitleGreatFoxDeckPlatformDL:
+  { type: GFX, offset: 0x6038c10, symbol: aTitleGreatFoxDeckPlatformDL }
+
+aTitleCsPassageWayCeilingTex:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x6038db0, symbol: aTitleCsPassageWayCeilingTex }
+
+D_TITLE_602B8C0:
+  { type: GFX, offset: 0x6039db0, symbol: D_TITLE_602B8C0 }
+
+D_TITLE_602D930:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x603be20, symbol: D_TITLE_602D930 }
+
+D_TITLE_602DB30:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x603c020, symbol: D_TITLE_602DB30 }
+
+D_TITLE_602DD30:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x603c220, symbol: D_TITLE_602DD30 }
+
+D_TITLE_602DF30:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x603c420, symbol: D_TITLE_602DF30 }
+
+aTitleCsPassageWayDL:
+  { type: GFX, offset: 0x603c870, symbol: aTitleCsPassageWayDL }
+
+aTitleCsPassageWayFloorTex:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x603ca40, symbol: aTitleCsPassageWayFloorTex }
+
+aFoxRunningAnim:
+  { type: SF64:ANIM, offset: 0x603ddd0, symbol: aFoxRunningAnim }
+
+aFoxSkel:
+  { type: SF64:SKELETON, offset: 0x603e09c, symbol: aFoxSkel }
+
+aFalcoRunningAnim:
+  { type: SF64:ANIM, offset: 0x603eab0, symbol: aFalcoRunningAnim }
+
+aFalcoSkel:
+  { type: SF64:SKELETON, offset: 0x603ed7c, symbol: aFalcoSkel }
+
+aSlippyRunningAnim:
+  { type: SF64:ANIM, offset: 0x603f610, symbol: aSlippyRunningAnim }
+
+aSlippySkel:
+  { type: SF64:SKELETON, offset: 0x603f89c, symbol: aSlippySkel }
+
+aPeppyRunningAnim:
+  { type: SF64:ANIM, offset: 0x60402a8, symbol: aPeppyRunningAnim }
+
+aPeppySkel:
+  { type: SF64:SKELETON, offset: 0x6040574, symbol: aPeppySkel }
+
+aTitleArwingEngineGlowDL:
+  { type: GFX, offset: 0x60405d0, symbol: aTitleArwingEngineGlowDL }
+
+aTitleArwingEngineGlowTex:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 32, height: 32, offset: 0x6040668, symbol: aTitleArwingEngineGlowTex }
+
+aTitleArwingShadowDL:
+  { type: GFX, offset: 0x6040a70, symbol: aTitleArwingShadowDL }
+
+aTitleArwingShadowTex:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x6040af8, symbol: aTitleArwingShadowTex }
+
+aFalcoAnim:
+  { type: SF64:ANIM, offset: 0x6041dcc, symbol: aFalcoAnim }
+
+aFoxAnim:
+  { type: SF64:ANIM, offset: 0x6043514, symbol: aFoxAnim }
+
+aPeppyAnim:
+  { type: SF64:ANIM, offset: 0x604380c, symbol: aPeppyAnim }
+
+aSlippyAnim:
+  { type: SF64:ANIM, offset: 0x6044768, symbol: aSlippyAnim }
+
+D_TITLE_6036290:
+  { type: GFX, offset: 0x6044780, symbol: D_TITLE_6036290 }
+
+D_TITLE_6036328:
+  { type: TEXTURE, ctype: u16, format: IA16, width: 32, height: 32, offset: 0x6044818, symbol: D_TITLE_6036328 }
+
+D_TITLE_6036B30:
+  { type: GFX, offset: 0x6045020, symbol: D_TITLE_6036B30 }
+
+D_TITLE_6036BC8:
+  { type: TEXTURE, ctype: u16, format: IA16, width: 32, height: 32, offset: 0x60450b8, symbol: D_TITLE_6036BC8 }
+
+aPlanetCorneriaDL:
+  { type: GFX, offset: 0x60461e0, symbol: aPlanetCorneriaDL }
+
+D_TITLE_60380D0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 64, height: 32, offset: 0x60465c0, symbol: D_TITLE_60380D0 }
+
+D_TITLE_60390D0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 64, height: 32, offset: 0x60475c0, symbol: D_TITLE_60390D0 }
+
+D_TITLE_603A0D0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 64, height: 32, offset: 0x60485c0, symbol: D_TITLE_603A0D0 }
+
+D_TITLE_603B0D0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 64, height: 32, offset: 0x60495c0, symbol: D_TITLE_603B0D0 }
+
+D_TITLE_603C0D0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 64, height: 32, offset: 0x604a5c0, symbol: D_TITLE_603C0D0 }
+
+D_TITLE_603D0D0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 64, height: 32, offset: 0x604b5c0, symbol: D_TITLE_603D0D0 }
+
+D_TITLE_603E0D0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 64, height: 32, offset: 0x604c5c0, symbol: D_TITLE_603E0D0 }
+
+D_TITLE_603F0D0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 64, height: 32, offset: 0x604d5c0, symbol: D_TITLE_603F0D0 }
+
+D_TITLE_60408C0:
+  { type: GFX, offset: 0x604edb0, symbol: D_TITLE_60408C0 }
+
+aTeamShadowDL:
+  { type: GFX, offset: 0x604f560, symbol: aTeamShadowDL }
+
+D_TITLE_60410F8:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x604f5e8, symbol: D_TITLE_60410F8 }
+
+D_TITLE_6041CF0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x60501e0, symbol: D_TITLE_6041CF0 }
+
+D_TITLE_60426E0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x6050bd0, symbol: D_TITLE_60426E0 }
+
+D_TITLE_6043F68:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x6052458, symbol: D_TITLE_6043F68 }
+
+D_TITLE_60456C0:
+  { type: GFX, offset: 0x6053bb0, symbol: D_TITLE_60456C0 }
+
+D_TITLE_6045A28:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 64, offset: 0x6053f18, symbol: D_TITLE_6045A28 }
+
+D_TITLE_6046A28:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 64, offset: 0x6054f18, symbol: D_TITLE_6046A28 }
+
+D_TITLE_6047A28:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 64, offset: 0x6055f18, symbol: D_TITLE_6047A28 }
+
+D_TITLE_6048A28:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 64, offset: 0x6056f18, symbol: D_TITLE_6048A28 }
+
+D_TITLE_6049A28:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 64, offset: 0x6057f18, symbol: D_TITLE_6049A28 }
+
+D_TITLE_604AA28:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 64, offset: 0x6058f18, symbol: D_TITLE_604AA28 }
+
+D_TITLE_604BA28:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 64, offset: 0x6059f18, symbol: D_TITLE_604BA28 }

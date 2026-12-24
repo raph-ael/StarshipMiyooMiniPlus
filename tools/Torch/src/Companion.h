@@ -5,6 +5,7 @@
 #include <filesystem>
 #include <vector>
 #include <fstream>
+#include <functional>
 #include <unordered_map>
 #include <unordered_set>
 #include <variant>
@@ -139,6 +140,10 @@ public:
     bool AddTextureDefines() const { return this->gConfig.textureDefines; }
 
     N64::Cartridge* GetCartridge() const { return this->gCartridge.get(); }
+    // Called with the number of finished files and of all files
+    std::function<void(size_t, size_t)> OnProgress;
+    std::string OutputPath;  // Overrides the path from config.yml
+    bool VoicesOnly = false; // Only the file listed under "voices" of the ROM in config.yml
     std::vector<uint8_t>& GetRomData() { return this->gRomData; }
     std::string GetOutputPath() { return this->gConfig.outputPath; }
 

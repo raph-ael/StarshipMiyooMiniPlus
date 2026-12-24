@@ -770,7 +770,9 @@ void Companion::ProcessFile(YAML::Node root) {
             }
         }
 
-        this->gWriteMap[this->gCurrentFile][result.type].push_back(wEntry);
+        if(this->gConfig.exporterType != ExportType::Binary) {
+            this->gWriteMap[this->gCurrentFile][result.type].push_back(wEntry);
+        }
     }
 
     auto fsout = fs::path(this->gConfig.outputPath);
@@ -968,7 +970,9 @@ void Companion::Process() {
     if(!isDirectoryMode) {
         if(this->gRomPath.has_value()){
             std::ifstream input( this->gRomPath.value(), std::ios::binary );
-            this->gRomData = std::vector<uint8_t>( std::istreambuf_iterator( input ), {} );
+            this->gRomData.resize(fs::file_size(this->gRomPath.value()));
+            input.read((char*) this->gRomData.data(), this->gRomData.size());
+            N64::ToBigEndian(this->gRomData);
             input.close();
         }
 
@@ -1060,6 +1064,12 @@ void Companion::Process() {
                     throw std::runtime_error("Invalid archive type for export type Binary");
             }
             this->gConfig.outputPath = opath && opath["binary"] ? opath["binary"].as<std::string>() : ("generic" + extension);
+            if(this->VoicesOnly && rom["voices"]) {
+                this->gConfig.outputPath = rom["voices"]["binary"].as<std::string>();
+            }
+            if(!this->OutputPath.empty()) {
+                this->gConfig.outputPath = this->OutputPath;
+            }
             break;
         }
         case ExportType::Header: {
@@ -1164,6 +1174,10 @@ void Companion::Process() {
 
     this->ParseHash();
 
+    if(this->OnProgress) {
+        spdlog::set_level(spdlog::level::err);
+    }
+
     SPDLOG_INFO("------------------------------------------------");
     spdlog::set_pattern(line);
 
@@ -1212,7 +1226,36 @@ void Companion::Process() {
         vWriter.Write((uint32_t) 0);
     }
 
-    for (const auto & entry : Torch::getRecursiveEntries(this->gAssetPath)){
+    const auto entries = this->VoicesOnly && rom["voices"]
+                             ? std::vector{ fs::directory_entry(fs::path(this->gAssetPath) / rom["voices"]["file"].as<std::string>()) }
+                             : Torch::getRecursiveEntries(this->gAssetPath);
+    size_t progress = 0;
+    std::unordered_set<std::string> referenced;
+    for (const auto & entry : entries){
+        std::ifstream input(entry.path());
+        bool list = false;
+        for (std::string line; std::getline(input, line);) {
+            const auto start = line.find_first_not_of(" \t");
+            if(start == std::string::npos || line.starts_with("#")) {
+                continue;
+            }
+            if(line.find("external_files:") != std::string::npos) {
+                list = true;
+            } else if(list && line[start] == '-') {
+                const auto name = line.find_first_not_of(" \"'", start + 1);
+                referenced.insert(line.substr(name, line.find_last_not_of(" \"'\r") + 1 - name));
+            } else if(list || start == 0) {
+                if(list || line[0] != ':') {
+                    break;
+                }
+            }
+        }
+    }
+    for (const auto & entry : entries){
+        if(this->OnProgress) {
+            this->OnProgress(progress++, entries.size());
+        }
+
         if(entry.is_directory())  {
             continue;
         }
@@ -1234,6 +1277,12 @@ void Companion::Process() {
         if (!this->gProcessedFiles.contains(this->gCurrentFile)) {
             ProcessFile(root);
             this->gProcessedFiles.insert(this->gCurrentFile);
+        }
+
+        // The parsed assets are in the archive now. Only files that others refer to are still needed.
+        if(this->gConfig.exporterType == ExportType::Binary && !referenced.contains(this->gCurrentFile)) {
+            this->gParseResults.erase(this->gCurrentFile);
+            this->gAddrMap.erase(this->gCurrentFile);
         }
     }
 
@@ -1564,7 +1613,7 @@ std::optional<YAML::Node> Companion::AddAsset(YAML::Node asset) {
         }
     }
 
-    auto rom = this->GetRomData();
+    auto& rom = this->GetRomData();
     auto factory = this->GetFactory(type);
 
     if(!factory.has_value()) {

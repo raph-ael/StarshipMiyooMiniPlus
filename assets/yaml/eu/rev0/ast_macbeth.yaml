@@ -1,0 +1,939 @@
+# Made by miyoo/tools/eu_yaml.py
+:config:
+  segments:
+    - [0x6, 0xb3f6e0]
+  header:
+    code:
+      - '#include "assets/ast_macbeth.h"'
+    header:
+      - '#include "gfx.h"'
+      - '#include "sf64object.h"'
+      - '#include "sf64level.h"'
+      - '#include "sf64event.h"'
+      - '#include "sf64player.h"'
+      - '#include "sf64audio_external.h"'
+      - '#include "sf64mesg.h"'
+
+aMaTitleCardTex:
+  { type: TEXTURE, format: IA8, ctype: u8, width: 160, height: 28, offset: 0x6001260, symbol: aMaTitleCardTex }
+
+D_MA_6001180:
+  { type: GFX, offset: 0x6003640, symbol: D_MA_6001180 }
+
+D_MA_60012A0:
+  { type: TEXTURE, format: CI8, ctype: u8, width: 16, height: 16, offset: 0x6003760, symbol: D_MA_60012A0, tlut: 0x6003860 }
+
+D_MA_60013A0:
+  { type: TEXTURE, format: TLUT, ctype: u16, colors: 128, offset: 0x6003860, symbol: D_MA_60013A0 }
+
+D_MA_60014A0:
+  { type: GFX, offset: 0x6003960, symbol: D_MA_60014A0 }
+
+D_MA_6001578:
+  { type: TEXTURE, format: CI8, ctype: u8, width: 32, height: 32, offset: 0x6003a38, symbol: D_MA_6001578, tlut: 0x6003e38 }
+
+D_MA_6001978:
+  { type: TEXTURE, format: TLUT, ctype: u16, colors: 112, offset: 0x6003e38, symbol: D_MA_6001978 }
+
+D_MA_6001A60:
+  { type: GFX, offset: 0x6003f20, symbol: D_MA_6001A60 }
+
+D_MA_6001B38:
+  { type: TEXTURE, format: CI8, ctype: u8, width: 16, height: 16, offset: 0x6003ff8, symbol: D_MA_6001B38, tlut: 0x60040f8 }
+
+D_MA_6001C38:
+  { type: TEXTURE, format: TLUT, ctype: u16, colors: 32, offset: 0x60040f8, symbol: D_MA_6001C38 }
+
+D_MA_6001C78:
+  { type: TEXTURE, format: CI8, ctype: u8, width: 32, height: 32, offset: 0x6004138, symbol: D_MA_6001C78, tlut: 0x6004538 }
+
+D_MA_6002078:
+  { type: TEXTURE, format: TLUT, ctype: u16, colors: 80, offset: 0x6004538, symbol: D_MA_6002078 }
+
+D_MA_6002118:
+  { type: TEXTURE, format: CI8, ctype: u8, width: 32, height: 32, offset: 0x60045d8, symbol: D_MA_6002118, tlut: 0x60049d8 }
+
+D_MA_6002518:
+  { type: TEXTURE, format: TLUT, ctype: u16, colors: 240, offset: 0x60049d8, symbol: D_MA_6002518 }
+
+D_MA_60026F8:
+  { type: TEXTURE, format: CI8, ctype: u8, width: 16, height: 16, offset: 0x6004bb8, symbol: D_MA_60026F8, tlut: 0x6004cb8 }
+
+D_MA_60027F8:
+  { type: TEXTURE, format: TLUT, ctype: u16, colors: 72, offset: 0x6004cb8, symbol: D_MA_60027F8 }
+
+aMaGuillotine2DL:
+  { type: GFX, offset: 0x6004d50, symbol: aMaGuillotine2DL }
+
+D_MA_6002C20:
+  { type: TEXTURE, format: CI8, ctype: u8, width: 32, height: 16, offset: 0x60050e0, symbol: D_MA_6002C20, tlut: 0x60052e0 }
+
+D_MA_6002E20:
+  { type: TEXTURE, format: TLUT, ctype: u16, colors: 32, offset: 0x60052e0, symbol: D_MA_6002E20 }
+
+D_MA_6002E60:
+  { type: TEXTURE, format: CI8, ctype: u8, width: 16, height: 16, offset: 0x6005320, symbol: D_MA_6002E60, tlut: 0x6005420 }
+
+D_MA_6002F60:
+  { type: TEXTURE, format: TLUT, ctype: u16, colors: 72, offset: 0x6005420, symbol: D_MA_6002F60 }
+
+D_MA_6002FF0:
+  { type: TEXTURE, format: CI8, ctype: u8, width: 8, height: 8, offset: 0x60054b0, symbol: D_MA_6002FF0, tlut: 0x60054f0 }
+
+D_MA_6003030:
+  { type: TEXTURE, format: TLUT, ctype: u16, colors: 32, offset: 0x60054f0, symbol: D_MA_6003030 }
+
+aMaRailroadSwitch3DL:
+  { type: GFX, offset: 0x6005530, symbol: aMaRailroadSwitch3DL }
+
+D_MA_6003138:
+  { type: TEXTURE, format: CI8, ctype: u8, width: 16, height: 16, offset: 0x60055f8, symbol: D_MA_6003138, tlut: 0x60056f8 }
+
+D_MA_6003238:
+  { type: TEXTURE, format: TLUT, ctype: u16, colors: 152, offset: 0x60056f8, symbol: D_MA_6003238 }
+
+D_MA_6003370:
+  { type: GFX, offset: 0x6005830, symbol: D_MA_6003370 }
+
+D_MA_6003B58:
+  { type: TEXTURE, format: CI8, ctype: u8, width: 32, height: 32, offset: 0x6006018, symbol: D_MA_6003B58, tlut: 0x6006418 }
+
+D_MA_6003F58:
+  { type: TEXTURE, format: TLUT, ctype: u16, colors: 56, offset: 0x6006418, symbol: D_MA_6003F58 }
+
+D_MA_6003FC8:
+  { type: TEXTURE, format: CI8, ctype: u8, width: 32, height: 32, offset: 0x6006488, symbol: D_MA_6003FC8, tlut: 0x6006888 }
+
+D_MA_60043C8:
+  { type: TEXTURE, format: TLUT, ctype: u16, colors: 56, offset: 0x6006888, symbol: D_MA_60043C8 }
+
+D_MA_6004440:
+  { type: GFX, offset: 0x6006900, symbol: D_MA_6004440 }
+
+D_MA_6004640:
+  { type: TEXTURE, format: CI8, ctype: u8, width: 32, height: 32, offset: 0x6006b00, symbol: D_MA_6004640, tlut: 0x6006f00 }
+
+D_MA_6004A40:
+  { type: TEXTURE, format: TLUT, ctype: u16, colors: 256, offset: 0x6006f00, symbol: D_MA_6004A40 }
+
+D_MA_60050F8:
+  { type: TEXTURE, format: CI8, ctype: u8, width: 16, height: 16, offset: 0x60075b8, symbol: D_MA_60050F8, tlut: 0x60076b8 }
+
+D_MA_60051F8:
+  { type: TEXTURE, format: TLUT, ctype: u16, colors: 32, offset: 0x60076b8, symbol: D_MA_60051F8 }
+
+D_MA_6005238:
+  { type: TEXTURE, format: CI8, ctype: u8, width: 32, height: 32, offset: 0x60076f8, symbol: D_MA_6005238, tlut: 0x6007af8 }
+
+D_MA_6005638:
+  { type: TEXTURE, format: TLUT, ctype: u16, colors: 248, offset: 0x6007af8, symbol: D_MA_6005638 }
+
+D_MA_6005828:
+  { type: TEXTURE, format: RGBA16, ctype: u16, width: 32, height: 32, offset: 0x6007ce8, symbol: D_MA_6005828 }
+
+D_MA_6006030:
+  { type: GFX, offset: 0x60084f0, symbol: D_MA_6006030 }
+
+aMaIndicatorSignDL:
+  { type: GFX, offset: 0x6008b60, symbol: aMaIndicatorSignDL }
+
+D_MA_60069A8:
+  { type: TEXTURE, format: CI8, ctype: u8, width: 16, height: 16, offset: 0x6008e68, symbol: D_MA_60069A8, tlut: 0x6008f68 }
+
+D_MA_6006AA8:
+  { type: TEXTURE, format: TLUT, ctype: u16, colors: 160, offset: 0x6008f68, symbol: D_MA_6006AA8 }
+
+D_MA_6006BE8:
+  { type: TEXTURE, format: CI8, ctype: u8, width: 32, height: 32, offset: 0x60090a8, symbol: D_MA_6006BE8, tlut: 0x60094a8 }
+
+D_MA_6006FE8:
+  { type: TEXTURE, format: TLUT, ctype: u16, colors: 232, offset: 0x60094a8, symbol: D_MA_6006FE8 }
+
+aMaDistanceSign4DL:
+  { type: GFX, offset: 0x6009680, symbol: aMaDistanceSign4DL }
+
+aMaDistanceSign3DL:
+  { type: GFX, offset: 0x6009750, symbol: aMaDistanceSign3DL }
+
+aMaDistanceSign2DL:
+  { type: GFX, offset: 0x6009820, symbol: aMaDistanceSign2DL }
+
+aMaDistanceSign1DL:
+  { type: GFX, offset: 0x60098f0, symbol: aMaDistanceSign1DL }
+
+aMaDistanceSign5DL:
+  { type: GFX, offset: 0x60099c0, symbol: aMaDistanceSign5DL }
+
+aMaWeaponsFactoryDL:
+  { type: GFX, offset: 0x6009a90, symbol: aMaWeaponsFactoryDL }
+
+D_MA_60092E0:
+  { type: TEXTURE, format: RGBA16, ctype: u16, width: 32, height: 32, offset: 0x600b7a0, symbol: D_MA_60092E0 }
+
+D_MA_6009AE0:
+  { type: TEXTURE, format: CI8, ctype: u8, width: 16, height: 16, offset: 0x600bfa0, symbol: D_MA_6009AE0, tlut: 0x600c0a0 }
+
+D_MA_6009BE0:
+  { type: TEXTURE, format: TLUT, ctype: u16, colors: 56, offset: 0x600c0a0, symbol: D_MA_6009BE0 }
+
+aMaRailroadSwitch8DL:
+  { type: GFX, offset: 0x600c110, symbol: aMaRailroadSwitch8DL }
+
+D_MA_6009D18:
+  { type: TEXTURE, format: CI8, ctype: u8, width: 16, height: 16, offset: 0x600c1d8, symbol: D_MA_6009D18, tlut: 0x600c2d8 }
+
+D_MA_6009E18:
+  { type: TEXTURE, format: TLUT, ctype: u16, colors: 120, offset: 0x600c2d8, symbol: D_MA_6009E18 }
+
+aMaRailroadSwitch7DL:
+  { type: GFX, offset: 0x600c3d0, symbol: aMaRailroadSwitch7DL }
+
+D_MA_6009FD8:
+  { type: TEXTURE, format: CI8, ctype: u8, width: 16, height: 16, offset: 0x600c498, symbol: D_MA_6009FD8, tlut: 0x600c598 }
+
+D_MA_600A0D8:
+  { type: TEXTURE, format: TLUT, ctype: u16, colors: 136, offset: 0x600c598, symbol: D_MA_600A0D8 }
+
+aMaRailroadSwitch6DL:
+  { type: GFX, offset: 0x600c6b0, symbol: aMaRailroadSwitch6DL }
+
+D_MA_600A2B8:
+  { type: TEXTURE, format: CI8, ctype: u8, width: 16, height: 16, offset: 0x600c778, symbol: D_MA_600A2B8, tlut: 0x600c878 }
+
+D_MA_600A3B8:
+  { type: TEXTURE, format: TLUT, ctype: u16, colors: 136, offset: 0x600c878, symbol: D_MA_600A3B8 }
+
+aMaRailroadSwitch5DL:
+  { type: GFX, offset: 0x600c990, symbol: aMaRailroadSwitch5DL }
+
+D_MA_600A598:
+  { type: TEXTURE, format: CI8, ctype: u8, width: 16, height: 16, offset: 0x600ca58, symbol: D_MA_600A598, tlut: 0x600cb58 }
+
+D_MA_600A698:
+  { type: TEXTURE, format: TLUT, ctype: u16, colors: 152, offset: 0x600cb58, symbol: D_MA_600A698 }
+
+aMaRailroadSwitch4DL:
+  { type: GFX, offset: 0x600cc90, symbol: aMaRailroadSwitch4DL }
+
+D_MA_600A898:
+  { type: TEXTURE, format: CI8, ctype: u8, width: 16, height: 16, offset: 0x600cd58, symbol: D_MA_600A898, tlut: 0x600ce58 }
+
+D_MA_600A998:
+  { type: TEXTURE, format: TLUT, ctype: u16, colors: 104, offset: 0x600ce58, symbol: D_MA_600A998 }
+
+aMaRailroadSwitch2DL:
+  { type: GFX, offset: 0x600cf30, symbol: aMaRailroadSwitch2DL }
+
+D_MA_600AB38:
+  { type: TEXTURE, format: CI8, ctype: u8, width: 16, height: 16, offset: 0x600cff8, symbol: D_MA_600AB38, tlut: 0x600d0f8 }
+
+D_MA_600AC38:
+  { type: TEXTURE, format: TLUT, ctype: u16, colors: 136, offset: 0x600d0f8, symbol: D_MA_600AC38 }
+
+aMaRailroadSwitch1DL:
+  { type: GFX, offset: 0x600d210, symbol: aMaRailroadSwitch1DL }
+
+D_MA_600AE18:
+  { type: TEXTURE, format: CI8, ctype: u8, width: 8, height: 16, offset: 0x600d2d8, symbol: D_MA_600AE18, tlut: 0x600d358 }
+
+D_MA_600AE98:
+  { type: TEXTURE, format: TLUT, ctype: u16, colors: 80, offset: 0x600d358, symbol: D_MA_600AE98 }
+
+aMaGuillotine1DL:
+  { type: GFX, offset: 0x600d400, symbol: aMaGuillotine1DL }
+
+D_MA_600B2E0:
+  { type: TEXTURE, format: RGBA16, ctype: u16, width: 32, height: 64, offset: 0x600d7a0, symbol: D_MA_600B2E0 }
+
+D_MA_600C2E0:
+  { type: TEXTURE, format: CI8, ctype: u8, width: 16, height: 16, offset: 0x600e7a0, symbol: D_MA_600C2E0, tlut: 0x600e8a0 }
+
+D_MA_600C3E0:
+  { type: TEXTURE, format: TLUT, ctype: u16, colors: 40, offset: 0x600e8a0, symbol: D_MA_600C3E0 }
+
+D_MA_600C4D0:
+  { type: SF64:ANIM, offset: 0x600e990, symbol: D_MA_600C4D0 }
+
+D_MA_600C65C:
+  { type: SF64:SKELETON, offset: 0x600eb1c, symbol: D_MA_600C65C }
+
+D_MA_600CD18:
+  { type: SF64:ANIM, offset: 0x600f1d8, symbol: D_MA_600CD18 }
+
+D_MA_600D1E4:
+  { type: SF64:SKELETON, offset: 0x600f6a4, symbol: D_MA_600D1E4 }
+
+D_MA_600D280:
+  { type: TEXTURE, format: IA16, ctype: u16, width: 16, height: 16, offset: 0x600f740, symbol: D_MA_600D280 }
+
+aMaSpearDL:
+  { type: GFX, offset: 0x600f940, symbol: aMaSpearDL }
+
+D_MA_600D878:
+  { type: TEXTURE, format: CI8, ctype: u8, width: 16, height: 16, offset: 0x600fd38, symbol: D_MA_600D878, tlut: 0x600fe38 }
+
+D_MA_600D978:
+  { type: TEXTURE, format: TLUT, ctype: u16, colors: 72, offset: 0x600fe38, symbol: D_MA_600D978 }
+
+aMaLaserTurretDL:
+  { type: GFX, offset: 0x600fed0, symbol: aMaLaserTurretDL }
+
+D_MA_600DF60:
+  { type: TEXTURE, format: CI8, ctype: u8, width: 32, height: 32, offset: 0x6010420, symbol: D_MA_600DF60, tlut: 0x6010820 }
+
+D_MA_600E360:
+  { type: TEXTURE, format: TLUT, ctype: u16, colors: 128, offset: 0x6010820, symbol: D_MA_600E360 }
+
+D_MA_600E460:
+  { type: TEXTURE, format: RGBA16, ctype: u16, width: 4, height: 4, offset: 0x6010920, symbol: D_MA_600E460 }
+
+D_MA_600E480:
+  { type: TEXTURE, format: CI8, ctype: u8, width: 32, height: 32, offset: 0x6010940, symbol: D_MA_600E480, tlut: 0x6010d40 }
+
+D_MA_600E880:
+  { type: TEXTURE, format: TLUT, ctype: u16, colors: 232, offset: 0x6010d40, symbol: D_MA_600E880 }
+
+D_MA_600EE38:
+  { type: TEXTURE, format: CI8, ctype: u8, width: 16, height: 16, offset: 0x60112f8, symbol: D_MA_600EE38, tlut: 0x60113f8 }
+
+D_MA_600EF38:
+  { type: TEXTURE, format: TLUT, ctype: u16, colors: 48, offset: 0x60113f8, symbol: D_MA_600EF38 }
+
+D_MA_600EF98:
+  { type: TEXTURE, format: CI4, ctype: u8, width: 16, height: 16, offset: 0x6011458, symbol: D_MA_600EF98, tlut: 0x60114d8 }
+
+D_MA_600F018:
+  { type: TEXTURE, format: TLUT, ctype: u16, colors: 8, offset: 0x60114d8, symbol: D_MA_600F018 }
+
+D_MA_600F028:
+  { type: TEXTURE, format: CI8, ctype: u8, width: 16, height: 16, offset: 0x60114e8, symbol: D_MA_600F028, tlut: 0x60115e8 }
+
+D_MA_600F128:
+  { type: TEXTURE, format: TLUT, ctype: u16, colors: 24, offset: 0x60115e8, symbol: D_MA_600F128 }
+
+D_MA_600F160:
+  { type: GFX, offset: 0x6011620, symbol: D_MA_600F160 }
+
+D_MA_600F2F0:
+  { type: GFX, offset: 0x60117b0, symbol: D_MA_600F2F0 }
+
+D_MA_600F3D0:
+  { type: GFX, offset: 0x6011890, symbol: D_MA_600F3D0 }
+
+D_MA_600F6C0:
+  { type: GFX, offset: 0x6011b80, symbol: D_MA_600F6C0 }
+
+D_MA_600F9B0:
+  { type: GFX, offset: 0x6011e70, symbol: D_MA_600F9B0 }
+
+D_MA_600FEC4:
+  { type: SF64:ANIM, offset: 0x6012384, symbol: D_MA_600FEC4 }
+
+D_MA_6010144:
+  { type: SF64:ANIM, offset: 0x6012604, symbol: D_MA_6010144 }
+
+D_MA_6010220:
+  { type: SF64:ANIM, offset: 0x60126e0, symbol: D_MA_6010220 }
+
+D_MA_601042C:
+  { type: SF64:SKELETON, offset: 0x60128ec, symbol: D_MA_601042C }
+
+D_MA_6010470:
+  { type: GFX, offset: 0x6012930, symbol: D_MA_6010470 }
+
+aMaProximityLightSidesDL:
+  { type: GFX, offset: 0x6012bc0, symbol: aMaProximityLightSidesDL }
+
+D_MA_6010C20:
+  { type: TEXTURE, format: RGBA16, ctype: u16, width: 44, height: 44, offset: 0x60130e0, symbol: D_MA_6010C20 }
+
+D_MA_6011B40:
+  { type: TEXTURE, format: RGBA16, ctype: u16, width: 44, height: 44, offset: 0x6014000, symbol: D_MA_6011B40 }
+
+D_MA_6012A60:
+  { type: GFX, offset: 0x6014f20, symbol: D_MA_6012A60 }
+
+D_MA_6012BC0:
+  { type: TEXTURE, format: IA8, ctype: u8, width: 8, height: 8, offset: 0x6015080, symbol: D_MA_6012BC0 }
+
+D_MA_6012C00:
+  { type: GFX, offset: 0x60150c0, symbol: D_MA_6012C00 }
+
+D_MA_6012C98:
+  { type: TEXTURE, format: RGBA16, ctype: u16, width: 4, height: 8, offset: 0x6015158, symbol: D_MA_6012C98 }
+
+aMaShockBoxLightDL:
+  { type: GFX, offset: 0x6015410, symbol: aMaShockBoxLightDL }
+
+D_MA_6012FE0:
+  { type: TEXTURE, format: IA8, ctype: u8, width: 16, height: 8, offset: 0x60154a0, symbol: D_MA_6012FE0 }
+
+D_MA_6013060:
+  { type: GFX, offset: 0x6015520, symbol: D_MA_6013060 }
+
+D_MA_6013158:
+  { type: TEXTURE, format: IA16, ctype: u16, width: 32, height: 32, offset: 0x6015618, symbol: D_MA_6013158 }
+
+aMaGuillotineHousingDL:
+  { type: GFX, offset: 0x6015e20, symbol: aMaGuillotineHousingDL }
+
+D_MA_6013F58:
+  { type: TEXTURE, format: CI8, ctype: u8, width: 16, height: 16, offset: 0x6016418, symbol: D_MA_6013F58, tlut: 0x6016518 }
+
+D_MA_6014058:
+  { type: TEXTURE, format: TLUT, ctype: u16, colors: 88, offset: 0x6016518, symbol: D_MA_6014058 }
+
+D_MA_6014458:
+  { type: TEXTURE, format: RGBA16, ctype: u16, width: 64, height: 32, offset: 0x6016918, symbol: D_MA_6014458 }
+
+D_MA_6015494:
+  { type: SF64:ANIM, offset: 0x6017954, symbol: D_MA_6015494 }
+
+D_MA_6015500:
+  { type: SF64:SKELETON, offset: 0x60179c0, symbol: D_MA_6015500 }
+
+aMaShockBoxDL:
+  { type: GFX, offset: 0x60179d0, symbol: aMaShockBoxDL }
+
+D_MA_6015C24:
+  { type: SF64:ANIM, offset: 0x60180e4, symbol: D_MA_6015C24 }
+
+D_MA_6016040:
+  { type: SF64:ANIM, offset: 0x6018500, symbol: D_MA_6016040 }
+
+D_MA_60163F0:
+  { type: SF64:ANIM, offset: 0x60188b0, symbol: D_MA_60163F0 }
+
+D_MA_6016B2C:
+  { type: SF64:ANIM, offset: 0x6018fec, symbol: D_MA_6016B2C }
+
+D_MA_6017714:
+  { type: SF64:ANIM, offset: 0x6019bd4, symbol: D_MA_6017714 }
+
+D_MA_6017720:
+  { type: GFX, offset: 0x6019be0, symbol: D_MA_6017720 }
+
+D_MA_6017EB8:
+  { type: TEXTURE, format: RGBA16, ctype: u16, width: 32, height: 32, offset: 0x601a378, symbol: D_MA_6017EB8 }
+
+D_MA_60186B8:
+  { type: TEXTURE, format: CI8, ctype: u8, width: 32, height: 32, offset: 0x601ab78, symbol: D_MA_60186B8, tlut: 0x601af78 }
+
+D_MA_6018AB8:
+  { type: TEXTURE, format: TLUT, ctype: u16, colors: 232, offset: 0x601af78, symbol: D_MA_6018AB8 }
+
+D_MA_6019028:
+  { type: TEXTURE, format: CI8, ctype: u8, width: 16, height: 16, offset: 0x601b4e8, symbol: D_MA_6019028, tlut: 0x601b5e8 }
+
+D_MA_6019128:
+  { type: TEXTURE, format: TLUT, ctype: u16, colors: 120, offset: 0x601b5e8, symbol: D_MA_6019128 }
+
+D_MA_6019220:
+  { type: GFX, offset: 0x601b6e0, symbol: D_MA_6019220 }
+
+D_MA_60192B0:
+  { type: TEXTURE, format: RGBA16, ctype: u16, width: 64, height: 32, offset: 0x601b770, symbol: D_MA_60192B0 }
+
+aMaBoulderDL:
+  { type: GFX, offset: 0x601c770, symbol: aMaBoulderDL }
+
+D_MA_601A5E8:
+  { type: TEXTURE, format: CI8, ctype: u8, width: 16, height: 16, offset: 0x601caa8, symbol: D_MA_601A5E8, tlut: 0x601cba8 }
+
+D_MA_601A6E8:
+  { type: TEXTURE, format: TLUT, ctype: u16, colors: 88, offset: 0x601cba8, symbol: D_MA_601A6E8 }
+
+D_MA_601A7A0:
+  { type: GFX, offset: 0x601cc60, symbol: D_MA_601A7A0 }
+
+D_MA_601A840:
+  { type: GFX, offset: 0x601cd00, symbol: D_MA_601A840 }
+
+D_MA_601A8C8:
+  { type: TEXTURE, format: RGBA16, ctype: u16, width: 32, height: 32, offset: 0x601cd88, symbol: D_MA_601A8C8 }
+
+aMaFloor6DL:
+  { type: GFX, offset: 0x601d590, symbol: aMaFloor6DL }
+
+aMaWall4DL:
+  { type: GFX, offset: 0x601dc80, symbol: aMaWall4DL }
+
+D_MA_601BB78:
+  { type: TEXTURE, format: CI8, ctype: u8, width: 16, height: 16, offset: 0x601e038, symbol: D_MA_601BB78, tlut: 0x601e138 }
+
+D_MA_601BC78:
+  { type: TEXTURE, format: TLUT, ctype: u16, colors: 72, offset: 0x601e138, symbol: D_MA_601BC78 }
+
+D_MA_601BD08:
+  { type: TEXTURE, format: CI8, ctype: u8, width: 16, height: 16, offset: 0x601e1c8, symbol: D_MA_601BD08, tlut: 0x601e2c8 }
+
+D_MA_601BE08:
+  { type: TEXTURE, format: TLUT, ctype: u16, colors: 64, offset: 0x601e2c8, symbol: D_MA_601BE08 }
+
+D_MA_601BE90:
+  { type: GFX, offset: 0x601e350, symbol: D_MA_601BE90 }
+
+aMaTowerTopDL:
+  { type: GFX, offset: 0x601e4c0, symbol: aMaTowerTopDL }
+
+D_MA_601C170:
+  { type: GFX, offset: 0x601e630, symbol: D_MA_601C170 }
+
+aMaRailroadCartDL:
+  { type: GFX, offset: 0x601e9e0, symbol: aMaRailroadCartDL }
+
+D_MA_601D188:
+  { type: SF64:ANIM, offset: 0x601f648, symbol: D_MA_601D188 }
+
+D_MA_601EA28:
+  { type: SF64:ANIM, offset: 0x6020ee8, symbol: D_MA_601EA28 }
+
+D_MA_601EAB0:
+  { type: SF64:ANIM, offset: 0x6020f70, symbol: D_MA_601EAB0 }
+
+D_MA_601EBBC:
+  { type: SF64:SKELETON, offset: 0x602107c, symbol: D_MA_601EBBC }
+
+aMaWall2DL:
+  { type: GFX, offset: 0x6021690, symbol: aMaWall2DL }
+
+aMaProximityLightTopDL:
+  { type: GFX, offset: 0x6021730, symbol: aMaProximityLightTopDL }
+
+D_MA_6020A30:
+  { type: GFX, offset: 0x6022ef0, symbol: D_MA_6020A30 }
+
+D_MA_60200E0:
+  { type: GFX, offset: 0x60225a0, symbol: D_MA_60200E0 }
+
+D_MA_6020E600:
+  { type: GFX, offset: 0x6023320, symbol: D_MA_6020E60 }
+
+D_MA_6022200:
+  { type: GFX, offset: 0x60246c0, symbol: D_MA_6022200 }
+
+D_MA_60223C0:
+  { type: GFX, offset: 0x6024880, symbol: D_MA_60223C0 }
+
+D_MA_6022450:
+  { type: GFX, offset: 0x6024910, symbol: D_MA_6022450 }
+
+D_MA_6022530:
+  { type: GFX, offset: 0x60249f0, symbol: D_MA_6022530 }
+
+D_MA_6022610:
+  { type: GFX, offset: 0x6024ad0, symbol: D_MA_6022610 }
+
+D_MA_60227F0:
+  { type: GFX, offset: 0x6024cb0, symbol: D_MA_60227F0 }
+
+D_MA_6022B68:
+  { type: TEXTURE, format: CI8, ctype: u8, width: 32, height: 32, offset: 0x6025028, symbol: D_MA_6022B68, tlut: 0x6025428 }
+
+D_MA_6022F68:
+  { type: TEXTURE, format: TLUT, ctype: u16, colors: 176, offset: 0x6025428, symbol: D_MA_6022F68 }
+
+D_MA_60230C8:
+  { type: TEXTURE, format: CI8, ctype: u8, width: 16, height: 16, offset: 0x6025588, symbol: D_MA_60230C8, tlut: 0x6025688 }
+
+D_MA_60231C8:
+  { type: TEXTURE, format: TLUT, ctype: u16, colors: 48, offset: 0x6025688, symbol: D_MA_60231C8 }
+
+D_MA_6023228:
+  { type: TEXTURE, format: CI8, ctype: u8, width: 16, height: 16, offset: 0x60256e8, symbol: D_MA_6023228, tlut: 0x60257e8 }
+
+D_MA_6023328:
+  { type: TEXTURE, format: TLUT, ctype: u16, colors: 48, offset: 0x60257e8, symbol: D_MA_6023328 }
+
+D_MA_6023388:
+  { type: TEXTURE, format: CI8, ctype: u8, width: 32, height: 32, offset: 0x6025848, symbol: D_MA_6023388, tlut: 0x6025c48 }
+
+D_MA_6023788:
+  { type: TEXTURE, format: TLUT, ctype: u16, colors: 176, offset: 0x6025c48, symbol: D_MA_6023788 }
+
+aMaWall3DL:
+  { type: GFX, offset: 0x6025db0, symbol: aMaWall3DL }
+
+D_MA_60239D0:
+  { type: GFX, offset: 0x6025e90, symbol: D_MA_60239D0 }
+
+aMaBuilding1DL:
+  { type: GFX, offset: 0x60264d0, symbol: aMaBuilding1DL }
+
+D_MA_6024230:
+  { type: TEXTURE, format: CI8, ctype: u8, width: 32, height: 32, offset: 0x60266f0, symbol: D_MA_6024230, tlut: 0x6026af0 }
+
+D_MA_6024630:
+  { type: TEXTURE, format: TLUT, ctype: u16, colors: 32, offset: 0x6026af0, symbol: D_MA_6024630 }
+
+D_MA_6024670:
+  { type: GFX, offset: 0x6026b30, symbol: D_MA_6024670 }
+
+aMaHorizontalLockBarDL:
+  { type: GFX, offset: 0x6027660, symbol: aMaHorizontalLockBarDL }
+
+aMaTowerBottomDL:
+  { type: GFX, offset: 0x60278a0, symbol: aMaTowerBottomDL }
+
+aMaBarrierDL:
+  { type: GFX, offset: 0x6027c70, symbol: aMaBarrierDL }
+
+aMaVerticalLockBarDL:
+  { type: GFX, offset: 0x6027d10, symbol: aMaVerticalLockBarDL }
+
+D_MA_6025A70:
+  { type: GFX, offset: 0x6027f30, symbol: D_MA_6025A70 }
+
+D_MA_6025B50:
+  { type: GFX, offset: 0x6028010, symbol: D_MA_6025B50 }
+
+D_MA_6025CA0:
+  { type: SF64:ANIM, offset: 0x6028160, symbol: D_MA_6025CA0 }
+
+D_MA_6025DAC:
+  { type: SF64:SKELETON, offset: 0x602826c, symbol: D_MA_6025DAC }
+
+D_MA_6026860:
+  { type: GFX, offset: 0x6028d20, symbol: D_MA_6026860 }
+
+D_MA_60269E0:
+  { type: GFX, offset: 0x6028ea0, symbol: D_MA_60269E0 }
+
+D_MA_6026C00:
+  { type: TEXTURE, format: CI8, ctype: u8, width: 32, height: 32, offset: 0x60290c0, symbol: D_MA_6026C00, tlut: 0x60294c0 }
+
+D_MA_6027000:
+  { type: TEXTURE, format: TLUT, ctype: u16, colors: 112, offset: 0x60294c0, symbol: D_MA_6027000 }
+
+aMaWall1DL:
+  { type: GFX, offset: 0x60295a0, symbol: aMaWall1DL }
+
+aMaBuilding2DL:
+  { type: GFX, offset: 0x6029640, symbol: aMaBuilding2DL }
+
+D_MA_6027320:
+  { type: SF64:ANIM, offset: 0x60297e0, symbol: D_MA_6027320 }
+
+D_MA_602742C:
+  { type: SF64:SKELETON, offset: 0x60298ec, symbol: D_MA_602742C }
+
+aMaFloor2DL:
+  { type: GFX, offset: 0x6029dc0, symbol: aMaFloor2DL }
+
+D_MA_6027A04:
+  { type: SF64:ANIM, offset: 0x6029ec4, symbol: D_MA_6027A04 }
+
+D_MA_6027AF0:
+  { type: SF64:SKELETON, offset: 0x6029fb0, symbol: D_MA_6027AF0 }
+
+D_MA_6027BF0:
+  { type: GFX, offset: 0x602a0b0, symbol: D_MA_6027BF0 }
+
+D_MA_6027D40:
+  { type: GFX, offset: 0x602a200, symbol: D_MA_6027D40 }
+
+D_MA_6027EB0:
+  { type: GFX, offset: 0x602a370, symbol: D_MA_6027EB0 }
+
+D_MA_60288A0:
+  { type: GFX, offset: 0x602ad60, symbol: D_MA_60288A0 }
+
+D_MA_6029890:
+  { type: GFX, offset: 0x602bd50, symbol: D_MA_6029890 }
+
+D_MA_VTX_602A0D0:
+  { type: VTX, count: 395, offset: 0x602c590, symbol: D_MA_VTX_602A0D0 }
+
+D_MA_602B980:
+  { type: TEXTURE, format: RGBA16, ctype: u16, width: 16, height: 16, offset: 0x602de40, symbol: D_MA_602B980 }
+
+D_MA_602BB80:
+  { type: TEXTURE, format: RGBA16, ctype: u16, width: 32, height: 32, offset: 0x602e040, symbol: D_MA_602BB80 }
+
+D_MA_602C380:
+  { type: TEXTURE, format: RGBA16, ctype: u16, width: 32, height: 32, offset: 0x602e840, symbol: D_MA_602C380 }
+
+D_MA_602CB80:
+  { type: TEXTURE, format: RGBA16, ctype: u16, width: 32, height: 32, offset: 0x602f040, symbol: D_MA_602CB80 }
+
+D_MA_602D380:
+  { type: GFX, offset: 0x602f840, symbol: D_MA_602D380 }
+
+aMaFloor1DL:
+  { type: GFX, offset: 0x602ffa0, symbol: aMaFloor1DL }
+
+aMaFloor3DL:
+  { type: GFX, offset: 0x6030040, symbol: aMaFloor3DL }
+
+aMaFloor5DL:
+  { type: GFX, offset: 0x60300e0, symbol: aMaFloor5DL }
+
+D_MA_602DCB8:
+  { type: TEXTURE, format: RGBA16, ctype: u16, width: 32, height: 32, offset: 0x6030178, symbol: D_MA_602DCB8 }
+
+D_MA_602EA0C:
+  { type: SF64:ANIM, offset: 0x6030ecc, symbol: D_MA_602EA0C }
+
+D_MA_602EBB8:
+  { type: SF64:SKELETON, offset: 0x6031078, symbol: D_MA_602EBB8 }
+
+D_MA_602F098:
+  { type: SF64:ANIM, offset: 0x6031558, symbol: D_MA_602F098 }
+
+D_MA_602F264:
+  { type: SF64:SKELETON, offset: 0x6031724, symbol: D_MA_602F264 }
+
+D_MA_602F2E0:
+  { type: SF64:ANIM, offset: 0x60317a0, symbol: D_MA_602F2E0 }
+
+D_MA_602F36C:
+  { type: SF64:SKELETON, offset: 0x603182c, symbol: D_MA_602F36C }
+
+D_MA_602F380:
+  { type: GFX, offset: 0x6031840, symbol: D_MA_602F380 }
+
+D_MA_602FBF0:
+  { type: GFX, offset: 0x60320b0, symbol: D_MA_602FBF0 }
+
+D_MA_602FEB4:
+  { type: SF64:ANIM, offset: 0x6032374, symbol: D_MA_602FEB4 }
+
+D_MA_602FFA0:
+  { type: SF64:SKELETON, offset: 0x6032460, symbol: D_MA_602FFA0 }
+
+D_MA_602FFC0:
+  { type: GFX, offset: 0x6032480, symbol: D_MA_602FFC0 }
+
+aMaTerrainBumpDL:
+  { type: GFX, offset: 0x60329c0, symbol: aMaTerrainBumpDL }
+
+aMaFloor4DL:
+  { type: GFX, offset: 0x6032af0, symbol: aMaFloor4DL }
+
+D_MA_60306D0:
+  { type: GFX, offset: 0x6032b90, symbol: D_MA_60306D0 }
+
+D_MA_6030750:
+  { type: GFX, offset: 0x6032c10, symbol: D_MA_6030750 }
+
+D_MA_60309D0:
+  { type: GFX, offset: 0x6032e90, symbol: D_MA_60309D0 }
+
+D_MA_6030C50:
+  { type: GFX, offset: 0x6033110, symbol: D_MA_6030C50 }
+
+D_MA_6030E30:
+  { type: SF64:ENVIRONMENT, offset: 0x60332f0, symbol: D_MA_6030E30 }
+
+D_MA_6030E74:
+  { type: SF64:TRIANGLE, count: 2, offset: 0x6033334, symbol: D_MA_6030E74, mesh_symbol: D_MA_OFFSET, mesh_name_offset: -9408 }
+
+D_MA_6030EB0:
+  { type: SF64:TRIANGLE, count: 2, offset: 0x6033370, symbol: D_MA_6030EB0, mesh_symbol: D_MA_OFFSET, mesh_name_offset: -9408 }
+
+D_MA_6030EEC:
+  { type: SF64:TRIANGLE, count: 2, offset: 0x60333ac, symbol: D_MA_6030EEC, mesh_symbol: D_MA_OFFSET, mesh_name_offset: -9408 }
+
+D_MA_6030F28:
+  { type: SF64:TRIANGLE, count: 2, offset: 0x60333e8, symbol: D_MA_6030F28, mesh_symbol: D_MA_OFFSET, mesh_name_offset: -9408 }
+
+D_MA_6030F64:
+  { type: SF64:TRIANGLE, count: 4, offset: 0x6033424, symbol: D_MA_6030F64, mesh_symbol: D_MA_OFFSET, mesh_name_offset: -9408 }
+
+D_MA_6030FC4:
+  { type: SF64:TRIANGLE, count: 2, offset: 0x6033484, symbol: D_MA_6030FC4, mesh_symbol: D_MA_OFFSET, mesh_name_offset: -9408 }
+
+D_MA_6031000:
+  { type: SF64:OBJECT_INIT, offset: 0x60334c0, symbol: D_MA_6031000 }
+
+D_MA_6035678:
+  { type: SF64:OBJECT_INIT, offset: 0x6037b38, symbol: D_MA_6035678 }
+
+D_MA_60357CC:
+  { type: SF64:OBJECT_INIT, offset: 0x6037c8c, symbol: D_MA_60357CC }
+
+D_MA_6035920:
+  { type: SF64:OBJECT_INIT, offset: 0x6037de0, symbol: D_MA_6035920 }
+
+D_MA_60359AC:
+  { type: SF64:HITBOX, offset: 0x6037e6c, symbol: D_MA_60359AC }
+
+aMaLocomotiveHitbox:
+  { type: SF64:HITBOX, offset: 0x6037e88, symbol: aMaLocomotiveHitbox }
+
+aMaTrainCar2Hitbox:
+  { type: SF64:HITBOX, offset: 0x6037ed4, symbol: aMaTrainCar2Hitbox }
+
+aMaTrainCar1Hitbox:
+  { type: SF64:HITBOX, offset: 0x6037f08, symbol: aMaTrainCar1Hitbox }
+
+D_MA_6035A94:
+  { type: SF64:HITBOX, offset: 0x6037f54, symbol: D_MA_6035A94 }
+
+aMaTrainCar3Hitbox:
+  { type: SF64:HITBOX, offset: 0x6037fa0, symbol: aMaTrainCar3Hitbox }
+
+D_MA_6035B44:
+  { type: SF64:HITBOX, offset: 0x6038004, symbol: D_MA_6035B44 }
+
+D_MA_6035BA8:
+  { type: SF64:HITBOX, offset: 0x6038068, symbol: D_MA_6035BA8 }
+
+D_MA_6035C0C:
+  { type: SF64:HITBOX, offset: 0x60380cc, symbol: D_MA_6035C0C }
+
+D_MA_6035C70:
+  { type: SF64:HITBOX, offset: 0x6038130, symbol: D_MA_6035C70 }
+
+D_MA_6035CD4:
+  { type: SF64:HITBOX, offset: 0x6038194, symbol: D_MA_6035CD4 }
+
+D_MA_6035D38:
+  { type: SF64:HITBOX, offset: 0x60381f8, symbol: D_MA_6035D38 }
+
+aMaTrainCar4Hitbox:
+  { type: SF64:HITBOX, offset: 0x603825c, symbol: aMaTrainCar4Hitbox }
+
+D_MA_6035DD0:
+  { type: SF64:HITBOX, offset: 0x6038290, symbol: D_MA_6035DD0 }
+
+aMaTrainCar5Hitbox:
+  { type: SF64:HITBOX, offset: 0x60382c4, symbol: aMaTrainCar5Hitbox }
+
+D_MA_6035E68:
+  { type: SF64:HITBOX, offset: 0x6038328, symbol: D_MA_6035E68 }
+
+D_MA_6035ECC:
+  { type: SF64:HITBOX, offset: 0x603838c, symbol: D_MA_6035ECC }
+
+D_MA_6035F30:
+  { type: SF64:HITBOX, offset: 0x60383f0, symbol: D_MA_6035F30 }
+
+D_MA_6035F94:
+  { type: SF64:HITBOX, offset: 0x6038454, symbol: D_MA_6035F94 }
+
+D_MA_6035FF8:
+  { type: SF64:HITBOX, offset: 0x60384b8, symbol: D_MA_6035FF8 }
+
+D_MA_603605C:
+  { type: SF64:HITBOX, offset: 0x603851c, symbol: D_MA_603605C }
+
+aMaTrainCar6Hitbox:
+  { type: SF64:HITBOX, offset: 0x6038580, symbol: aMaTrainCar6Hitbox }
+
+aMaTrainCar7Hitbox:
+  { type: SF64:HITBOX, offset: 0x6038614, symbol: aMaTrainCar7Hitbox }
+
+D_MA_6036188:
+  { type: SF64:HITBOX, offset: 0x6038648, symbol: D_MA_6036188 }
+
+aMaTrainTrack13Hitbox:
+  { type: SF64:HITBOX, offset: 0x60386c4, symbol: aMaTrainTrack13Hitbox }
+
+D_MA_6036250:
+  { type: SF64:HITBOX, offset: 0x6038710, symbol: D_MA_6036250 }
+
+aMaBuilding1Hitbox:
+  { type: SF64:HITBOX, offset: 0x603872c, symbol: aMaBuilding1Hitbox }
+
+aMaBuilding2Hitbox:
+  { type: SF64:HITBOX, offset: 0x6038748, symbol: aMaBuilding2Hitbox }
+
+aMaTowerHitbox:
+  { type: SF64:HITBOX, offset: 0x6038764, symbol: aMaTowerHitbox }
+
+aMaWall2Hitbox:
+  { type: SF64:HITBOX, offset: 0x6038798, symbol: aMaWall2Hitbox }
+
+aMaWall4Hitbox:
+  { type: SF64:HITBOX, offset: 0x60387b4, symbol: aMaWall4Hitbox }
+
+aMaWall3Hitbox:
+  { type: SF64:HITBOX, offset: 0x60387e8, symbol: aMaWall3Hitbox }
+
+aMaIndicatorSignHitbox:
+  { type: SF64:HITBOX, offset: 0x6038804, symbol: aMaIndicatorSignHitbox }
+
+aMaTerrainBumpHitbox:
+  { type: SF64:HITBOX, offset: 0x6038830, symbol: aMaTerrainBumpHitbox }
+
+aMaFloor1Hitbox:
+  { type: SF64:HITBOX, offset: 0x603884c, symbol: aMaFloor1Hitbox }
+
+aMaFloor2Hitbox:
+  { type: SF64:HITBOX, offset: 0x6038878, symbol: aMaFloor2Hitbox }
+
+aMaFloor3Hitbox:
+  { type: SF64:HITBOX, offset: 0x60388a4, symbol: aMaFloor3Hitbox }
+
+aMaFloor4Hitbox:
+  { type: SF64:HITBOX, offset: 0x60388d0, symbol: aMaFloor4Hitbox }
+
+aMaFloor5Hitbox:
+  { type: SF64:HITBOX, offset: 0x60388fc, symbol: aMaFloor5Hitbox }
+
+aMaMaRailroadSwitchHitbox:
+  { type: SF64:HITBOX, offset: 0x6038918, symbol: aMaMaRailroadSwitchHitbox }
+
+D_MA_603648C:
+  { type: SF64:HITBOX, offset: 0x603894c, symbol: D_MA_603648C }
+
+aMaBoulderHitbox:
+  { type: SF64:HITBOX, offset: 0x6038980, symbol: aMaBoulderHitbox }
+
+aMaRailwaySignalHitbox:
+  { type: SF64:HITBOX, offset: 0x603899c, symbol: aMaRailwaySignalHitbox }
+
+D_MA_6036520:
+  { type: SF64:HITBOX, offset: 0x60389e0, symbol: D_MA_6036520 }
+
+aMaSwitchTrackHitbox:
+  { type: SF64:HITBOX, offset: 0x6038a54, symbol: aMaSwitchTrackHitbox }
+
+D_MA_6036668:
+  { type: SF64:HITBOX, offset: 0x6038b28, symbol: D_MA_6036668 }
+
+aMaHorizontalLockBarHitbox:
+  { type: SF64:HITBOX, offset: 0x6038bac, symbol: aMaHorizontalLockBarHitbox }
+
+aMaVerticalLockBarHitbox:
+  { type: SF64:HITBOX, offset: 0x6038bc8, symbol: aMaVerticalLockBarHitbox }
+
+aMaProximityLightHitbox:
+  { type: SF64:HITBOX, offset: 0x6038be4, symbol: aMaProximityLightHitbox }
+
+aMaBarrierHitbox:
+  { type: SF64:HITBOX, offset: 0x6038be8, symbol: aMaBarrierHitbox }
+
+aMaFallingBoulderHitbox:
+  { type: SF64:HITBOX, offset: 0x6038c04, symbol: aMaFallingBoulderHitbox }
+
+aMaFloor6Hitbox:
+  { type: SF64:HITBOX, offset: 0x6038c20, symbol: aMaFloor6Hitbox }
+
+aMaActor207Hitbox:
+  { type: SF64:HITBOX, offset: 0x6038c3c, symbol: aMaActor207Hitbox }
+
+D_MA_6036818:
+  { type: SF64:HITBOX, offset: 0x6038cd8, symbol: D_MA_6036818 }
+
+aMaGuillotineHousingHitbox:
+  { type: SF64:HITBOX, offset: 0x6038d54, symbol: aMaGuillotineHousingHitbox }
+
+aMaGuillotineHitbox:
+  { type: SF64:HITBOX, offset: 0x6038da0, symbol: aMaGuillotineHitbox }
+
+aMaRailroadCartHitbox:
+  { type: SF64:HITBOX, offset: 0x6038dbc, symbol: aMaRailroadCartHitbox }
+
+aMaBombDropHitbox:
+  { type: SF64:HITBOX, offset: 0x6038df0, symbol: aMaBombDropHitbox }
+
+aMaSpearHitbox:
+  { type: SF64:HITBOX, offset: 0x6038e0c, symbol: aMaSpearHitbox }
+
+aMaShockBoxHitbox:
+  { type: SF64:HITBOX, offset: 0x6038e28, symbol: aMaShockBoxHitbox }
+
+D_MA_60381D8:
+  { type: SF64:SCRIPT, offset: 0x603a698, symbol: D_MA_60381D8 }

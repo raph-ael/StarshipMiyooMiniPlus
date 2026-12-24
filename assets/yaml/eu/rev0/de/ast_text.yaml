@@ -1,0 +1,40 @@
+# Made by miyoo/tools/eu_yaml.py
+:config:
+  segments:
+    - [0x5, 0xcbd230]
+  header:
+    code:
+      - '#include "assets/ast_text.h"'
+    header:
+      - '#include "gfx.h"'
+      - '#include "sf64object.h"'
+
+aTextMissionNo:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 112, height: 19, offset: 0x5000500, symbol: aTextMissionNo }
+
+aTextEnd:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 32, height: 8, offset: 0x5006ad0, symbol: aTextEnd }
+
+aTextACCOM:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 120, height: 23, offset: 0x50021f0, symbol: aTextACCOM }
+
+aTextPLISHED:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 136, height: 23, offset: 0x5002cc0, symbol: aTextPLISHED }
+
+aTextCOMP:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 96, height: 23, offset: 0x5004480, symbol: aTextCOMP }
+
+aTextLETE:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 80, height: 21, offset: 0x5004d20, symbol: aTextLETE }
+
+aTextEnemiesDown:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 64, height: 25, offset: 0x5001110, symbol: aTextEnemiesDown }
+
+aTextAccumTotal:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 128, height: 10, offset: 0x5001750, symbol: aTextAccumTotal }
+
+aTextStatusOfTeam:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 120, height: 12, offset: 0x5001c50, symbol: aTextStatusOfTeam }
+
+aText_THE_END:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 192, height: 30, offset: 0x5005450, symbol: aText_THE_END }

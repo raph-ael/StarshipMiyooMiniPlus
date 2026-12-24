@@ -1,0 +1,18 @@
+# Made by miyoo/tools/eu_yaml.py
+:config:
+  segments:
+    - [0x6, 0x9891d0]
+  header:
+    code:
+      - '#include "assets/ast_sector_x.h"'
+    header:
+      - '#include "gfx.h"'
+      - '#include "sf64object.h"'
+      - '#include "sf64level.h"'
+      - '#include "sf64event.h"'
+      - '#include "sf64player.h"'
+      - '#include "sf64audio_external.h"'
+      - '#include "sf64mesg.h"'
+
+aSxTitleCardTex:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 184, height: 12, offset: 0x6001080, symbol: aSxTitleCardTex }

@@ -13,7 +13,7 @@ LUS::MemoryStream::MemoryStream() {
 }
 
 LUS::MemoryStream::MemoryStream(char* nBuffer, size_t nBufferSize) : MemoryStream() {
-    mBuffer = std::vector<char>(nBuffer, nBuffer + nBufferSize);
+    mView = nBuffer;
     mBufferSize = nBufferSize;
     mBaseAddress = 0;
 }
@@ -21,8 +21,15 @@ LUS::MemoryStream::MemoryStream(char* nBuffer, size_t nBufferSize) : MemoryStrea
 LUS::MemoryStream::~MemoryStream() {
 }
 
+void LUS::MemoryStream::Own() {
+    if (mView) {
+        mBuffer.assign(mView, mView + mBufferSize);
+        mView = nullptr;
+    }
+}
+
 uint64_t LUS::MemoryStream::GetLength() {
-    return mBuffer.size();
+    return mView ? mBufferSize : mBuffer.size();
 }
 
 void LUS::MemoryStream::Seek(int32_t offset, SeekOffsetType seekType) {
@@ -38,22 +45,23 @@ void LUS::MemoryStream::Seek(int32_t offset, SeekOffsetType seekType) {
 std::unique_ptr<char[]> LUS::MemoryStream::Read(size_t length) {
     std::unique_ptr<char[]> result = std::make_unique<char[]>(length);
 
-    memcpy_s(result.get(), length, &mBuffer[mBaseAddress], length);
+    memcpy_s(result.get(), length, Data() + mBaseAddress, length);
     mBaseAddress += length;
 
     return result;
 }
 
 void LUS::MemoryStream::Read(const char* dest, size_t length) {
-    memcpy_s((void*)dest, length, &mBuffer[mBaseAddress], length);
+    memcpy_s((void*)dest, length, Data() + mBaseAddress, length);
     mBaseAddress += length;
 }
 
 int8_t LUS::MemoryStream::ReadByte() {
-    return mBuffer[mBaseAddress++];
+    return Data()[mBaseAddress++];
 }
 
 void LUS::MemoryStream::Write(char* srcBuffer, size_t length) {
+    Own();
     if (mBaseAddress + length >= mBuffer.size()) {
         mBuffer.resize(mBaseAddress + length);
         mBufferSize += length;
@@ -64,6 +72,7 @@ void LUS::MemoryStream::Write(char* srcBuffer, size_t length) {
 }
 
 void LUS::MemoryStream::WriteByte(int8_t value) {
+    Own();
     if (mBaseAddress >= mBuffer.size()) {
         mBuffer.resize(mBaseAddress + 1);
         mBufferSize = mBaseAddress;
@@ -73,6 +82,7 @@ void LUS::MemoryStream::WriteByte(int8_t value) {
 }
 
 std::vector<char> LUS::MemoryStream::ToVector() {
+    Own();
     return mBuffer;
 }
 

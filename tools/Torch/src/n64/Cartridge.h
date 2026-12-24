@@ -12,6 +12,9 @@ enum class CountryCode {
     Unknown
 };
 
+// Dumps come in three byte orders (.z64, .v64 and .n64), brings them to the first one
+void ToBigEndian(std::vector<uint8_t>& rom);
+
 class Cartridge {
 public:
     explicit Cartridge(const std::vector<uint8_t>& romData)
@@ -25,7 +28,7 @@ public:
     std::string GetHash();
     uint32_t GetCRC();
 private:
-    std::vector<uint8_t> gRomData;
+    const std::vector<uint8_t>& gRomData; // owned by Companion
     CountryCode gCountryCode;
     uint8_t gVersion;
     std::string gGameTitle;

@@ -1,0 +1,130 @@
+# Made by miyoo/tools/eu_yaml.py
+:config:
+  segments:
+    - [0x4, 0x888c10]
+  header:
+    code:
+      - '#include "assets/ast_enmy_space.h"'
+    header:
+      - '#include "gfx.h"'
+      - '#include "sf64object.h"'
+
+aKillerBeeAnim:
+  { type: SF64:ANIM, offset: 0x4000080, symbol: aKillerBeeAnim }
+
+aKillerBeeSkel:
+  { type: SF64:SKELETON, offset: 0x400014c, symbol: aKillerBeeSkel }
+
+aEnmySpMeMora1DL:
+  { type: GFX, offset: 0x4000170, symbol: aEnmySpMeMora1DL }
+
+aSpiderDL:
+  { type: GFX, offset: 0x4000650, symbol: aSpiderDL }
+
+aGammaOnDL:
+  { type: GFX, offset: 0x4000ec0, symbol: aGammaOnDL }
+
+D_ENMY_SPACE_4001108:
+  { type: TEXTURE, format: RGBA16, offset: 0x4001108, width: 16, height: 16, ctype: u16, symbol: D_ENMY_SPACE_4001108 }
+
+aAttacker2DL:
+  { type: GFX, offset: 0x4001310, symbol: aAttacker2DL }
+
+aCommanderTex1:
+  { type: TEXTURE, format: RGBA16, offset: 0x4001a30, width: 16, height: 16, ctype: u16, symbol: aCommanderTex1 }
+
+aCommanderTex2:
+  { type: TEXTURE, format: RGBA16, offset: 0x4001c30, width: 16, height: 16, ctype: u16, symbol: aCommanderTex2 }
+
+aCommanderTex3:
+  { type: TEXTURE, format: RGBA16, offset: 0x4001e30, width: 16, height: 16, ctype: u16, symbol: aCommanderTex3 }
+
+aCommanderTex4:
+  { type: TEXTURE, format: RGBA16, offset: 0x4002030, width: 16, height: 16, ctype: u16, symbol: aCommanderTex4 }
+
+D_ENMY_SPACE_4002230:
+  { type: GFX, offset: 0x4002230, symbol: D_ENMY_SPACE_4002230 }
+
+D_ENMY_SPACE_4002C50:
+  { type: TEXTURE, format: RGBA16, offset: 0x4002c50, width: 16, height: 16, ctype: u16, symbol: D_ENMY_SPACE_4002C50 }
+
+D_ENMY_SPACE_4002E50:
+  { type: TEXTURE, format: RGBA16, offset: 0x4002e50, width: 16, height: 16, ctype: u16, symbol: D_ENMY_SPACE_4002E50 }
+
+aCommanderTex6:
+  { type: TEXTURE, format: RGBA16, offset: 0x4003050, width: 16, height: 16, ctype: u16, symbol: aCommanderTex6 }
+
+D_ENMY_SPACE_4003250:
+  { type: TEXTURE, format: RGBA16, offset: 0x4003250, width: 4, height: 4, ctype: u16, symbol: D_ENMY_SPACE_4003250 }
+
+D_ENMY_SPACE_4003270:
+  { type: TEXTURE, format: RGBA16, offset: 0x4003270, width: 16, height: 16, ctype: u16, symbol: D_ENMY_SPACE_4003270 }
+
+aCommanderTex5:
+  { type: TEXTURE, format: RGBA16, offset: 0x4003470, width: 16, height: 16, ctype: u16, symbol: aCommanderTex5 }
+
+D_ENMY_SPACE_4003670:
+  { type: TEXTURE, format: RGBA16, offset: 0x4003670, width: 8, height: 8, ctype: u16, symbol: D_ENMY_SPACE_4003670 }
+
+D_ENMY_SPACE_4003BD0:
+  { type: GFX, offset: 0x4003bd0, symbol: D_ENMY_SPACE_4003BD0 }
+
+D_ENMY_SPACE_40047E8:
+  { type: TEXTURE, format: RGBA16, offset: 0x40047e8, width: 32, height: 32, ctype: u16, symbol: D_ENMY_SPACE_40047E8 }
+
+D_ENMY_SPACE_4004FE8:
+  { type: TEXTURE, format: RGBA16, offset: 0x4004fe8, width: 64, height: 32, ctype: u16, symbol: D_ENMY_SPACE_4004FE8 }
+
+D_ENMY_SPACE_4005FE8:
+  { type: TEXTURE, format: RGBA16, offset: 0x4005fe8, width: 32, height: 32, ctype: u16, symbol: D_ENMY_SPACE_4005FE8 }
+
+D_ENMY_SPACE_40067E8:
+  { type: TEXTURE, format: RGBA16, offset: 0x40067e8, width: 32, height: 32, ctype: u16, symbol: D_ENMY_SPACE_40067E8 }
+
+D_ENMY_SPACE_40077E8:
+  { type: TEXTURE, format: RGBA16, offset: 0x40077e8, width: 8, height: 8, ctype: u16, symbol: D_ENMY_SPACE_40077E8 }
+
+D_ENMY_SPACE_4007870:
+  { type: GFX, offset: 0x4007870, symbol: D_ENMY_SPACE_4007870 }
+
+D_ENMY_SPACE_4006FE8:
+  { type: TEXTURE, format: RGBA16, offset: 0x4006fe8, width: 32, height: 32, ctype: u16, symbol: D_ENMY_SPACE_4006FE8 }
+
+aEnmySpMeMora2DL:
+  { type: GFX, offset: 0x40084d0, symbol: aEnmySpMeMora2DL }
+
+D_ENMY_SPACE_4008550:
+  { type: TEXTURE, format: RGBA16, offset: 0x4008550, width: 32, height: 32, ctype: u16, symbol: D_ENMY_SPACE_4008550 }
+
+aGammaOffDL:
+  { type: GFX, offset: 0x4008d50, symbol: aGammaOffDL }
+
+aVenomFighter3DL:
+  { type: GFX, offset: 0x4008fa0, symbol: aVenomFighter3DL }
+
+D_ENMY_SPACE_40096B8:
+  { type: TEXTURE, format: RGBA16, offset: 0x40096b8, width: 16, height: 16, ctype: u16, symbol: D_ENMY_SPACE_40096B8 }
+
+D_ENMY_SPACE_40098B8:
+  { type: TEXTURE, format: RGBA16, offset: 0x40098b8, width: 16, height: 16, ctype: u16, symbol: D_ENMY_SPACE_40098B8 }
+
+D_ENMY_SPACE_4009AB8:
+  { type: TEXTURE, format: RGBA16, offset: 0x4009ab8, width: 32, height: 32, ctype: u16, symbol: D_ENMY_SPACE_4009AB8 }
+
+aCruiserGunAnim:
+  { type: SF64:ANIM, offset: 0x400a30c, symbol: aCruiserGunAnim }
+
+aCruiserGunSkel:
+  { type: SF64:SKELETON, offset: 0x400a398, symbol: aCruiserGunSkel }
+
+aEnmySpMeMora3DL:
+  { type: GFX, offset: 0x400a630, symbol: aEnmySpMeMora3DL }
+
+aCommanderDL:
+  { type: GFX, offset: 0x400aae0, symbol: aCommanderDL }
+
+aAttacker3DL:
+  { type: GFX, offset: 0x400b390, symbol: aAttacker3DL }
+
+aAttacker1DL:
+  { type: GFX, offset: 0x400bd20, symbol: aAttacker1DL }

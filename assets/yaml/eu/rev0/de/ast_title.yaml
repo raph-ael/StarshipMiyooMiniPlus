@@ -1,0 +1,28 @@
+# Made by miyoo/tools/eu_yaml.py
+:config:
+  segments:
+    - [0x6, 0xb7bce0]
+  header:
+    code:
+      - '#include "assets/ast_title.h"'
+    header:
+      - '#include "gfx.h"'
+      - '#include "sf64object.h"'
+
+aTitlePressStartTex:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 128, height: 13, offset: 0x6002a60, symbol: aTitlePressStartTex }
+
+aTitleNoControllerTex:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 176, height: 24, offset: 0x6006b50, symbol: aTitleNoControllerTex }
+
+aIntroStarfoxLogoTex:
+  { type: TEXTURE, ctype: u8, format: CI4, width: 144, height: 47, offset: 0x6000000, symbol: aIntroStarfoxLogoTex }
+
+aIntroStarfoxLogoTLUT:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 16, offset: 0x6000d38, symbol: aIntroStarfoxLogoTLUT }
+
+aIntroInTex:
+  { type: TEXTURE, ctype: u8, format: CI4, width: 80, height: 14, offset: 0x6000d60, symbol: aIntroInTex }
+
+aIntroInTLUT:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 16, offset: 0x6000f90, symbol: aIntroInTLUT }

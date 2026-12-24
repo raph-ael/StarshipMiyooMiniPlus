@@ -107,7 +107,8 @@ std::optional<std::shared_ptr<IParsedData>> SF64::TriangleFactory::parse(std::ve
             } else {
                 std::ostringstream offsetSeg;
 
-                offsetSeg << std::uppercase << std::hex << meshOffset;
+                // mesh_name_offset: keeps the names of another version of the game
+                offsetSeg << std::uppercase << std::hex << meshOffset + GetSafeNode<int32_t>(node, "mesh_name_offset", 0);
                 meshSymbol = std::regex_replace(meshSymbol, std::regex(R"(OFFSET)"), offsetSeg.str());
             }
             meshNode["symbol"] = meshSymbol;

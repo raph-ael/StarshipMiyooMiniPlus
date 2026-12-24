@@ -13,7 +13,7 @@ enum class CompType {
 
 class CompTool {
 public:
-    static std::vector<uint8_t> Decompress(std::vector<uint8_t> rom);
+    static std::vector<uint8_t> Decompress(std::vector<uint8_t>& rom);
 private:
     static uint32_t FindFileTable(std::vector<uint8_t>& rom);
     static std::pair<uint32_t, uint32_t> CalculateCRCs(LUS::BinaryWriter& decompFile);

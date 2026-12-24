@@ -1,0 +1,103 @@
+# Made by miyoo/tools/eu_yaml.py
+:config:
+  segments:
+    - [0xf, 0x8a6fb0]
+  header:
+    code:
+      - '#include "assets/ast_star_wolf.h"'
+    header:
+      - '#include "gfx.h"'
+      - '#include "sf64object.h"'
+
+D_STAR_WOLF_F000000:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 44, height: 44, offset: 0xf000000, symbol: D_STAR_WOLF_F000000 }
+
+D_STAR_WOLF_F000F20:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 44, height: 44, offset: 0xf000f20, symbol: D_STAR_WOLF_F000F20 }
+
+D_STAR_WOLF_F001E40:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 44, height: 44, offset: 0xf001e40, symbol: D_STAR_WOLF_F001E40 }
+
+D_STAR_WOLF_F002D60:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 44, height: 44, offset: 0xf002d60, symbol: D_STAR_WOLF_F002D60 }
+
+D_STAR_WOLF_F003C80:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 44, height: 44, offset: 0xf003c80, symbol: D_STAR_WOLF_F003C80 }
+
+D_STAR_WOLF_F004BA0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 44, height: 44, offset: 0xf004ba0, symbol: D_STAR_WOLF_F004BA0 }
+
+D_STAR_WOLF_F005AC0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 44, height: 44, offset: 0xf005ac0, symbol: D_STAR_WOLF_F005AC0 }
+
+D_STAR_WOLF_F0069E0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 44, height: 44, offset: 0xf0069e0, symbol: D_STAR_WOLF_F0069E0 }
+
+D_STAR_WOLF_F007900:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 44, height: 44, offset: 0xf007900, symbol: D_STAR_WOLF_F007900 }
+
+D_STAR_WOLF_F008820:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 44, height: 44, offset: 0xf008820, symbol: D_STAR_WOLF_F008820 }
+
+D_STAR_WOLF_F009740:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 44, height: 44, offset: 0xf009740, symbol: D_STAR_WOLF_F009740 }
+
+D_STAR_WOLF_F00A660:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 44, height: 44, offset: 0xf00a660, symbol: D_STAR_WOLF_F00A660 }
+
+D_STAR_WOLF_F00B580:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 44, height: 44, offset: 0xf00b580, symbol: D_STAR_WOLF_F00B580 }
+
+D_STAR_WOLF_F00C4A0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 44, height: 44, offset: 0xf00c4a0, symbol: D_STAR_WOLF_F00C4A0 }
+
+D_STAR_WOLF_F00D3C0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 44, height: 44, offset: 0xf00d3c0, symbol: D_STAR_WOLF_F00D3C0 }
+
+D_STAR_WOLF_F00E2E0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 44, height: 44, offset: 0xf00e2e0, symbol: D_STAR_WOLF_F00E2E0 }
+
+aStarWolfStandardShipDL:
+  { type: GFX, offset: 0xf00f200, symbol: aStarWolfStandardShipDL }
+
+D_STAR_WOLF_F0101D0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0xf0101d0, symbol: D_STAR_WOLF_F0101D0 }
+
+D_STAR_WOLF_F011E80:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 8, height: 8, offset: 0xf011e80, symbol: D_STAR_WOLF_F011E80 }
+
+D_STAR_WOLF_F011680:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0xf011680, symbol: D_STAR_WOLF_F011680 }
+
+aStarWolfUpgradedShipDL:
+  { type: GFX, offset: 0xf0103d0, symbol: aStarWolfUpgradedShipDL }
+
+D_STAR_WOLF_F011F00:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0xf011f00, symbol: D_STAR_WOLF_F011F00 }
+
+D_STAR_WOLF_F012700:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0xf012700, symbol: D_STAR_WOLF_F012700 }
+
+D_STAR_WOLF_F012F00:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0xf012f00, symbol: D_STAR_WOLF_F012F00 }
+
+D_STAR_WOLF_F013100:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 8, height: 8, offset: 0xf013100, symbol: D_STAR_WOLF_F013100 }
+
+D_STAR_WOLF_F013180:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0xf013180, symbol: D_STAR_WOLF_F013180 }
+
+D_STAR_WOLF_F013980:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0xf013980, symbol: D_STAR_WOLF_F013980 }
+
+aStarWolfRadarMarkDL:
+  { type: GFX, offset: 0xf014180, symbol: aStarWolfRadarMarkDL }
+
+D_STAR_WOLF_F014208:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 16, height: 16, offset: 0xf014208, symbol: D_STAR_WOLF_F014208 }
+
+aStarWolfShadowDL:
+  { type: GFX, offset: 0xf014310, symbol: aStarWolfShadowDL }
+
+aStarWolfShadowTex:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 32, height: 32, offset: 0xf014398, symbol: aStarWolfShadowTex }

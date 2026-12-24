@@ -48,6 +48,9 @@ std::shared_ptr<File> ArchiveManager::LoadFile(const std::string& filePath) {
 }
 
 std::shared_ptr<File> ArchiveManager::LoadFile(uint64_t hash) {
+    if (const auto redirected = mRedirects.find(hash); redirected != mRedirects.end()) {
+        hash = redirected->second;
+    }
     auto archive = mFileToArchive[hash];
     if (archive == nullptr) {
         return nullptr;
@@ -279,6 +282,30 @@ std::shared_ptr<Archive> ArchiveManager::AddArchive(std::shared_ptr<Archive> arc
         }
     }
     return archive;
+}
+
+size_t ArchiveManager::SetVariant(const std::string& folder) {
+    mRedirects.clear();
+    if (folder.empty()) {
+        return 0;
+    }
+    const std::string prefix = folder + "/";
+    for (const auto& [hash, path] : mHashes) {
+        if (path.compare(0, prefix.size(), prefix) != 0) {
+            continue;
+        }
+        const auto original = CRC64(path.c_str() + prefix.size());
+        const auto found = mFileToArchive.find(original);
+        // A file from a later archive (a mod) wins over the variant
+        if (found == mFileToArchive.end() || found->second == mFileToArchive[hash]) {
+            mRedirects[original] = hash;
+        }
+    }
+    return mRedirects.size();
+}
+
+bool ArchiveManager::HasVariant(const std::string& filePath) const {
+    return mRedirects.contains(CRC64(filePath.c_str()));
 }
 
 bool ArchiveManager::IsGameVersionValid(uint32_t gameVersion) {

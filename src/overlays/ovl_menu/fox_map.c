@@ -5526,6 +5526,9 @@ void Map_801A9A8C(void) {
             missionNoTex = aLargeText_6;
             planetIdx = 13;
             break;
+
+        default: // Venom has no card
+            return;
     }
 
     RCP_SetupDL(&gMasterDisp, SETUPDL_83_OPTIONAL);

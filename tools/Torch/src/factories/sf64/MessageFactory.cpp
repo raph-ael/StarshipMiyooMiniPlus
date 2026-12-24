@@ -42,6 +42,11 @@ std::vector<std::string> gCharCodeEnums = {
     "_w", "_x", "_y", "_z", "EXM", "QST", "DSH", "CMA",
     "PRD", "_0", "_1", "_2", "_3", "_4", "_5", "_6",
     "_7", "_8", "_9", "APS", "LPR", "RPR", "CLN", "PIP",
+    // European game
+    "_e_acute", "_a_grave", "_e_hat", "_i_hat", "_o_hat", "_i_umlaut", "_u_hat", "_c_cedilla",
+    "_a_hat", "_u_grave", "_u_umlaut", "_o_umlaut", "_a_umlaut", "_eszett", "_U_UMLAUT", "_111",
+    "_112", "_113", "_114", "_115", "_116", "_117", "_118", "_119",
+    "_120", "_121", "_122", "_123", "_124", "_125", "_126", "_127",
 };
 
 std::unordered_map<std::string, std::string> ASCIITable = {
@@ -65,6 +70,11 @@ std::vector<std::string> gASCIIFullTable = {
     "w", "x", "y", "z", "!", "?", "-", ",",
     ".", "0", "1", "2", "3", "4", "5", "6",
     "7", "8", "9", "'", "(", ")", ":", "|",
+    // European game
+    "é", "à", "ê", "î", "ô", "ï", "û", "ç",
+    "â", "ú", "ü", "ö", "ä", "ß", "Ü", "?111",
+    "?112", "?113", "?114", "?115", "?116", "?117", "?118", "?119",
+    "?120", "?121", "?122", "?123", "?124", "?125", "?126", "?127",
 };
 
 ExportResult SF64::MessageHeaderExporter::Export(std::ostream &write, std::shared_ptr<IParsedData> raw, std::string& entryName, YAML::Node &node, std::string* replacement) {
@@ -190,6 +200,10 @@ std::optional<std::shared_ptr<IParsedData>> SF64::MessageFactory::parse(std::vec
         c = reader.ReadUInt16();
         message.push_back(c);
 
+        if(c >= gCharCodeEnums.size()) {
+            SPDLOG_ERROR("Unknown character {} in a message", c);
+            return std::nullopt;
+        }
         std::string enumCode = gCharCodeEnums[c];
         if((enumCode.find("SP") != std::string::npos) && whitespace.empty()) {
             whitespace = " ";

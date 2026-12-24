@@ -1,0 +1,82 @@
+# Made by miyoo/tools/eu_yaml.py
+:config:
+  segments:
+    - [0xe, 0x895120]
+  header:
+    code:
+      - '#include "assets/ast_great_fox.h"'
+    header:
+      - '#include "gfx.h"'
+      - '#include "sf64object.h"'
+
+aGreatFoxIntactDL:
+  { type: GFX, offset: 0xe000000, symbol: aGreatFoxIntactDL }
+
+D_GREAT_FOX_E0094B0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0xe0094b0, symbol: D_GREAT_FOX_E0094B0 }
+
+D_GREAT_FOX_E009CB0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 64, height: 32, offset: 0xe009cb0, symbol: D_GREAT_FOX_E009CB0 }
+
+D_GREAT_FOX_E00ACB0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0xe00acb0, symbol: D_GREAT_FOX_E00ACB0 }
+
+D_GREAT_FOX_E00B4B0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 8, height: 8, offset: 0xe00b4b0, symbol: D_GREAT_FOX_E00B4B0 }
+
+D_GREAT_FOX_E00B530:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 8, height: 8, offset: 0xe00b530, symbol: D_GREAT_FOX_E00B530 }
+
+D_GREAT_FOX_E00B5B0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0xe00b5b0, symbol: D_GREAT_FOX_E00B5B0 }
+
+D_GREAT_FOX_E00BDB0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 64, height: 32, offset: 0xe00bdb0, symbol: D_GREAT_FOX_E00BDB0 }
+
+D_GREAT_FOX_E00CDB0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0xe00cdb0, symbol: D_GREAT_FOX_E00CDB0 }
+
+D_GREAT_FOX_E00CFB0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0xe00cfb0, symbol: D_GREAT_FOX_E00CFB0 }
+
+D_GREAT_FOX_E00D7B0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0xe00d7b0, symbol: D_GREAT_FOX_E00D7B0 }
+
+D_GREAT_FOX_E007430:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 8, height: 8, offset: 0xe007430, symbol: D_GREAT_FOX_E007430 }
+
+aGreatFoxDamagedDL:
+  { type: GFX, offset: 0xe003ab0, symbol: aGreatFoxDamagedDL }
+
+D_GREAT_FOX_E0074B0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 64, height: 32, offset: 0xe0074b0, symbol: D_GREAT_FOX_E0074B0 }
+
+D_GREAT_FOX_E0084B0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0xe0084b0, symbol: D_GREAT_FOX_E0084B0 }
+
+D_GREAT_FOX_E008CB0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0xe008cb0, symbol: D_GREAT_FOX_E008CB0 }
+
+D_GREAT_FOX_E00DFB0:
+  { type: GFX, offset: 0xe00dfb0, symbol: D_GREAT_FOX_E00DFB0 }
+
+D_GREAT_FOX_E00E078:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 8, height: 8, offset: 0xe00e078, symbol: D_GREAT_FOX_E00E078 }
+
+D_GREAT_FOX_E00E100:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 44, height: 44, offset: 0xe00e100, symbol: D_GREAT_FOX_E00E100 }
+
+D_GREAT_FOX_E00F020:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 44, height: 44, offset: 0xe00f020, symbol: D_GREAT_FOX_E00F020 }
+
+D_GREAT_FOX_E00FF40:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 44, height: 44, offset: 0xe00ff40, symbol: D_GREAT_FOX_E00FF40 }
+
+D_GREAT_FOX_E010E60:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 44, height: 44, offset: 0xe010e60, symbol: D_GREAT_FOX_E010E60 }
+
+D_GREAT_FOX_E011D80:
+  { type: GFX, offset: 0xe011d80, symbol: D_GREAT_FOX_E011D80 }
+
+D_GREAT_FOX_E011E08:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 8, height: 8, offset: 0xe011e08, symbol: D_GREAT_FOX_E011E08 }

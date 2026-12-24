@@ -1,0 +1,205 @@
+# Made by miyoo/tools/eu_yaml.py
+:config:
+  segments:
+    - [0x3, 0x819c40]
+  header:
+    code:
+      - '#include "assets/ast_arwing.h"'
+    header:
+      - '#include "gfx.h"'
+      - '#include "sf64object.h"'
+
+aArwingLifeIconTex:
+  { type: TEXTURE, format: CI4, offset: 0x3000000, width: 16, height: 16, ctype: u8, tlut: 0x3000080, symbol: aArwingLifeIconTex }
+
+aArwingLifeIconTLUT:
+  { type: TEXTURE, format: TLUT, offset: 0x3000080, colors: 8, ctype: u16, symbol: aArwingLifeIconTLUT }
+
+aAwFoxHeadDL:
+  { type: GFX, offset: 0x3000090, symbol: aAwFoxHeadDL }
+
+aAwJamesHeadDL:
+  { type: GFX, offset: 0x3001c90, symbol: aAwJamesHeadDL }
+
+D_arwing_3003960:
+  { type: TEXTURE, format: RGBA16, offset: 0x3003960, width: 8, height: 8, ctype: u16, symbol: D_arwing_3003960 }
+
+D_arwing_30039E0:
+  { type: TEXTURE, format: RGBA16, offset: 0x30039e0, width: 8, height: 8, ctype: u16, symbol: D_arwing_30039E0 }
+
+D_arwing_3003A60:
+  { type: TEXTURE, format: RGBA16, offset: 0x3003a60, width: 8, height: 8, ctype: u16, symbol: D_arwing_3003A60 }
+
+D_arwing_3003AE0:
+  { type: TEXTURE, format: RGBA16, offset: 0x3003ae0, width: 8, height: 8, ctype: u16, symbol: D_arwing_3003AE0 }
+
+D_arwing_3003B60:
+  { type: TEXTURE, format: RGBA16, offset: 0x3003b60, width: 8, height: 8, ctype: u16, symbol: D_arwing_3003B60 }
+
+D_arwing_3003BE0:
+  { type: TEXTURE, format: RGBA16, offset: 0x3003be0, width: 8, height: 8, ctype: u16, symbol: D_arwing_3003BE0 }
+
+D_arwing_3003C60:
+  { type: TEXTURE, format: RGBA16, offset: 0x3003c60, width: 8, height: 8, ctype: u16, symbol: D_arwing_3003C60 }
+
+aAwPeppyHeadDL:
+  { type: GFX, offset: 0x3003ce0, symbol: aAwPeppyHeadDL }
+
+aAwSlippyHeadDL:
+  { type: GFX, offset: 0x3005ab0, symbol: aAwSlippyHeadDL }
+
+D_arwing_30074D0:
+  { type: TEXTURE, format: RGBA16, offset: 0x30074d0, width: 8, height: 8, ctype: u16, symbol: D_arwing_30074D0 }
+
+D_arwing_3007550:
+  { type: TEXTURE, format: RGBA16, offset: 0x3007550, width: 8, height: 8, ctype: u16, symbol: D_arwing_3007550 }
+
+D_arwing_30075D0:
+  { type: TEXTURE, format: RGBA16, offset: 0x30075d0, width: 8, height: 8, ctype: u16, symbol: D_arwing_30075D0 }
+
+aArwingItemLasersDL:
+  { type: GFX, offset: 0x3007650, symbol: aArwingItemLasersDL }
+
+ast_arwing_seg3_vtx_7A20:
+  { type: VTX, offset: 0x3007a20, count: 244, symbol: ast_arwing_seg3_vtx_7A20 }
+
+D_arwing_3008960:
+  { type: TEXTURE, format: RGBA16, offset: 0x3008960, width: 64, height: 32, ctype: u16, symbol: D_arwing_3008960 }
+
+D_arwing_3009960:
+  { type: TEXTURE, format: RGBA16, offset: 0x3009960, width: 16, height: 16, ctype: u16, symbol: D_arwing_3009960 }
+
+aAwBodyDL:
+  { type: GFX, offset: 0x3009b60, symbol: aAwBodyDL }
+
+D_arwing_300AC48:
+  { type: TEXTURE, format: RGBA16, offset: 0x300ac48, width: 32, height: 32, ctype: u16, symbol: D_arwing_300AC48 }
+
+D_arwing_300B448:
+  { type: TEXTURE, format: RGBA16, offset: 0x300b448, width: 32, height: 32, ctype: u16, symbol: D_arwing_300B448 }
+
+D_arwing_300BC48:
+  { type: TEXTURE, format: RGBA16, offset: 0x300bc48, width: 32, height: 32, ctype: u16, symbol: D_arwing_300BC48 }
+
+D_arwing_300C448:
+  { type: TEXTURE, format: RGBA16, offset: 0x300c448, width: 32, height: 32, ctype: u16, symbol: D_arwing_300C448 }
+
+D_arwing_300CC48:
+  { type: TEXTURE, format: RGBA16, offset: 0x300cc48, width: 32, height: 32, ctype: u16, symbol: D_arwing_300CC48 }
+
+D_arwing_300D448:
+  { type: TEXTURE, format: RGBA16, offset: 0x300d448, width: 32, height: 32, ctype: u16, symbol: D_arwing_300D448 }
+
+D_arwing_300DC48:
+  { type: TEXTURE, format: RGBA16, offset: 0x300dc48, width: 32, height: 32, ctype: u16, symbol: D_arwing_300DC48 }
+
+D_arwing_300E448:
+  { type: TEXTURE, format: RGBA16, offset: 0x300e448, width: 32, height: 32, ctype: u16, symbol: D_arwing_300E448 }
+
+D_arwing_300EC48:
+  { type: TEXTURE, format: RGBA16, offset: 0x300ec48, width: 32, height: 32, ctype: u16, symbol: D_arwing_300EC48 }
+
+D_arwing_300F448:
+  { type: TEXTURE, format: RGBA16, offset: 0x300f448, width: 64, height: 32, ctype: u16, symbol: D_arwing_300F448 }
+
+D_arwing_3010448:
+  { type: TEXTURE, format: RGBA16, offset: 0x3010448, width: 64, height: 32, ctype: u16, symbol: D_arwing_3010448 }
+
+aAwLaserGun1DL:
+  { type: GFX, offset: 0x3011720, symbol: aAwLaserGun1DL }
+
+aAwLaserGun2DL:
+  { type: GFX, offset: 0x3011450, symbol: aAwLaserGun2DL }
+
+D_arwing_30119F0:
+  { type: TEXTURE, format: RGBA16, offset: 0x30119f0, width: 32, height: 32, ctype: u16, symbol: D_arwing_30119F0 }
+
+D_arwing_30121F0:
+  { type: TEXTURE, format: RGBA16, offset: 0x30121f0, width: 32, height: 32, ctype: u16, symbol: D_arwing_30121F0 }
+
+D_arwing_30129F0:
+  { type: TEXTURE, format: RGBA16, offset: 0x30129f0, width: 32, height: 32, ctype: u16, symbol: D_arwing_30129F0 }
+
+aAwCockpitViewDL:
+  { type: GFX, offset: 0x30131f0, symbol: aAwCockpitViewDL }
+
+D_arwing_30137E8:
+  { type: TEXTURE, format: RGBA16, offset: 0x30137e8, width: 32, height: 32, ctype: u16, symbol: D_arwing_30137E8 }
+
+D_arwing_3013FE8:
+  { type: TEXTURE, format: RGBA16, offset: 0x3013fe8, width: 32, height: 32, ctype: u16, symbol: D_arwing_3013FE8 }
+
+D_arwing_30147E8:
+  { type: TEXTURE, format: RGBA16, offset: 0x30147e8, width: 16, height: 32, ctype: u16, symbol: D_arwing_30147E8 }
+
+aAwRightWingBrokenDL:
+  { type: GFX, offset: 0x3014bf0, symbol: aAwRightWingBrokenDL }
+
+D_arwing_3014F20:
+  { type: TEXTURE, format: RGBA16, offset: 0x3014f20, width: 16, height: 16, ctype: u16, symbol: D_arwing_3014F20 }
+
+aAwLeftWingBrokenDL:
+  { type: GFX, offset: 0x3015120, symbol: aAwLeftWingBrokenDL }
+
+aAwFlap1DL:
+  { type: GFX, offset: 0x30155e0, symbol: aAwFlap1DL }
+
+aAwFlap2DL:
+  { type: GFX, offset: 0x30154a0, symbol: aAwFlap2DL }
+
+aAwFlap3DL:
+  { type: GFX, offset: 0x3015730, symbol: aAwFlap3DL }
+
+aAwFlap4DL:
+  { type: GFX, offset: 0x3015880, symbol: aAwFlap4DL }
+
+D_arwing_3015AF4:
+  { type: SF64:ANIM, offset: 0x3015af4, symbol: D_arwing_3015AF4 }
+
+D_arwing_3015C28:
+  { type: SF64:ANIM, offset: 0x3015c28, symbol: D_arwing_3015C28 }
+
+D_arwing_3015D68:
+  { type: SF64:ANIM, offset: 0x3015d68, symbol: D_arwing_3015D68 }
+
+aAwRightWingDL:
+  { type: GFX, offset: 0x3015d80, symbol: aAwRightWingDL }
+
+D_arwing_30163C4:
+  { type: SF64:ANIM, offset: 0x30163c4, symbol: D_arwing_30163C4 }
+
+D_arwing_3016610:
+  { type: SF64:SKELETON, offset: 0x3016610, symbol: D_arwing_3016610 }
+
+aAwLeftWingDL:
+  { type: GFX, offset: 0x3016660, symbol: aAwLeftWingDL }
+
+D_arwing_3016B30:
+  { type: GFX, offset: 0x3016b30, symbol: D_arwing_3016B30 }
+
+D_arwing_3016BB8:
+  { type: TEXTURE, format: IA8, offset: 0x3016bb8, width: 16, height: 16, ctype: u8, symbol: D_arwing_3016BB8 }
+
+aAwFalcoHeadDL:
+  { type: GFX, offset: 0x3016cc0, symbol: aAwFalcoHeadDL }
+
+D_arwing_30182C8:
+  { type: TEXTURE, format: RGBA16, offset: 0x30182c8, width: 8, height: 8, ctype: u16, symbol: D_arwing_30182C8 }
+
+D_arwing_3018348:
+  { type: TEXTURE, format: RGBA16, offset: 0x3018348, width: 8, height: 8, ctype: u16, symbol: D_arwing_3018348 }
+
+D_arwing_30183D0:
+  { type: GFX, offset: 0x30183d0, symbol: D_arwing_30183D0 }
+
+aWindshieldClouldReflextionTex:
+  { type: TEXTURE, format: RGBA16, offset: 0x30184d8, width: 64, height: 32, ctype: u16, symbol: aWindshieldClouldReflextionTex }
+
+D_ARWING_BLOB_1:
+  { type: BLOB, offset: 0x30194d8, size: 8, symbol: D_ARWING_BLOB_1 }
+
+D_arwing_30194E0:
+  { type: GFX, offset: 0x30194e0, symbol: D_arwing_30194E0 }
+
+D_arwing_30195E8:
+  { type: TEXTURE, format: RGBA16, offset: 0x30195e8, width: 32, height: 32, ctype: u16, symbol: D_arwing_30195E8 }

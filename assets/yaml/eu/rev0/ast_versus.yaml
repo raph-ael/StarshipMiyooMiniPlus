@@ -1,0 +1,759 @@
+# Made by miyoo/tools/eu_yaml.py
+:config:
+  segments:
+    - [0x3, 0x843310]
+  header:
+    code:
+      - '#include "assets/ast_versus.h"'
+    header:
+      - '#include "gfx.h"'
+      - '#include "sf64object.h"'
+      - '#include "sf64level.h"'
+      - '#include "sf64event.h"'
+      - '#include "sf64player.h"'
+      - '#include "sf64audio_external.h"'
+      - '#include "sf64mesg.h"'
+
+D_versus_3000140:
+  { type: TEXTURE, ctype: u8, format: CI4, width: 16, height: 16, offset: 0x3018200, symbol: D_versus_3000140, tlut: 0x3018280 }
+
+D_versus_30001C0:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 16, offset: 0x3018280, symbol: D_versus_30001C0 }
+
+D_versus_30001E0:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 64, height: 19, offset: 0x3008d40, symbol: D_versus_30001E0 }
+
+D_versus_3000380:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 256, offset: 0x3009200, symbol: D_versus_3000380 }
+
+D_versus_30003A0:
+  { type: TEXTURE, ctype: u8, format: CI4, width: 64, height: 10, offset: 0x3018b80, symbol: D_versus_30003A0 }
+
+D_versus_30004E0:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 17, offset: 0x3018cc0, symbol: D_versus_30004E0 }
+
+D_versus_3000510:
+  { type: TEXTURE, ctype: u8, format: CI4, width: 80, height: 10, offset: 0x3018ce0, symbol: D_versus_3000510 }
+
+D_versus_30006A0:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 17, offset: 0x3018e70, symbol: D_versus_30006A0 }
+
+D_versus_30006D0:
+  { type: TEXTURE, ctype: u8, format: CI4, width: 64, height: 10, offset: 0x3018e90, symbol: D_versus_30006D0 }
+
+D_versus_3000810:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 17, offset: 0x3018fd0, symbol: D_versus_3000810 }
+
+D_versus_3000900:
+  { type: TEXTURE, ctype: u8, format: CI4, width: 32, height: 15, offset: 0x30197d0, symbol: D_versus_3000900, tlut: 0x30198c0 }
+
+D_versus_30009F0:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 16, offset: 0x30198c0, symbol: D_versus_30009F0 }
+
+aVsBoostGaugeFrameTex:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 32, height: 5, offset: 0x30175c0, symbol: aVsBoostGaugeFrameTex }
+
+aVsShieldGaugeFrameTex:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 80, height: 26, offset: 0x3017760, symbol: aVsShieldGaugeFrameTex }
+
+aVsStarTex:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 8, height: 8, offset: 0x3018080, symbol: aVsStarTex }
+
+D_versus_3001420:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 256, height: 42, offset: 0x3001a50, symbol: D_versus_3001420, tlut: 0x3004450 }
+
+D_versus_3003E20:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 248, offset: 0x3004450, symbol: D_versus_3003E20 }
+
+D_versus_3004010:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 136, height: 25, offset: 0x3009230, symbol: D_versus_3004010, tlut: 0x3009f78 }
+
+D_versus_3004D58:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 256, offset: 0x3009f78, symbol: D_versus_3004D58 }
+
+D_versus_3004F60:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 152, height: 25, offset: 0x300b750, symbol: D_versus_3004F60, tlut: 0x300c628 }
+
+D_versus_3005E38:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 256, offset: 0x300c628, symbol: D_versus_3005E38 }
+
+D_versus_3006040:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 104, height: 25, offset: 0x300c830, symbol: D_versus_3006040, tlut: 0x300d258 }
+
+D_versus_3006A68:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 248, offset: 0x300d258, symbol: D_versus_3006A68 }
+
+D_versus_3006C60:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 96, height: 23, offset: 0x3010b70, symbol: D_versus_3006C60, tlut: 0x3011410 }
+
+D_versus_3007500:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 224, offset: 0x3011410, symbol: D_versus_3007500 }
+
+D_versus_30076C0:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 152, height: 25, offset: 0x30115d0, symbol: D_versus_30076C0, tlut: 0x30124a8 }
+
+D_versus_3008598:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 256, offset: 0x30124a8, symbol: D_versus_3008598 }
+
+D_versus_30087A0:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 40, height: 40, offset: 0x30126b0, symbol: D_versus_30087A0, tlut: 0x3012cf0 }
+
+D_versus_3008DE0:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 112, offset: 0x3012cf0, symbol: D_versus_3008DE0 }
+
+D_versus_3008EC0:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 64, height: 40, offset: 0x3012dd0, symbol: D_versus_3008EC0, tlut: 0x30137d0 }
+
+D_versus_30098C0:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 104, offset: 0x30137d0, symbol: D_versus_30098C0 }
+
+D_versus_3009990:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 64, height: 40, offset: 0x30138a0, symbol: D_versus_3009990, tlut: 0x30142a0 }
+
+D_versus_300A390:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 112, offset: 0x30142a0, symbol: D_versus_300A390 }
+
+D_versus_300A470:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 152, height: 23, offset: 0x3014380, symbol: D_versus_300A470, tlut: 0x3015128 }
+
+D_versus_300B218:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 232, offset: 0x3015128, symbol: D_versus_300B218 }
+
+D_versus_300B3F0:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 168, height: 25, offset: 0x3015300, symbol: D_versus_300B3F0, tlut: 0x3016368 }
+
+D_versus_300C458:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 256, offset: 0x3016368, symbol: D_versus_300C458 }
+
+aVsBoostGaugeCoolTex:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 24, height: 3, offset: 0x3016570, symbol: aVsBoostGaugeCoolTex, tlut: 0x30165b8 }
+
+aVsBoostGaugeCoolTLUT:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 16, offset: 0x30165b8, symbol: aVsBoostGaugeCoolTLUT }
+
+aVsBoostGaugeOverheatTex:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 24, height: 3, offset: 0x30165e0, symbol: aVsBoostGaugeOverheatTex, tlut: 0x3016628 }
+
+aVsBoostGaugeOverheatTLUT:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 24, offset: 0x3016628, symbol: aVsBoostGaugeOverheatTLUT }
+
+aVsShieldGaugeTex:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 48, height: 4, offset: 0x3016660, symbol: aVsShieldGaugeTex, tlut: 0x3016720 }
+
+aVsShieldGaugeTLUT:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 40, offset: 0x3016720, symbol: aVsShieldGaugeTLUT }
+
+D_versus_300D550:
+  { type: GFX, offset: 0x30199f0, symbol: D_versus_300D550 }
+
+D_versus_300DE80:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x301a320, symbol: D_versus_300DE80 }
+
+D_versus_300E080:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x301a520, symbol: D_versus_300E080 }
+
+D_versus_300E280:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 16, offset: 0x301a720, symbol: D_versus_300E280 }
+
+D_versus_300E680:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x301ab20, symbol: D_versus_300E680 }
+
+D_versus_300E880:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x301ad20, symbol: D_versus_300E880 }
+
+D_versus_300EA80:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x301af20, symbol: D_versus_300EA80 }
+
+D_versus_300EC80:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x301b120, symbol: D_versus_300EC80 }
+
+D_versus_300EE80:
+  { type: GFX, offset: 0x301b320, symbol: D_versus_300EE80 }
+
+aVsLandmasterModelDL:
+  { type: GFX, offset: 0x301c020, symbol: aVsLandmasterModelDL }
+
+D_versus_3010690:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x301cb30, symbol: D_versus_3010690 }
+
+D_versus_3010890:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x301cd30, symbol: D_versus_3010890 }
+
+D_versus_3010A90:
+  { type: GFX, offset: 0x301cf30, symbol: D_versus_3010A90 }
+
+D_versus_3011470:
+  { type: GFX, offset: 0x301d910, symbol: D_versus_3011470 }
+
+D_versus_3011E40:
+  { type: GFX, offset: 0x301e2e0, symbol: D_versus_3011E40 }
+
+D_versus_3011ED0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 64, height: 32, offset: 0x301e370, symbol: D_versus_3011ED0 }
+
+aVsSpaceJunk3DL:
+  { type: GFX, offset: 0x301f370, symbol: aVsSpaceJunk3DL }
+
+aVsSpaceJunk2DL:
+  { type: GFX, offset: 0x301fa20, symbol: aVsSpaceJunk2DL }
+
+aVsSpaceJunk1DL:
+  { type: GFX, offset: 0x301fc20, symbol: aVsSpaceJunk1DL }
+
+D_versus_3013F50:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 32, height: 32, offset: 0x30203f0, symbol: D_versus_3013F50, tlut: 0x30207f0 }
+
+D_versus_3014350:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 224, offset: 0x30207f0, symbol: D_versus_3014350 }
+
+D_versus_3014510:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 8, height: 8, offset: 0x30209b0, symbol: D_versus_3014510, tlut: 0x30209f0 }
+
+D_versus_3014550:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 32, offset: 0x30209f0, symbol: D_versus_3014550 }
+
+D_versus_3014590:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 16, height: 16, offset: 0x3020a30, symbol: D_versus_3014590, tlut: 0x3020b30 }
+
+D_versus_3014690:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 16, offset: 0x3020b30, symbol: D_versus_3014690 }
+
+D_versus_30146B0:
+  { type: GFX, offset: 0x3020b50, symbol: D_versus_30146B0 }
+
+D_versus_3014740:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 64, height: 32, offset: 0x3020be0, symbol: D_versus_3014740 }
+
+D_versus_3015740:
+  { type: GFX, offset: 0x3021be0, symbol: D_versus_3015740 }
+
+D_versus_3015898:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x3021d38, symbol: D_versus_3015898 }
+
+D_versus_30160A0:
+  { type: GFX, offset: 0x3022540, symbol: D_versus_30160A0 }
+
+D_versus_30162F8:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x3022798, symbol: D_versus_30162F8 }
+
+aVsKaFlBaseDL:
+  { type: GFX, offset: 0x3022fa0, symbol: aVsKaFlBaseDL }
+
+D_versus_3016DC0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x3023260, symbol: D_versus_3016DC0 }
+
+D_versus_3016FC0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x3023460, symbol: D_versus_3016FC0 }
+
+D_versus_30171C0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x3023660, symbol: D_versus_30171C0 }
+
+aVsPyramid1DL:
+  { type: GFX, offset: 0x3023860, symbol: aVsPyramid1DL }
+
+aVsPyramid2DL:
+  { type: GFX, offset: 0x3023980, symbol: aVsPyramid2DL }
+
+aVsBuildingDL:
+  { type: GFX, offset: 0x3023aa0, symbol: aVsBuildingDL }
+
+D_versus_3017800:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x3023ca0, symbol: D_versus_3017800 }
+
+D_versus_3018000:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x30244a0, symbol: D_versus_3018000 }
+
+D_versus_3018800:
+  { type: GFX, offset: 0x3024ca0, symbol: D_versus_3018800 }
+
+D_versus_3018D60:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x3025200, symbol: D_versus_3018D60 }
+
+D_versus_3019560:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x3025a00, symbol: D_versus_3019560 }
+
+D_versus_3019D60:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x3026200, symbol: D_versus_3019D60 }
+
+D_versus_301A560:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x3026a00, symbol: D_versus_301A560 }
+
+D_versus_301AD60:
+  { type: GFX, offset: 0x3027200, symbol: D_versus_301AD60 }
+
+D_versus_301ADE8:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 16, height: 16, offset: 0x3027288, symbol: D_versus_301ADE8 }
+
+D_versus_301AEF0:
+  { type: GFX, offset: 0x3027390, symbol: D_versus_301AEF0 }
+
+D_versus_301AF78:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 16, height: 16, offset: 0x3027418, symbol: D_versus_301AF78 }
+
+aVsArchDL:
+  { type: GFX, offset: 0x3027520, symbol: aVsArchDL }
+
+D_versus_301B438:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x30278d8, symbol: D_versus_301B438 }
+
+D_versus_301B640:
+  { type: GFX, offset: 0x3027ae0, symbol: D_versus_301B640 }
+
+D_versus_301B6E0:
+  { type: GFX, offset: 0x3027b80, symbol: D_versus_301B6E0 }
+
+D_versus_301B768:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x3027c08, symbol: D_versus_301B768 }
+
+D_versus_301C0A4:
+  { type: SF64:ANIM, offset: 0x3028544, symbol: D_versus_301C0A4 }
+
+D_versus_301C3A8:
+  { type: SF64:ANIM, offset: 0x3028848, symbol: D_versus_301C3A8 }
+
+aVsOnFootFalcoSkel:
+  { type: SF64:SKELETON, offset: 0x3028ab4, symbol: aVsOnFootFalcoSkel }
+
+D_versus_301C79C:
+  { type: SF64:ANIM, offset: 0x3028c3c, symbol: D_versus_301C79C }
+
+D_versus_301C9B0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x3028e50, symbol: D_versus_301C9B0 }
+
+D_versus_301CCE4:
+  { type: SF64:ANIM, offset: 0x3029184, symbol: D_versus_301CCE4 }
+
+D_versus_301CFEC:
+  { type: SF64:ANIM, offset: 0x302948c, symbol: D_versus_301CFEC }
+
+aVsOnFootFoxSkel:
+  { type: SF64:SKELETON, offset: 0x30296f8, symbol: aVsOnFootFoxSkel }
+
+D_versus_301D3DC:
+  { type: SF64:ANIM, offset: 0x302987c, symbol: D_versus_301D3DC }
+
+D_versus_301D568:
+  { type: SF64:ANIM, offset: 0x3029a08, symbol: D_versus_301D568 }
+
+D_versus_301D888:
+  { type: SF64:ANIM, offset: 0x3029d28, symbol: D_versus_301D888 }
+
+aVsOnFootPeppySkel:
+  { type: SF64:SKELETON, offset: 0x302a034, symbol: aVsOnFootPeppySkel }
+
+D_versus_301DD6C:
+  { type: SF64:ANIM, offset: 0x302a20c, symbol: D_versus_301DD6C }
+
+D_versus_301DEA4:
+  { type: SF64:ANIM, offset: 0x302a344, symbol: D_versus_301DEA4 }
+
+D_versus_301E19C:
+  { type: SF64:ANIM, offset: 0x302a63c, symbol: D_versus_301E19C }
+
+aVsOnFootSlippySkel:
+  { type: SF64:SKELETON, offset: 0x302a888, symbol: aVsOnFootSlippySkel }
+
+D_versus_301E560:
+  { type: SF64:ANIM, offset: 0x302aa00, symbol: D_versus_301E560 }
+
+D_versus_301E570:
+  { type: GFX, offset: 0x302aa10, symbol: D_versus_301E570 }
+
+D_versus_301E5F8:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 16, height: 16, offset: 0x302aa98, symbol: D_versus_301E5F8 }
+
+D_versus_301E700:
+  { type: GFX, offset: 0x302aba0, symbol: D_versus_301E700 }
+
+D_versus_301E788:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x302ac28, symbol: D_versus_301E788 }
+
+D_versus_301E990:
+  { type: GFX, offset: 0x302ae30, symbol: D_versus_301E990 }
+
+D_versus_301EA18:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x302aeb8, symbol: D_versus_301EA18 }
+
+D_versus_301EC20:
+  { type: GFX, offset: 0x302b0c0, symbol: D_versus_301EC20 }
+
+D_versus_301ECA8:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x302b148, symbol: D_versus_301ECA8 }
+
+D_versus_301EEB0:
+  { type: GFX, offset: 0x302b350, symbol: D_versus_301EEB0 }
+
+D_versus_301EF38:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x302b3d8, symbol: D_versus_301EF38 }
+
+aVsLandmasterCanonDL:
+  { type: GFX, offset: 0x302b5e0, symbol: aVsLandmasterCanonDL }
+
+D_versus_301F2E0:
+  { type: GFX, offset: 0x302b780, symbol: D_versus_301F2E0 }
+
+D_versus_301F368:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x302b808, symbol: D_versus_301F368 }
+
+D_versus_301F570:
+  { type: GFX, offset: 0x302ba10, symbol: D_versus_301F570 }
+
+D_versus_301F5F8:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x302ba98, symbol: D_versus_301F5F8 }
+
+D_versus_301F800:
+  { type: GFX, offset: 0x302bca0, symbol: D_versus_301F800 }
+
+D_versus_301F888:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x302bd28, symbol: D_versus_301F888 }
+
+D_versus_301FA90:
+  { type: GFX, offset: 0x302bf30, symbol: D_versus_301FA90 }
+
+D_versus_301FB18:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x302bfb8, symbol: D_versus_301FB18 }
+
+D_versus_301FD20:
+  { type: GFX, offset: 0x302c1c0, symbol: D_versus_301FD20 }
+
+D_versus_301FDA8:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x302c248, symbol: D_versus_301FDA8 }
+
+D_versus_301FFB0:
+  { type: GFX, offset: 0x302c450, symbol: D_versus_301FFB0 }
+
+D_versus_3020048:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x302c4e8, symbol: D_versus_3020048 }
+
+D_versus_3020850:
+  { type: GFX, offset: 0x302ccf0, symbol: D_versus_3020850 }
+
+D_versus_30208D8:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x302cd78, symbol: D_versus_30208D8 }
+
+D_versus_3020AE0:
+  { type: GFX, offset: 0x302cf80, symbol: D_versus_3020AE0 }
+
+D_versus_3020B78:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x302d018, symbol: D_versus_3020B78 }
+
+D_versus_3020D80:
+  { type: GFX, offset: 0x302d220, symbol: D_versus_3020D80 }
+
+D_versus_3020E18:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x302d2b8, symbol: D_versus_3020E18 }
+
+D_versus_3021620:
+  { type: GFX, offset: 0x302dac0, symbol: D_versus_3021620 }
+
+D_versus_30216B8:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x302db58, symbol: D_versus_30216B8 }
+
+D_versus_30218C0:
+  { type: GFX, offset: 0x302dd60, symbol: D_versus_30218C0 }
+
+D_versus_3021958:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x302ddf8, symbol: D_versus_3021958 }
+
+D_versus_3022160:
+  { type: GFX, offset: 0x302e600, symbol: D_versus_3022160 }
+
+D_versus_30221E8:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x302e688, symbol: D_versus_30221E8 }
+
+D_versus_30223F0:
+  { type: GFX, offset: 0x302e890, symbol: D_versus_30223F0 }
+
+D_versus_30226D0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 8, height: 8, offset: 0x302eb70, symbol: D_versus_30226D0 }
+
+D_versus_3022DE0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 8, height: 8, offset: 0x302f280, symbol: D_versus_3022DE0 }
+
+D_versus_3022E60:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x302f300, symbol: D_versus_3022E60 }
+
+D_versus_3023238:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x302f6d8, symbol: D_versus_3023238 }
+
+D_versus_3023F68:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 8, height: 8, offset: 0x3030408, symbol: D_versus_3023F68 }
+
+D_versus_30242D0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 8, height: 8, offset: 0x3030770, symbol: D_versus_30242D0 }
+
+D_versus_30246E8:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 8, height: 8, offset: 0x3030b88, symbol: D_versus_30246E8 }
+
+D_versus_3024C30:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x30310d0, symbol: D_versus_3024C30 }
+
+D_versus_3025138:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x30315d8, symbol: D_versus_3025138 }
+
+D_versus_3025938:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 8, height: 8, offset: 0x3031dd8, symbol: D_versus_3025938 }
+
+D_versus_3025C68:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x3032108, symbol: D_versus_3025C68 }
+
+D_versus_30261A0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 8, height: 8, offset: 0x3032640, symbol: D_versus_30261A0 }
+
+D_versus_3026A38:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 8, height: 8, offset: 0x3032ed8, symbol: D_versus_3026A38 }
+
+D_versus_3026AB8:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 8, height: 8, offset: 0x3032f58, symbol: D_versus_3026AB8 }
+
+D_versus_3026B38:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 8, height: 8, offset: 0x3032fd8, symbol: D_versus_3026B38 }
+
+D_versus_3026BB8:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 8, height: 8, offset: 0x3033058, symbol: D_versus_3026BB8 }
+
+D_versus_3026C38:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 8, height: 8, offset: 0x30330d8, symbol: D_versus_3026C38 }
+
+D_versus_3026CB8:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 8, offset: 0x3033158, symbol: D_versus_3026CB8 }
+
+D_versus_3026DB8:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 8, offset: 0x3033258, symbol: D_versus_3026DB8 }
+
+D_versus_3026EB8:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x3033358, symbol: D_versus_3026EB8 }
+
+D_versus_3027268:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x3033708, symbol: D_versus_3027268 }
+
+D_versus_3028130:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 8, height: 16, offset: 0x30345d0, symbol: D_versus_3028130 }
+
+D_versus_3028230:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 16, offset: 0x30346d0, symbol: D_versus_3028230 }
+
+D_versus_3028C60:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 8, height: 8, offset: 0x3035100, symbol: D_versus_3028C60 }
+
+D_versus_3028CE0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x3035180, symbol: D_versus_3028CE0 }
+
+D_versus_3029160:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 8, height: 8, offset: 0x3035600, symbol: D_versus_3029160 }
+
+D_versus_3029388:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x3035828, symbol: D_versus_3029388 }
+
+D_versus_302A0A0:
+  { type: GFX, offset: 0x3036540, symbol: D_versus_302A0A0 }
+
+D_versus_302A138:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x30365d8, symbol: D_versus_302A138 }
+
+D_versus_302A940:
+  { type: GFX, offset: 0x3036de0, symbol: D_versus_302A940 }
+
+D_versus_302A9C8:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x3036e68, symbol: D_versus_302A9C8 }
+
+D_versus_302ABD0:
+  { type: GFX, offset: 0x3037070, symbol: D_versus_302ABD0 }
+
+D_versus_302AC68:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x3037108, symbol: D_versus_302AC68 }
+
+D_versus_302B470:
+  { type: GFX, offset: 0x3037910, symbol: D_versus_302B470 }
+
+D_versus_302B4F8:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x3037998, symbol: D_versus_302B4F8 }
+
+D_versus_302B700:
+  { type: GFX, offset: 0x3037ba0, symbol: D_versus_302B700 }
+
+D_versus_302B788:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 16, height: 16, offset: 0x3037c28, symbol: D_versus_302B788 }
+
+D_versus_302B890:
+  { type: GFX, offset: 0x3037d30, symbol: D_versus_302B890 }
+
+D_versus_302B918:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 16, height: 16, offset: 0x3037db8, symbol: D_versus_302B918 }
+
+D_versus_302BA20:
+  { type: GFX, offset: 0x3037ec0, symbol: D_versus_302BA20 }
+
+D_versus_302BAA8:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 16, height: 16, offset: 0x3037f48, symbol: D_versus_302BAA8 }
+
+D_versus_302BBB0:
+  { type: GFX, offset: 0x3038050, symbol: D_versus_302BBB0 }
+
+D_versus_302BC38:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 16, height: 16, offset: 0x30380d8, symbol: D_versus_302BC38 }
+
+D_versus_302BD40:
+  { type: GFX, offset: 0x30381e0, symbol: D_versus_302BD40 }
+
+D_versus_302BDC8:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 16, height: 16, offset: 0x3038268, symbol: D_versus_302BDC8 }
+
+D_versus_302BED0:
+  { type: GFX, offset: 0x3038370, symbol: D_versus_302BED0 }
+
+D_versus_302BF88:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 16, height: 16, offset: 0x3038428, symbol: D_versus_302BF88, tlut: 0x3038528 }
+
+D_versus_302C088:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 34, offset: 0x3038528, symbol: D_versus_302C088 }
+
+D_versus_302C0D0:
+  { type: GFX, offset: 0x3038570, symbol: D_versus_302C0D0 }
+
+D_versus_302C188:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 16, height: 16, offset: 0x3038628, symbol: D_versus_302C188, tlut: 0x3038728 }
+
+D_versus_302C288:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 94, offset: 0x3038728, symbol: D_versus_302C288 }
+
+D_versus_302C350:
+  { type: GFX, offset: 0x30387f0, symbol: D_versus_302C350 }
+
+D_versus_302C408:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 16, height: 16, offset: 0x30388a8, symbol: D_versus_302C408, tlut: 0x30389a8 }
+
+D_versus_302C508:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 76, offset: 0x30389a8, symbol: D_versus_302C508 }
+
+D_versus_302C5A0:
+  { type: GFX, offset: 0x3038a40, symbol: D_versus_302C5A0 }
+
+D_versus_302C658:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 16, height: 16, offset: 0x3038af8, symbol: D_versus_302C658, tlut: 0x3038bf8 }
+
+D_versus_302C758:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 101, offset: 0x3038bf8, symbol: D_versus_302C758 }
+
+D_versus_302C830:
+  { type: GFX, offset: 0x3038cd0, symbol: D_versus_302C830 }
+
+D_versus_302C8E8:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 16, height: 16, offset: 0x3038d88, symbol: D_versus_302C8E8, tlut: 0x3038e88 }
+
+D_versus_302C9E8:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 165, offset: 0x3038e88, symbol: D_versus_302C9E8 }
+
+D_versus_302CB40:
+  { type: GFX, offset: 0x3038fe0, symbol: D_versus_302CB40 }
+
+D_versus_302CBF8:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 16, height: 16, offset: 0x3039098, symbol: D_versus_302CBF8, tlut: 0x3039198 }
+
+D_versus_302CCF8:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 158, offset: 0x3039198, symbol: D_versus_302CCF8 }
+
+D_versus_302CE40:
+  { type: GFX, offset: 0x30392e0, symbol: D_versus_302CE40 }
+
+D_versus_302CEF8:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 16, height: 16, offset: 0x3039398, symbol: D_versus_302CEF8, tlut: 0x3039498 }
+
+D_versus_302CFF8:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 146, offset: 0x3039498, symbol: D_versus_302CFF8 }
+
+D_versus_302D120:
+  { type: GFX, offset: 0x30395c0, symbol: D_versus_302D120 }
+
+D_versus_302D1B8:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 8, height: 8, offset: 0x3039658, symbol: D_versus_302D1B8 }
+
+D_versus_302D240:
+  { type: GFX, offset: 0x30396e0, symbol: D_versus_302D240 }
+
+D_versus_302D2C8:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x3039768, symbol: D_versus_302D2C8 }
+
+D_versus_302D4D0:
+  { type: GFX, offset: 0x3039970, symbol: D_versus_302D4D0 }
+
+D_versus_302D568:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x3039a08, symbol: D_versus_302D568 }
+
+D_versus_302DD70:
+  { type: SF64:ENVIRONMENT, offset: 0x303a210, symbol: D_versus_302DD70 }
+
+D_versus_302DDB4:
+  { type: SF64:ENVIRONMENT, offset: 0x303a254, symbol: D_versus_302DDB4 }
+
+D_versus_302DDF8:
+  { type: SF64:ENVIRONMENT, offset: 0x303a298, symbol: D_versus_302DDF8 }
+
+D_versus_302DE3C:
+  { type: SF64:OBJECT_INIT, offset: 0x303a2dc, symbol: D_versus_302DE3C }
+
+D_versus_302E0E4:
+  { type: SF64:OBJECT_INIT, offset: 0x303a584, symbol: D_versus_302E0E4 }
+
+D_versus_302E170:
+  { type: SF64:OBJECT_INIT, offset: 0x303a610, symbol: D_versus_302E170 }
+
+D_versus_302E378:
+  { type: SF64:OBJECT_INIT, offset: 0x303a818, symbol: D_versus_302E378 }
+
+aVsSpaceJunk1Hitbox:
+  { type: SF64:HITBOX, offset: 0x303b1ec, symbol: aVsSpaceJunk1Hitbox }
+
+aVsSpaceJunk2Hitbox:
+  { type: SF64:HITBOX, offset: 0x303b238, symbol: aVsSpaceJunk2Hitbox }
+
+aVsSpaceJunk3Hitbox:
+  { type: SF64:HITBOX, offset: 0x303b254, symbol: aVsSpaceJunk3Hitbox }
+
+aVsKaFlBaseHitbox:
+  { type: SF64:HITBOX, offset: 0x303b2a0, symbol: aVsKaFlBaseHitbox }
+
+aVsBuilding1Hibox:
+  { type: SF64:HITBOX, offset: 0x303b304, symbol: aVsBuilding1Hibox }
+
+aVsBuilding2Hibox:
+  { type: SF64:HITBOX, offset: 0x303b320, symbol: aVsBuilding2Hibox }
+
+aVsArchHitbox:
+  { type: SF64:HITBOX, offset: 0x303b33c, symbol: aVsArchHitbox }
+
+D_versus_302EEE8:
+  { type: SF64:TRIANGLE, count: 4, offset: 0x303b388, symbol: D_versus_302EEE8, mesh_symbol: D_versus_OFFSET, mesh_name_offset: -50336 }
+
+D_versus_302EF6C:
+  { type: SF64:TRIANGLE, count: 4, offset: 0x303b40c, symbol: D_versus_302EF6C, mesh_symbol: D_versus_OFFSET, mesh_name_offset: -50336 }
+
+D_versus_302EFF0:
+  { type: SF64:TRIANGLE, count: 4, offset: 0x303b490, symbol: D_versus_302EFF0, mesh_symbol: D_versus_OFFSET, mesh_name_offset: -50336 }
+
+D_versus_302F044:
+  { type: SF64:TRIANGLE, count: 14, offset: 0x303b4e4, symbol: D_versus_302F044, mesh_symbol: D_versus_OFFSET, mesh_name_offset: -50336 }
+
+D_versus_302E56C:
+  { type: VEC3F, count: 20, offset: 0x303aa0c, symbol: D_versus_302E56C }
+
+D_versus_302E65C:
+  { type: VEC3F, count: 20, offset: 0x303aafc, symbol: D_versus_302E65C }
+
+D_versus_302E74C:
+  { type: VEC3F, count: 19, offset: 0x303abec, symbol: D_versus_302E74C }
+
+D_versus_302E830:
+  { type: VEC3F, count: 25, offset: 0x303acd0, symbol: D_versus_302E830 }
+
+D_versus_302E95C:
+  { type: VEC3F, count: 20, offset: 0x303adfc, symbol: D_versus_302E95C }
+
+D_versus_302EA4C:
+  { type: VEC3F, count: 20, offset: 0x303aeec, symbol: D_versus_302EA4C }
+
+D_versus_302EB3C:
+  { type: VEC3F, count: 19, offset: 0x303afdc, symbol: D_versus_302EB3C }
+
+D_versus_302EC20:
+  { type: VEC3F, count: 25, offset: 0x303b0c0, symbol: D_versus_302EC20 }

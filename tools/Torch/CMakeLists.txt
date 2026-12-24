@@ -1,5 +1,8 @@
 cmake_minimum_required(VERSION 3.12)
 project(torch)
+if(CMAKE_CXX_COMPILER_ID MATCHES "Clang")
+    add_compile_options(-Wno-error=parentheses)
+endif()
 include(FetchContent)
 
 set(CMAKE_CXX_STANDARD 20)

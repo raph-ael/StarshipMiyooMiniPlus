@@ -1,0 +1,39 @@
+# Made by miyoo/tools/eu_yaml.py
+:config:
+  segments:
+    - [0x3, 0x843310]
+  header:
+    code:
+      - '#include "assets/ast_versus.h"'
+    header:
+      - '#include "gfx.h"'
+      - '#include "sf64object.h"'
+      - '#include "sf64level.h"'
+      - '#include "sf64event.h"'
+      - '#include "sf64player.h"'
+      - '#include "sf64audio_external.h"'
+      - '#include "sf64mesg.h"'
+
+D_versus_30003A0:
+  { type: TEXTURE, ctype: u8, format: CI4, width: 96, height: 10, offset: 0x30191b0, symbol: D_versus_30003A0 }
+
+D_versus_30004E0:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 17, offset: 0x3019390, symbol: D_versus_30004E0 }
+
+D_versus_3000510:
+  { type: TEXTURE, ctype: u8, format: CI4, width: 96, height: 10, offset: 0x30193b0, symbol: D_versus_3000510 }
+
+D_versus_30006A0:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 17, offset: 0x3019590, symbol: D_versus_30006A0 }
+
+D_versus_30006D0:
+  { type: TEXTURE, ctype: u8, format: CI4, width: 64, height: 10, offset: 0x30195b0, symbol: D_versus_30006D0 }
+
+D_versus_3000810:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 17, offset: 0x30196f0, symbol: D_versus_3000810 }
+
+D_versus_30001E0:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 64, height: 19, offset: 0x300a180, symbol: D_versus_30001E0 }
+
+D_versus_3000380:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 256, offset: 0x300a640, symbol: D_versus_3000380 }

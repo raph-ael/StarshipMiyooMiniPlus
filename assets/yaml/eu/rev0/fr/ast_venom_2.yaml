@@ -1,0 +1,20 @@
+# Made by miyoo/tools/eu_yaml.py
+:config:
+  segments:
+    - [0x6, 0xa422a0]
+  header:
+    code:
+      - '#include "assets/ast_venom_2.h"'
+    header:
+      - '#include "gfx.h"'
+      - '#include "sf64object.h"'
+      - '#include "sf64level.h"'
+      - '#include "sf64event.h"'
+      - '#include "sf64player.h"'
+      - '#include "sf64audio_external.h"'
+
+aVe2TitleCardTex:
+  { type: TEXTURE, format: IA8, width: 128, height: 25, offset: 0x6002cb0, ctype: u8, symbol: aVe2TitleCardTex }
+
+D_VE2_60020D0:
+  { type: TEXTURE, format: IA8, width: 120, height: 12, offset: 0x6003930, ctype: u8, symbol: D_VE2_60020D0 }

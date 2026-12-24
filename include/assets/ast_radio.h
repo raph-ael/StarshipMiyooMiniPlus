@@ -48,6 +48,22 @@ static const ALIGN_ASSET(2) char gTextChar789A[] = "__OTR__ast_radio/text_char_7
 
 static const ALIGN_ASSET(2) char gTextCharPPDP[] = "__OTR__ast_radio/text_char_ppdp";
 
+static const ALIGN_ASSET(2) char gTextCharEu96[] = "__OTR__ast_radio/text_char_eu_96";
+
+static const ALIGN_ASSET(2) char gTextCharEu100[] = "__OTR__ast_radio/text_char_eu_100";
+
+static const ALIGN_ASSET(2) char gTextCharEu104[] = "__OTR__ast_radio/text_char_eu_104";
+
+static const ALIGN_ASSET(2) char gTextCharEu108[] = "__OTR__ast_radio/text_char_eu_108";
+
+static const ALIGN_ASSET(2) char gTextCharEu112[] = "__OTR__ast_radio/text_char_eu_112";
+
+static const ALIGN_ASSET(2) char gTextCharEu116[] = "__OTR__ast_radio/text_char_eu_116";
+
+static const ALIGN_ASSET(2) char gTextCharEu120[] = "__OTR__ast_radio/text_char_eu_120";
+
+static const ALIGN_ASSET(2) char gTextCharEu124[] = "__OTR__ast_radio/text_char_eu_124";
+
 static const char* gTextCharTextures[] = {
 	gTextCharSpecial0,
 	gTextCharSpecial4,
@@ -73,6 +89,15 @@ static const char* gTextCharTextures[] = {
 	gTextChar3456,
 	gTextChar789A,
 	gTextCharPPDP,
+	// European game only
+	gTextCharEu96,
+	gTextCharEu100,
+	gTextCharEu104,
+	gTextCharEu108,
+	gTextCharEu112,
+	gTextCharEu116,
+	gTextCharEu120,
+	gTextCharEu124,
 };
 
 static ALIGN_ASSET(2) char gMsg_ID_1[] = "__OTR__ast_radio/gMsg_ID_1";

@@ -1,4 +1,5 @@
 #include "Engine.h"
+#include "Language.h"
 #include "ui/ImguiUI.h"
 #include "StringHelper.h"
 
@@ -97,7 +98,7 @@ GameEngine::GameEngine() {
         archiveFiles.push_back(main_path);
     } else {
 #ifdef USE_SOFTRAST
-        fprintf(stderr, "sf64.o2r not found, please create it with the desktop version of Starship\n");
+        fprintf(stderr, "sf64.o2r not found, please create it from your ROM: mkassets convert -o sf64.o2r <ROM>\n");
         exit(1);
 #endif
         if (ShowYesNoBox("Starship - Asset Extraction", "Please provide a Starfox 64 ROM.\n\nSupported Versions:\nUS 1.0\nUS 1.1\n\nAssets will be extracted into an O2R file.") == IDYES) {
@@ -179,6 +180,7 @@ GameEngine::GameEngine() {
     auto controlDeck = std::make_shared<LUS::ControlDeck>(std::vector<CONTROLLERBUTTONS_T>(), defaultMappings);
 
     this->context->InitResourceManager(archiveFiles, {}, 3); // without this line InitWindow fails in Gui::Init()
+    Language_Init();
     this->context->InitConsole(); // without this line the GuiWindow constructor fails in ConsoleWindow::InitElement()
 
     auto window = std::make_shared<Fast::Fast3dWindow>(std::vector<std::shared_ptr<Ship::GuiWindow>>({}));

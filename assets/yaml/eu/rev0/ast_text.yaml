@@ -1,0 +1,313 @@
+# Made by miyoo/tools/eu_yaml.py
+:config:
+  segments:
+    - [0x5, 0xcbd230]
+  header:
+    code:
+      - '#include "assets/ast_text.h"'
+    header:
+      - '#include "gfx.h"'
+      - '#include "sf64object.h"'
+
+aSmallText_0:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 16, height: 8, offset: 0x5000000, symbol: aSmallText_0 }
+
+aSmallText_1:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 16, height: 8, offset: 0x5000080, symbol: aSmallText_1 }
+
+aSmallText_2:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 16, height: 8, offset: 0x5000100, symbol: aSmallText_2 }
+
+aSmallText_3:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 16, height: 8, offset: 0x5000180, symbol: aSmallText_3 }
+
+aSmallText_4:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 16, height: 8, offset: 0x5000200, symbol: aSmallText_4 }
+
+aSmallText_5:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 16, height: 8, offset: 0x5000280, symbol: aSmallText_5 }
+
+aSmallText_6:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 16, height: 8, offset: 0x5000300, symbol: aSmallText_6 }
+
+aSmallText_7:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 16, height: 8, offset: 0x5000380, symbol: aSmallText_7 }
+
+aSmallText_8:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 16, height: 8, offset: 0x5000400, symbol: aSmallText_8 }
+
+aSmallText_9:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 16, height: 8, offset: 0x5000480, symbol: aSmallText_9 }
+
+aTextMissionNo:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 112, height: 19, offset: 0x50073f0, symbol: aTextMissionNo }
+
+aTrTitleCardTex:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 80, height: 12, offset: 0x5007c40, symbol: aTrTitleCardTex }
+
+aTextEnemiesDown:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 64, height: 25, offset: 0x5008000, symbol: aTextEnemiesDown }
+
+aTextAccumTotal:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 128, height: 10, offset: 0x5008640, symbol: aTextAccumTotal }
+
+aTextStatusOfTeam:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 120, height: 12, offset: 0x5008b40, symbol: aTextStatusOfTeam }
+
+aTextEnd:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 32, height: 8, offset: 0x50090e0, symbol: aTextEnd }
+
+aTextACCOM:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 120, height: 23, offset: 0x50091e0, symbol: aTextACCOM }
+
+aTextPLISHED:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 136, height: 23, offset: 0x5009cb0, symbol: aTextPLISHED }
+
+aTextMISSION:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 128, height: 23, offset: 0x500a8f0, symbol: aTextMISSION }
+
+aTextCOMP:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 96, height: 23, offset: 0x500b470, symbol: aTextCOMP }
+
+aTextLETE:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 80, height: 21, offset: 0x500bd10, symbol: aTextLETE }
+
+aText_THE_END:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 192, height: 30, offset: 0x500c3a0, symbol: aText_THE_END }
+
+aTextFalco:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 48, height: 8, offset: 0x500da20, symbol: aTextFalco }
+
+aTextPeppy:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 48, height: 10, offset: 0x500dba0, symbol: aTextPeppy }
+
+aTextSlippy:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 56, height: 10, offset: 0x500dd80, symbol: aTextSlippy }
+
+aSmallText_A:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 8, height: 8, offset: 0x5015220, symbol: aSmallText_A }
+
+aSmallText_B:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 8, height: 8, offset: 0x5015260, symbol: aSmallText_B }
+
+aSmallTextExclamMark:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 8, height: 8, offset: 0x50152a0, symbol: aSmallTextExclamMark }
+
+aSmallText_C:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 8, height: 8, offset: 0x50152e0, symbol: aSmallText_C }
+
+aSmallText_D:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 8, height: 8, offset: 0x5015320, symbol: aSmallText_D }
+
+aSmallText_E:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 8, height: 8, offset: 0x5015360, symbol: aSmallText_E }
+
+sLargeText_1997_1:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 16, height: 15, offset: 0x50153a0, symbol: sLargeText_1997_1 }
+
+sLargeText_1997_7:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 16, height: 15, offset: 0x5015490, symbol: sLargeText_1997_7 }
+
+sLargeText_1997_9:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 16, height: 15, offset: 0x5015580, symbol: sLargeText_1997_9 }
+
+aSmallText_F:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 8, height: 8, offset: 0x5015670, symbol: aSmallText_F }
+
+aSmallText_G:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 8, height: 8, offset: 0x50156b0, symbol: aSmallText_G }
+
+aSmallText_H:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 8, height: 8, offset: 0x50156f0, symbol: aSmallText_H }
+
+aSmallText_I:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 8, height: 8, offset: 0x5015730, symbol: aSmallText_I }
+
+aSmallText_J:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 8, height: 8, offset: 0x5015770, symbol: aSmallText_J }
+
+aSmallText_K:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 8, height: 8, offset: 0x50157b0, symbol: aSmallText_K }
+
+aSmallText_L:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 8, height: 8, offset: 0x50157f0, symbol: aSmallText_L }
+
+aSmallText_M:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 8, height: 8, offset: 0x5015830, symbol: aSmallText_M }
+
+aSmallText_N:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 8, height: 8, offset: 0x5015870, symbol: aSmallText_N }
+
+aLargeText_A:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 16, height: 15, offset: 0x50158b0, symbol: aLargeText_A }
+
+aLargeText_B:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 16, height: 15, offset: 0x50159a0, symbol: aLargeText_B }
+
+aLargeText_C:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 16, height: 15, offset: 0x5015a90, symbol: aLargeText_C }
+
+aLargeText_D:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 16, height: 15, offset: 0x5015b80, symbol: aLargeText_D }
+
+aLargeText_E:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 16, height: 15, offset: 0x5015c70, symbol: aLargeText_E }
+
+aLargeText_F:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 16, height: 15, offset: 0x5015d60, symbol: aLargeText_F }
+
+aLargeText_G:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 16, height: 15, offset: 0x5015e50, symbol: aLargeText_G }
+
+aLargeText_H:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 16, height: 15, offset: 0x5015f40, symbol: aLargeText_H }
+
+aLargeText_I:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 16, height: 15, offset: 0x5016030, symbol: aLargeText_I }
+
+aLargeText_J:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 16, height: 15, offset: 0x5016120, symbol: aLargeText_J }
+
+aLargeText_K:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 16, height: 15, offset: 0x5016210, symbol: aLargeText_K }
+
+aLargeText_L:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 16, height: 15, offset: 0x5016300, symbol: aLargeText_L }
+
+aLargeText_M:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 16, height: 15, offset: 0x50163f0, symbol: aLargeText_M }
+
+aLargeText_N:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 16, height: 15, offset: 0x50164e0, symbol: aLargeText_N }
+
+aSmallText_O:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 16, height: 15, offset: 0x50165d0, symbol: aSmallText_O }
+
+aLargeText_P:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 16, height: 15, offset: 0x50166c0, symbol: aLargeText_P }
+
+aLargeText_Q:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 16, height: 15, offset: 0x50167b0, symbol: aLargeText_Q }
+
+aLargeText_R:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 16, height: 15, offset: 0x50168a0, symbol: aLargeText_R }
+
+aLargeText_S:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 16, height: 15, offset: 0x5016990, symbol: aLargeText_S }
+
+aLargeText_T:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 16, height: 15, offset: 0x5016a80, symbol: aLargeText_T }
+
+aLargeText_U:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 16, height: 15, offset: 0x5016b70, symbol: aLargeText_U }
+
+aLargeText_V:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 16, height: 15, offset: 0x5016c60, symbol: aLargeText_V }
+
+aLargeText_W:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 32, height: 15, offset: 0x5016d50, symbol: aLargeText_W }
+
+aLargeText_X:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 32, height: 15, offset: 0x5016f30, symbol: aLargeText_X }
+
+aLargeText_Y:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 16, height: 15, offset: 0x5017110, symbol: aLargeText_Y }
+
+aLargeText_HYPHEN:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 16, height: 15, offset: 0x5017200, symbol: aLargeText_HYPHEN }
+
+aLargeText_Z:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 16, height: 15, offset: 0x50172f0, symbol: aLargeText_Z }
+
+aLargeText_s_:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 16, height: 15, offset: 0x50173e0, symbol: aLargeText_s_ }
+
+aLargeText_t_:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 16, height: 15, offset: 0x50174d0, symbol: aLargeText_t_ }
+
+aSmallText_o_:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 8, height: 8, offset: 0x50175c0, symbol: aSmallText_o_ }
+
+aSmallText_p:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 8, height: 8, offset: 0x5017600, symbol: aSmallText_p }
+
+aLargeText_DOT:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 16, height: 15, offset: 0x5017640, symbol: aLargeText_DOT }
+
+aSmallText_q:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 8, height: 8, offset: 0x5017730, symbol: aSmallText_q }
+
+aSmallText_r:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 8, height: 8, offset: 0x5017770, symbol: aSmallText_r }
+
+aSmallText_s:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 8, height: 8, offset: 0x50177b0, symbol: aSmallText_s }
+
+aLargeText_0:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 16, height: 15, offset: 0x50177f0, symbol: aLargeText_0 }
+
+aLargeText_1:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 16, height: 15, offset: 0x50178e0, symbol: aLargeText_1 }
+
+aLargeText_2:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 16, height: 15, offset: 0x50179d0, symbol: aLargeText_2 }
+
+aLargeText_3:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 16, height: 15, offset: 0x5017ac0, symbol: aLargeText_3 }
+
+aLargeText_4:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 16, height: 15, offset: 0x5017bb0, symbol: aLargeText_4 }
+
+aLargeText_5:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 16, height: 15, offset: 0x5017ca0, symbol: aLargeText_5 }
+
+aLargeText_6:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 16, height: 15, offset: 0x5017d90, symbol: aLargeText_6 }
+
+aLargeText_7:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 16, height: 15, offset: 0x5017e80, symbol: aLargeText_7 }
+
+aLargeText_8:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 16, height: 15, offset: 0x5017f70, symbol: aLargeText_8 }
+
+aLargeText_9:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 16, height: 15, offset: 0x5018060, symbol: aLargeText_9 }
+
+aSmallText_T:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 8, height: 8, offset: 0x5018150, symbol: aSmallText_T }
+
+aSmallText_DOT:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 8, height: 8, offset: 0x5018190, symbol: aSmallText_DOT }
+
+aSmallText_COLON:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 8, height: 8, offset: 0x50181d0, symbol: aSmallText_COLON }
+
+aSmallText_U:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 8, height: 8, offset: 0x5018210, symbol: aSmallText_U }
+
+aSmallText_V:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 8, height: 8, offset: 0x5018250, symbol: aSmallText_V }
+
+aSmallText_W:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 8, height: 8, offset: 0x5018290, symbol: aSmallText_W }
+
+aSmallText_X:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 8, height: 8, offset: 0x50182d0, symbol: aSmallText_X }
+
+aSmallText_Y:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 8, height: 8, offset: 0x5018310, symbol: aSmallText_Y }
+
+aSmallText_HYPHEN:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 8, height: 8, offset: 0x5018350, symbol: aSmallText_HYPHEN }
+
+aSmallText_Z:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 8, height: 8, offset: 0x5018390, symbol: aSmallText_Z }
+
+aDownWrenchDL:
+  { type: GFX, offset: 0x50183d0, symbol: aDownWrenchDL }
+
+aDownWrenchTexture:
+  { type: TEXTURE, ctype: u8, format: CI4, width: 16, height: 32, offset: 0x5018538, tlut: 0x5018638, symbol: aDownWrenchTexture }
+
+aDownWrenchTLUT:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 16, offset: 0x5018638, symbol: aDownWrenchTLUT }

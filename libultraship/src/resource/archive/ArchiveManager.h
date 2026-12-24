@@ -42,6 +42,9 @@ class ArchiveManager {
     std::vector<uint32_t> GetGameVersions();
     const std::string* HashToString(uint64_t hash) const;
     bool IsGameVersionValid(uint32_t gameVersion);
+    // From now on "folder/x" is loaded instead of "x" wherever it exists. An empty name ends that.
+    size_t SetVariant(const std::string& folder);
+    bool HasVariant(const std::string& filePath) const;
 
   protected:
     static std::vector<std::string> GetArchiveListInPaths(const std::vector<std::string>& archivePaths);
@@ -55,5 +58,6 @@ class ArchiveManager {
     std::unordered_map<uint64_t, std::string> mHashes;
     std::unordered_set<std::string> mDirectories;
     std::unordered_map<uint64_t, std::shared_ptr<Archive>> mFileToArchive;
+    std::unordered_map<uint64_t, uint64_t> mRedirects;
 };
 } // namespace Ship

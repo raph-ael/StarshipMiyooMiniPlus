@@ -1,0 +1,27 @@
+# Made by miyoo/tools/eu_yaml.py
+:config:
+  segments:
+    - [0x8, 0xde12c0]
+    - [0x10, 0x1050]
+  header:
+    code:
+      - '#include "sf64mesg.h"'
+      - ''
+      - '// clang-format off'
+      - 'typedef enum {'
+      - '    END, NWL, NP2, NP3, NP4, NP5, NP6, NP7,'
+      - '    PRI0, PRI1, PRI2, PRI3, SPC, HSP, QSP, NXT,'
+      - '    CLF, CUP, CRT, CDN, AUP, ALF, ADN, ART,'
+      - '    _A, _B, _C, _D, _E, _F, _G, _H,'
+      - '    _I, _J, _K, _L, _M, _N, _O, _P,'
+      - '    _Q, _R, _S, _T, _U, _V, _W, _X,'
+      - '    _Y, _Z, _a, _b, _c, _d, _e, _f,'
+      - '    _g, _h, _i, _j, _k, _l, _m, _n,'
+      - '    _o, _p, _q, _r, _s, _t, _u, _v,'
+      - '    _w, _x, _y, _z, EXM, QST, DSH, CMA,'
+      - '    PRD, _0, _1, _2, _3, _4, _5, _6,'
+      - '    _7, _8, _9, APS, LPR, RPR, CLN, PIP,'
+      - '} CharCode;'
+
+message_table:
+  { type: SF64:MSG_TABLE, offset: 0xe584, vram: 0x8017b230, ctype: u8, symbol: gMsgLookup }

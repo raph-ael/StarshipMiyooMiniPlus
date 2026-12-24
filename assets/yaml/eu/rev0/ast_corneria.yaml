@@ -1,0 +1,585 @@
+# Made by miyoo/tools/eu_yaml.py
+:config:
+  segments:
+    - [0x6, 0x8c81c0]
+  header:
+    code:
+      - '#include "assets/ast_corneria.h"'
+    header:
+      - '#include "gfx.h"'
+      - '#include "sf64object.h"'
+      - '#include "sf64level.h"'
+      - '#include "sf64event.h"'
+      - '#include "sf64player.h"'
+      - '#include "sf64audio_external.h"'
+      - '#include "sf64mesg.h"'
+
+aCoTitleCardTex:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 128, height: 28, offset: 0x6000e00, symbol: aCoTitleCardTex }
+
+aCoWaterfallDL:
+  { type: GFX, offset: 0x6002980, symbol: aCoWaterfallDL }
+
+D_CO_60018F8:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x6003478, symbol: D_CO_60018F8 }
+
+D_CO_60020F8:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x6003c78, symbol: D_CO_60020F8 }
+
+D_CO_60028F8:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 64, offset: 0x6004478, symbol: D_CO_60028F8 }
+
+D_CO_60038F8:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x6005478, symbol: D_CO_60038F8 }
+
+D_CO_60040F8:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x6005c78, symbol: D_CO_60040F8 }
+
+D_CO_60049F0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 64, offset: 0x6006570, symbol: D_CO_60049F0 }
+
+D_CO_6004900:
+  { type: GFX, offset: 0x6006480, symbol: D_CO_6004900 }
+
+D_CO_60059F0:
+  { type: GFX, offset: 0x6007570, symbol: D_CO_60059F0 }
+
+D_CO_6005A80:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 64, height: 32, offset: 0x6007600, symbol: D_CO_6005A80 }
+
+aCoArch3DL:
+  { type: GFX, offset: 0x6008600, symbol: aCoArch3DL }
+
+D_CO_6006E08:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x6008988, symbol: D_CO_6006E08 }
+
+D_CO_6007610:
+  { type: GFX, offset: 0x6009190, symbol: D_CO_6007610 }
+
+D_CO_60091C8:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x600ad48, symbol: D_CO_60091C8 }
+
+D_CO_60099C8:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x600b548, symbol: D_CO_60099C8 }
+
+D_CO_6009BC8:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x600b748, symbol: D_CO_6009BC8 }
+
+D_CO_600A3C8:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x600bf48, symbol: D_CO_600A3C8 }
+
+D_CO_600ABC8:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x600c748, symbol: D_CO_600ABC8 }
+
+D_CO_600B3C8:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x600cf48, symbol: D_CO_600B3C8 }
+
+D_CO_600C3D8:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x600df58, symbol: D_CO_600C3D8 }
+
+D_CO_600CBD8:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 64, height: 32, offset: 0x600e758, symbol: D_CO_600CBD8 }
+
+D_CO_600DBD8:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x600f758, symbol: D_CO_600DBD8 }
+
+D_CO_600E3D8:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x600ff58, symbol: D_CO_600E3D8 }
+
+D_CO_600EBD8:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x6010758, symbol: D_CO_600EBD8 }
+
+D_CO_600F3D8:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x6010f58, symbol: D_CO_600F3D8 }
+
+D_CO_6010050:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x6011bd0, symbol: D_CO_6010050 }
+
+D_CO_6010250:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x6011dd0, symbol: D_CO_6010250 }
+
+D_CO_6010F90:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x6012b10, symbol: D_CO_6010F90 }
+
+aCoHighway7DL:
+  { type: GFX, offset: 0x60125d0, symbol: aCoHighway7DL }
+
+aCoHighway5DL:
+  { type: GFX, offset: 0x6012980, symbol: aCoHighway5DL }
+
+D_CO_6011790:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x6013310, symbol: D_CO_6011790 }
+
+aCoCornerianFighterDL:
+  { type: GFX, offset: 0x6013b10, symbol: aCoCornerianFighterDL }
+
+D_CO_6012640:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x60141c0, symbol: D_CO_6012640 }
+
+D_CO_6012840:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x60143c0, symbol: D_CO_6012840 }
+
+D_CO_6012D00:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x6014880, symbol: D_CO_6012D00 }
+
+aCoHighway1DL:
+  { type: GFX, offset: 0x6014e30, symbol: aCoHighway1DL }
+
+aCoArch2DL:
+  { type: GFX, offset: 0x6015330, symbol: aCoArch2DL }
+
+aCoRockwallDL:
+  { type: GFX, offset: 0x60156d0, symbol: aCoRockwallDL }
+
+D_CO_6013BE0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x6015760, symbol: D_CO_6013BE0 }
+
+aCoHighway8DL:
+  { type: GFX, offset: 0x6015f60, symbol: aCoHighway8DL }
+
+aCoHighway4DL:
+  { type: GFX, offset: 0x6016080, symbol: aCoHighway4DL }
+
+aCoHighway6DL:
+  { type: GFX, offset: 0x60161f0, symbol: aCoHighway6DL }
+
+aCoHighway9DL:
+  { type: GFX, offset: 0x60165a0, symbol: aCoHighway9DL }
+
+aCoBuilding3DL:
+  { type: GFX, offset: 0x60166d0, symbol: aCoBuilding3DL }
+
+D_CO_60151A8:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x6016d28, symbol: D_CO_60151A8 }
+
+aCoTowerDL:
+  { type: GFX, offset: 0x6016f30, symbol: aCoTowerDL }
+
+aCoStoneArchDL:
+  { type: GFX, offset: 0x6017a80, symbol: aCoStoneArchDL }
+
+D_CO_6015700:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x6017280, symbol: D_CO_6015700 }
+
+aRadarDL:
+  { type: GFX, offset: 0x6017df0, symbol: aRadarDL }
+
+aCoHighway3DL:
+  { type: GFX, offset: 0x6018070, symbol: aCoHighway3DL }
+
+aCoBuilding4DL:
+  { type: GFX, offset: 0x6018100, symbol: aCoBuilding4DL }
+
+D_CO_6017F10:
+  { type: GFX, offset: 0x6019a90, symbol: D_CO_6017F10 }
+
+D_CO_60186E0:
+  { type: GFX, offset: 0x601a260, symbol: D_CO_60186E0 }
+
+aCoBuilding7DL:
+  { type: GFX, offset: 0x601aa00, symbol: aCoBuilding7DL }
+
+D_CO_60191C8:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x601ad48, symbol: D_CO_60191C8 }
+
+D_CO_60199D0:
+  { type: GFX, offset: 0x601b550, symbol: D_CO_60199D0 }
+
+D_CO_6019C60:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x601b7e0, symbol: D_CO_6019C60 }
+
+D_CO_6019E60:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x601b9e0, symbol: D_CO_6019E60 }
+
+D_CO_601FF58:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x6021ad8, symbol: D_CO_601FF58 }
+
+aCoBuilding2DL:
+  { type: GFX, offset: 0x601c350, symbol: aCoBuilding2DL }
+
+D_CO_601AD60:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x601c8e0, symbol: D_CO_601AD60 }
+
+aCoBuilding5DL:
+  { type: GFX, offset: 0x601d0e0, symbol: aCoBuilding5DL }
+
+D_CO_601B640:
+  { type: GFX, offset: 0x601d1c0, symbol: D_CO_601B640 }
+
+D_CO_601B6C0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x601d240, symbol: D_CO_601B6C0 }
+
+aCoBump2DL:
+  { type: GFX, offset: 0x601da40, symbol: aCoBump2DL }
+
+D_CO_601C1A8:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x601dd28, symbol: D_CO_601C1A8 }
+
+aCoTreeDL:
+  { type: GFX, offset: 0x601e530, symbol: aCoTreeDL }
+
+D_CO_601CAA0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 64, offset: 0x601e620, symbol: D_CO_601CAA0 }
+
+D_CO_601DAA0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 64, offset: 0x601f620, symbol: D_CO_601DAA0 }
+
+D_CO_601EAA0:
+  { type: GFX, offset: 0x6020620, symbol: D_CO_601EAA0 }
+
+D_CO_601ED00:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x6020880, symbol: D_CO_601ED00 }
+
+aCoRuin2DL:
+  { type: GFX, offset: 0x6021080, symbol: aCoRuin2DL }
+
+aCoArch1DL:
+  { type: GFX, offset: 0x6021120, symbol: aCoArch1DL }
+
+D_CO_6020760:
+  { type: GFX, offset: 0x60222e0, symbol: D_CO_6020760 }
+
+aCoRadarDL:
+  { type: GFX, offset: 0x60226c0, symbol: aCoRadarDL }
+
+D_CO_6021188:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x6022d08, symbol: D_CO_6021188 }
+
+D_CO_60220D0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x6023c50, symbol: D_CO_60220D0 }
+
+aCoIBeamDL:
+  { type: GFX, offset: 0x6025640, symbol: aCoIBeamDL }
+
+D_CO_6023DE8:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x6025968, symbol: D_CO_6023DE8 }
+
+D_CO_6024160:
+  { type: GFX, offset: 0x6025ce0, symbol: D_CO_6024160 }
+
+aCoBump4DL:
+  { type: GFX, offset: 0x6026020, symbol: aCoBump4DL }
+
+D_CO_60245E0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 44, height: 44, offset: 0x6026160, symbol: D_CO_60245E0 }
+
+D_CO_6025500:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 44, height: 44, offset: 0x6027080, symbol: D_CO_6025500 }
+
+D_CO_6026420:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 44, height: 44, offset: 0x6027fa0, symbol: D_CO_6026420 }
+
+D_CO_6027340:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 44, height: 44, offset: 0x6028ec0, symbol: D_CO_6027340 }
+
+D_CO_6028260:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x6029de0, symbol: D_CO_6028260 }
+
+D_CO_6028A60:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x602a5e0, symbol: D_CO_6028A60 }
+
+aCoSkibotAnim:
+  { type: SF64:ANIM, offset: 0x602b0a8, symbol: aCoSkibotAnim }
+
+aCoSkibotSkel:
+  { type: SF64:SKELETON, offset: 0x602b1f4, symbol: aCoSkibotSkel }
+
+aCoGaruda1Anim:
+  { type: SF64:ANIM, offset: 0x602b49c, symbol: aCoGaruda1Anim }
+
+aCoGarudaSkel:
+  { type: SF64:SKELETON, offset: 0x602b5c8, symbol: aCoGarudaSkel }
+
+aCoGaruda3Anim:
+  { type: SF64:ANIM, offset: 0x602c0a0, symbol: aCoGaruda3Anim }
+
+D_CO_602AA04:
+  { type: SF64:ANIM, offset: 0x602c584, symbol: D_CO_602AA04 }
+
+aCoDoorsAnim:
+  { type: SF64:ANIM, offset: 0x602c5fc, symbol: aCoDoorsAnim }
+
+aCoDoorsSkel:
+  { type: SF64:SKELETON, offset: 0x602c6c8, symbol: aCoDoorsSkel }
+
+aCoGrangaWalkingAnim:
+  { type: SF64:ANIM, offset: 0x602d798, symbol: aCoGrangaWalkingAnim }
+
+aCoGrangaSkel:
+  { type: SF64:SKELETON, offset: 0x602d9e4, symbol: aCoGrangaSkel }
+
+aCoGrangaStationaryAnim:
+  { type: SF64:ANIM, offset: 0x602dc50, symbol: aCoGrangaStationaryAnim }
+
+D_CO_602D31C:
+  { type: SF64:ANIM, offset: 0x602ee9c, symbol: D_CO_602D31C }
+
+aCoCarrierAnim:
+  { type: SF64:ANIM, offset: 0x602ef80, symbol: aCoCarrierAnim }
+
+aCoCarrierSkel:
+  { type: SF64:SKELETON, offset: 0x602f12c, symbol: aCoCarrierSkel }
+
+aCoBuilding1DL:
+  { type: GFX, offset: 0x602f170, symbol: aCoBuilding1DL }
+
+aCoBuilding9DL:
+  { type: GFX, offset: 0x602f5a0, symbol: aCoBuilding9DL }
+
+aCoRuin1DL:
+  { type: GFX, offset: 0x602f820, symbol: aCoRuin1DL }
+
+D_CO_602DD40:
+  { type: GFX, offset: 0x602f8c0, symbol: D_CO_602DD40 }
+
+aCoHighway2DL:
+  { type: GFX, offset: 0x602fc00, symbol: aCoHighway2DL }
+
+aCoBump5DL:
+  { type: GFX, offset: 0x60300f0, symbol: aCoBump5DL }
+
+aCoBump3DL:
+  { type: GFX, offset: 0x6030320, symbol: aCoBump3DL }
+
+aCoBump1DL:
+  { type: GFX, offset: 0x6030560, symbol: aCoBump1DL }
+
+D_CO_602ECB0:
+  { type: GFX, offset: 0x6030830, symbol: D_CO_602ECB0 }
+
+D_CO_602ED50:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 8, height: 16, offset: 0x60308d0, symbol: D_CO_602ED50 }
+
+aCoPoleDL:
+  { type: GFX, offset: 0x6031340, symbol: aCoPoleDL }
+
+D_CO_602F848:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 64, offset: 0x60313c8, symbol: D_CO_602F848 }
+
+D_CO_6030850:
+  { type: GFX, offset: 0x60323d0, symbol: D_CO_6030850 }
+
+D_CO_6030FD0:
+  { type: GFX, offset: 0x6032b50, symbol: D_CO_6030FD0 }
+
+D_CO_6031130:
+  { type: GFX, offset: 0x6032cb0, symbol: D_CO_6031130 }
+
+D_CO_6031280:
+  { type: GFX, offset: 0x6032e00, symbol: D_CO_6031280 }
+
+aCoGarudaTracksTex:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x6034540, symbol: aCoGarudaTracksTex }
+
+CoMoleMissileDL:
+  { type: GFX, offset: 0x6034740, symbol: CoMoleMissileDL }
+
+D_CO_6033000:
+  { type: GFX, offset: 0x6034b80, symbol: D_CO_6033000 }
+
+D_CO_6033088:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x6034c08, symbol: D_CO_6033088 }
+
+D_CO_6033290:
+  { type: GFX, offset: 0x6034e10, symbol: D_CO_6033290 }
+
+D_CO_6033AF0:
+  { type: GFX, offset: 0x6035670, symbol: D_CO_6033AF0 }
+
+D_CO_6034388:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x6035f08, symbol: D_CO_6034388 }
+
+aCoShadow1DL:
+  { type: GFX, offset: 0x6036710, symbol: aCoShadow1DL }
+
+D_CO_6034C28:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x60367a8, symbol: D_CO_6034C28 }
+
+D_CO_6035430:
+  { type: GFX, offset: 0x6036fb0, symbol: D_CO_6035430 }
+
+D_CO_60354F0:
+  { type: GFX, offset: 0x6037070, symbol: D_CO_60354F0 }
+
+D_CO_60355A0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x6037120, symbol: D_CO_60355A0 }
+
+aCoBuilding10DL:
+  { type: GFX, offset: 0x6037920, symbol: aCoBuilding10DL }
+
+aCoBuilding8DL:
+  { type: GFX, offset: 0x6037a90, symbol: aCoBuilding8DL }
+
+aCoBuilding6DL:
+  { type: GFX, offset: 0x6037d70, symbol: aCoBuilding6DL }
+
+D_CO_60363B0:
+  { type: GFX, offset: 0x6037f30, symbol: D_CO_60363B0 }
+
+D_CO_6036438:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 32, offset: 0x6037fb8, symbol: D_CO_6036438 }
+
+D_CO_6036840:
+  { type: GFX, offset: 0x60383c0, symbol: D_CO_6036840 }
+
+D_CO_60368C8:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 32, offset: 0x6038448, symbol: D_CO_60368C8 }
+
+D_CO_6036CD0:
+  { type: GFX, offset: 0x6038850, symbol: D_CO_6036CD0 }
+
+D_CO_6036D58:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 32, offset: 0x60388d8, symbol: D_CO_6036D58 }
+
+D_CO_6037160:
+  { type: SF64:ENVIRONMENT, offset: 0x6038ce0, symbol: D_CO_6037160 }
+
+aCoOnRailsLevelObjects:
+  { type: SF64:OBJECT_INIT, offset: 0x6038d24, symbol: aCoOnRailsLevelObjects }
+
+aCoAllRangeLevelObjects:
+  { type: SF64:OBJECT_INIT, offset: 0x603cbf4, symbol: aCoAllRangeLevelObjects }
+
+D_CO_603D9E8:
+  { type: SF64:SCRIPT, offset: 0x603f568, symbol: D_CO_603D9E8 }
+
+D_CO_603DC40:
+  { type: SF64:HITBOX, offset: 0x603f7c0, symbol: D_CO_603DC40 }
+
+aCoHighway2Hitbox:
+  { type: SF64:HITBOX, offset: 0x603f8c0, symbol: aCoHighway2Hitbox }
+
+aCoBuilding1Hitbox:
+  { type: SF64:HITBOX, offset: 0x603f970, symbol: aCoBuilding1Hitbox }
+
+aCoHighway1Hitbox:
+  { type: SF64:HITBOX, offset: 0x603f824, symbol: aCoHighway1Hitbox }
+
+aCoBuilding2Hitbox:
+  { type: SF64:HITBOX, offset: 0x603fa0c, symbol: aCoBuilding2Hitbox }
+
+aCoBuilding3Hitbox:
+  { type: SF64:HITBOX, offset: 0x603fa74, symbol: aCoBuilding3Hitbox }
+
+aCoBuilding4Hitbox:
+  { type: SF64:HITBOX, offset: 0x603fb0c, symbol: aCoBuilding4Hitbox }
+
+aCoBuilding5Hitbox:
+  { type: SF64:HITBOX, offset: 0x603fb5c, symbol: aCoBuilding5Hitbox }
+
+aCoBuilding6Hitbox:
+  { type: SF64:HITBOX, offset: 0x603fb94, symbol: aCoBuilding6Hitbox }
+
+aCoBuilding7Hitbox:
+  { type: SF64:HITBOX, offset: 0x603fbb0, symbol: aCoBuilding7Hitbox }
+
+aCoBuilding8Hitbox:
+  { type: SF64:HITBOX, offset: 0x603fc1c, symbol: aCoBuilding8Hitbox }
+
+aCoWaterfallHitbox:
+  { type: SF64:HITBOX, offset: 0x603fc6c, symbol: aCoWaterfallHitbox }
+
+aCoTowerHitbox:
+  { type: SF64:HITBOX, offset: 0x603fc98, symbol: aCoTowerHitbox }
+
+aCoArch1Hitbox:
+  { type: SF64:HITBOX, offset: 0x603fccc, symbol: aCoArch1Hitbox }
+
+aCoArch2Hitbox:
+  { type: SF64:HITBOX, offset: 0x603fd34, symbol: aCoArch2Hitbox }
+
+aCoArch3Hitbox:
+  { type: SF64:HITBOX, offset: 0x603fd9c, symbol: aCoArch3Hitbox }
+
+D_CO_603E2C0:
+  { type: SF64:HITBOX, offset: 0x603fe40, symbol: D_CO_603E2C0 }
+
+D_CO_603E2F4:
+  { type: SF64:HITBOX, offset: 0x603fe74, symbol: D_CO_603E2F4 }
+
+aCoStoneArchHitbox:
+  { type: SF64:HITBOX, offset: 0x603ff60, symbol: aCoStoneArchHitbox }
+
+aCoPoleHitbox:
+  { type: SF64:HITBOX, offset: 0x603ffe8, symbol: aCoPoleHitbox }
+
+aCoTreeHitbox:
+  { type: SF64:HITBOX, offset: 0x6040004, symbol: aCoTreeHitbox }
+
+aCoRadarHitbox:
+  { type: SF64:HITBOX, offset: 0x6040020, symbol: aCoRadarHitbox }
+
+aCoBuilding9Hitbox:
+  { type: SF64:HITBOX, offset: 0x6040024, symbol: aCoBuilding9Hitbox }
+
+aCoBuilding10Hitbox:
+  { type: SF64:HITBOX, offset: 0x604005c, symbol: aCoBuilding10Hitbox }
+
+aCoIBeamHitbox:
+  { type: SF64:HITBOX, offset: 0x6040094, symbol: aCoIBeamHitbox }
+
+aCoActorSkibotHitbox:
+  { type: SF64:HITBOX, offset: 0x60400cc, symbol: aCoActorSkibotHitbox }
+
+aCoActorRadarHitbox:
+  { type: SF64:HITBOX, offset: 0x6040118, symbol: aCoActorRadarHitbox }
+
+aCoMoleMissileHitbox:
+  { type: SF64:HITBOX, offset: 0x6040134, symbol: aCoMoleMissileHitbox }
+
+CoGarudaHitbox:
+  { type: SF64:HITBOX, offset: 0x6040150, symbol: CoGarudaHitbox }
+
+aCoGarudaDestroyHitbox:
+  { type: SF64:HITBOX, offset: 0x6040184, symbol: aCoGarudaDestroyHitbox }
+
+aCoGrangaHitbox:
+  { type: SF64:HITBOX, offset: 0x60401a0, symbol: aCoGrangaHitbox }
+
+aCoCarrierLeftHitbox:
+  { type: SF64:HITBOX, offset: 0x6040294, symbol: aCoCarrierLeftHitbox }
+
+aCoCarrierUpperHitbox:
+  { type: SF64:HITBOX, offset: 0x60402c8, symbol: aCoCarrierUpperHitbox }
+
+aCoCarrierBottomHitbox:
+  { type: SF64:HITBOX, offset: 0x6040344, symbol: aCoCarrierBottomHitbox }
+
+aCoCarrierHitbox:
+  { type: SF64:HITBOX, offset: 0x60403c0, symbol: aCoCarrierHitbox }
+
+aCoRockwallHitbox:
+  { type: SF64:HITBOX, offset: 0x604040c, symbol: aCoRockwallHitbox }
+
+aCoDoorsHitbox:
+  { type: SF64:HITBOX, offset: 0x6040428, symbol: aCoDoorsHitbox }
+
+D_CO_603E924:
+  { type: SF64:HITBOX, offset: 0x60404a4, symbol: D_CO_603E924 }
+
+aCoBuildingOnFireHitbox:
+  { type: SF64:HITBOX, offset: 0x604050c, symbol: aCoBuildingOnFireHitbox }
+
+aCoHighway5Hitbox:
+  { type: SF64:HITBOX, offset: 0x604056c, symbol: aCoHighway5Hitbox }
+
+aCoHighway6Hitbox:
+  { type: SF64:HITBOX, offset: 0x6040588, symbol: aCoHighway6Hitbox }
+
+aCoHighway7Hitbox:
+  { type: SF64:HITBOX, offset: 0x60405f4, symbol: aCoHighway7Hitbox }
+
+aCoHighway8Hitbox:
+  { type: SF64:HITBOX, offset: 0x6040660, symbol: aCoHighway8Hitbox }
+
+aCoHighway9Hitbox:
+  { type: SF64:HITBOX, offset: 0x604068c, symbol: aCoHighway9Hitbox }
+
+D_CO_603EB38:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x60406b8, symbol: D_CO_603EB38 }
+
+D_CO_603F338:
+  { type: SF64:TRIANGLE, count: 13, offset: 0x6040eb8, symbol: D_CO_603F338, mesh_symbol: D_CO_OFFSET, mesh_offset: 0x6040f08, mesh_name_offset: -7040 }
+
+D_CO_603F40C:
+  { type: SF64:TRIANGLE, count: 36, offset: 0x6040f8c, symbol: D_CO_603F40C, mesh_symbol: D_CO_OFFSET, mesh_name_offset: -7040 }

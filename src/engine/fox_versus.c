@@ -197,6 +197,11 @@ void func_versus_800BD720(f32 xPos, f32 yPos) {
 }
 
 void func_versus_800BD76C(f32 xPos, f32 yPos) {
+    // @port "Select machine" in the European game
+    if (Language_IsEuropean()) {
+        Lib_TextureRect_CI8(&gMasterDisp, D_versus_30001E0, D_versus_3000380, 64, 19, xPos, yPos, 1.0f, 1.0f);
+        return;
+    }
     Lib_TextureRect_CI4(&gMasterDisp, D_versus_30001E0, D_versus_3000380, 64, 13, xPos, yPos, 1.0f, 1.0f);
 }
 

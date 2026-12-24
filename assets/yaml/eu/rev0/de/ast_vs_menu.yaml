@@ -1,0 +1,36 @@
+# Made by miyoo/tools/eu_yaml.py
+:config:
+  segments:
+    - [0x7, 0xca7ca0]
+    - [0xc, 0xcba7e0]
+    - [0x3, 0x843310]
+  header:
+    code:
+      - '#include "assets/ast_vs_menu.h"'
+    header:
+      - '#include "gfx.h"'
+      - '#include "sf64object.h"'
+
+D_VS_MENU_7001DF0:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 96, height: 13, offset: 0xc000dc0, symbol: D_VS_MENU_7001DF0 }
+
+D_VS_MENU_70024D0:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 40, height: 15, offset: 0xc001660, symbol: D_VS_MENU_70024D0 }
+
+D_VS_MENU_7002730:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 40, height: 15, offset: 0xc0018c0, symbol: D_VS_MENU_7002730 }
+
+D_VS_MENU_7002990:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 40, height: 15, offset: 0xc001b20, symbol: D_VS_MENU_7002990 }
+
+D_VS_MENU_7002BF0:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 40, height: 15, offset: 0xc001d80, symbol: D_VS_MENU_7002BF0 }
+
+D_VS_MENU_7002E50:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 40, height: 15, offset: 0xc001fe0, symbol: D_VS_MENU_7002E50 }
+
+D_VS_MENU_7002110:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 80, height: 12, offset: 0xc0012a0, symbol: D_VS_MENU_7002110 }
+
+D_VS_MENU_7001270:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 112, height: 12, offset: 0xc000240, symbol: D_VS_MENU_7001270 }

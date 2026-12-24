@@ -55,10 +55,11 @@ std::pair<uint32_t, uint32_t> CompTool::CalculateCRCs(LUS::BinaryWriter& decompF
     return std::make_pair(t6 ^ t4 ^ t3, t5 ^ t2 ^ t1);
 }
 
-std::vector<uint8_t> CompTool::Decompress(std::vector<uint8_t> rom){
+std::vector<uint8_t> CompTool::Decompress(std::vector<uint8_t>& rom){
     LUS::BinaryReader basefile((char*) rom.data(), rom.size());
     basefile.SetEndianness(Torch::Endianness::Big);
 
+    // decoded chunks are freed below, they must not stay in the decoder's cache
     LUS::BinaryWriter decompfile;
     decompfile.SetEndianness(Torch::Endianness::Big);
     decompfile.Write((uint8_t)0x80);
@@ -93,6 +94,7 @@ std::vector<uint8_t> CompTool::Decompress(std::vector<uint8_t> rom){
                 break;
             case CompType::COMPRESSED:
                 decoded = Decompressor::Decode(std::vector(bytes, bytes + p_size), 0, CompressionType::MIO0, true);
+                delete[] bytes;
                 bytes = decoded->data;
                 v_size = decoded->size;
                 break;
@@ -102,6 +104,8 @@ std::vector<uint8_t> CompTool::Decompress(std::vector<uint8_t> rom){
 
         decompfile.Seek(v_begin, LUS::SeekOffsetType::Start);
         decompfile.Write((char*) bytes, v_size);
+        delete[] bytes;
+        delete decoded;
         auto v_end = v_begin + v_size;
 
         decompfile.Seek(entry + 4, LUS::SeekOffsetType::Start);
@@ -118,6 +122,11 @@ std::vector<uint8_t> CompTool::Decompress(std::vector<uint8_t> rom){
     decompfile.Write(crcs.first); // CRC1
     decompfile.Write(crcs.second); // CRC2
 
-    auto result = decompfile.ToVector();
-    return { (uint8_t*) result.data(), (uint8_t*) result.data() + result.size() };
+    rom.clear();
+    rom.shrink_to_fit();
+    auto size = decompfile.GetStream()->GetLength();
+    std::vector<uint8_t> result(size);
+    decompfile.GetStream()->Seek(0, LUS::SeekOffsetType::Start);
+    decompfile.GetStream()->Read((const char*) result.data(), size);
+    return result;
 }

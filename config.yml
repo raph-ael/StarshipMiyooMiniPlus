@@ -1,4 +1,4 @@
-# Supported Star Fox 64 Versions: US, JP
+# Supported Star Fox 64 Versions: US, EU, JP (voices)
 
 # US 1.1
 09f0d105f476b00efa5303a3ebc42e60a7753b7a:
@@ -103,12 +103,16 @@ d064229a32cc05ab85e2381ce07744eb3ffaf530:
 09f5d5c14219fc77a36c5a6ad5e63f7abd8b3385:
   name: Star Fox 64 (EU) (V1.0)
   path: assets/yaml/eu/rev0
+  # Used if there is game data from another ROM already
+  voices:
+    file: ast_audio.yaml
+    binary: ./mods/sf64eu.o2r
   config:
     gbi: F3DEX
     sort: OFFSET
     logging: INFO
     output:
-      binary: ./mods/sf64eu.o2r
+      binary: sf64.o2r
       code: src/eu/assets
       headers: include/assets
       modding: src/eu/assets

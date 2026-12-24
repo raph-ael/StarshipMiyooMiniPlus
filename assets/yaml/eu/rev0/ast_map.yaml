@@ -1,0 +1,506 @@
+# Made by miyoo/tools/eu_yaml.py
+:config:
+  segments:
+    - [0x6, 0xbd6c00]
+    - [0xb, 0xc1e250]
+  header:
+    code:
+      - '#include "assets/ast_map.h"'
+    header:
+      - '#include "gfx.h"'
+      - '#include "sf64object.h"'
+
+ast_map_seg6_vtx_47F00:
+  { type: VTX, count: 8, offset: 0x602E6B0, symbol: ast_map_seg6_vtx_47F00 }
+
+aMapRetryCourseGameOverTex:
+  { type: TEXTURE, format: IA8, offset: 0xb000000, width: 96, height: 22, ctype: u8, symbol: aMapRetryCourseGameOverTex }
+
+aMapProceedNextCourseTex:
+  { type: TEXTURE, format: IA8, offset: 0xb000840, width: 96, height: 22, ctype: u8, symbol: aMapProceedNextCourseTex }
+
+aMapRetryCourseLose1UPTex:
+  { type: TEXTURE, format: IA8, offset: 0xb001080, width: 96, height: 22, ctype: u8, symbol: aMapRetryCourseLose1UPTex }
+
+aMapChangeCourseTex:
+  { type: TEXTURE, format: IA8, offset: 0xb0018c0, width: 96, height: 10, ctype: u8, symbol: aMapChangeCourseTex }
+
+D_MAP_6001C80:
+  { type: TEXTURE, format: IA8, offset: 0xb001c80, width: 96, height: 13, ctype: u8, symbol: D_MAP_6001C80 }
+
+D_MAP_6002160:
+  { type: TEXTURE, format: IA8, offset: 0xb002160, width: 208, height: 19, ctype: u8, symbol: D_MAP_6002160 }
+
+D_MAP_60030D0:
+  { type: TEXTURE, format: IA8, offset: 0xb0030d0, width: 96, height: 28, ctype: u8, symbol: D_MAP_60030D0 }
+
+D_MAP_6003B50:
+  { type: TEXTURE, format: IA8, offset: 0xb003b50, width: 208, height: 19, ctype: u8, symbol: D_MAP_6003B50 }
+
+D_MAP_6004AC0:
+  { type: TEXTURE, format: IA8, offset: 0xb004ac0, width: 168, height: 19, ctype: u8, symbol: D_MAP_6004AC0 }
+
+D_MAP_6005740:
+  { type: TEXTURE, format: IA8, offset: 0xb005740, width: 160, height: 19, ctype: u8, symbol: D_MAP_6005740 }
+
+D_MAP_6006320:
+  { type: TEXTURE, format: IA8, offset: 0xb006320, width: 104, height: 28, ctype: u8, symbol: D_MAP_6006320 }
+
+D_MAP_6006E80:
+  { type: TEXTURE, format: IA8, offset: 0xb006e80, width: 176, height: 19, ctype: u8, symbol: D_MAP_6006E80 }
+
+D_MAP_6007B90:
+  { type: TEXTURE, format: IA8, offset: 0xb007b90, width: 128, height: 28, ctype: u8, symbol: D_MAP_6007B90 }
+
+D_MAP_6008990:
+  { type: TEXTURE, format: IA8, offset: 0xb008990, width: 232, height: 19, ctype: u8, symbol: D_MAP_6008990 }
+
+D_MAP_6009AD0:
+  { type: TEXTURE, format: IA8, offset: 0xb009ad0, width: 168, height: 28, ctype: u8, symbol: D_MAP_6009AD0 }
+
+D_MAP_600AD30:
+  { type: TEXTURE, format: IA8, offset: 0xb00ad30, width: 168, height: 19, ctype: u8, symbol: D_MAP_600AD30 }
+
+D_MAP_600B9B0:
+  { type: TEXTURE, format: IA8, offset: 0xb00b9b0, width: 168, height: 28, ctype: u8, symbol: D_MAP_600B9B0 }
+
+D_MAP_600CC10:
+  { type: TEXTURE, format: IA8, offset: 0xb00cc10, width: 128, height: 19, ctype: u8, symbol: D_MAP_600CC10 }
+
+D_MAP_600D590:
+  { type: TEXTURE, format: IA8, offset: 0xb00d590, width: 168, height: 19, ctype: u8, symbol: D_MAP_600D590 }
+
+D_MAP_600E210:
+  { type: TEXTURE, format: IA8, offset: 0xb00e210, width: 160, height: 28, ctype: u8, symbol: D_MAP_600E210 }
+
+D_MAP_600F390:
+  { type: TEXTURE, format: IA8, offset: 0xb00f390, width: 168, height: 19, ctype: u8, symbol: D_MAP_600F390 }
+
+D_MAP_6010010:
+  { type: TEXTURE, format: IA8, offset: 0xb010010, width: 112, height: 13, ctype: u8, symbol: D_MAP_6010010 }
+
+D_MAP_60105C0:
+  { type: TEXTURE, format: IA8, offset: 0xb0105c0, width: 224, height: 19, ctype: u8, symbol: D_MAP_60105C0 }
+
+D_MAP_6011660:
+  { type: TEXTURE, format: IA8, offset: 0xb011660, width: 176, height: 12, ctype: u8, symbol: D_MAP_6011660 }
+
+D_MAP_6011EA0:
+  { type: TEXTURE, format: IA8, offset: 0xb011ea0, width: 256, height: 19, ctype: u8, symbol: D_MAP_6011EA0 }
+
+D_MAP_60131A0:
+  { type: TEXTURE, format: IA8, offset: 0xb0131a0, width: 176, height: 12, ctype: u8, symbol: D_MAP_60131A0 }
+
+D_MAP_60139E0:
+  { type: TEXTURE, format: IA8, offset: 0xb0139e0, width: 128, height: 19, ctype: u8, symbol: D_MAP_60139E0 }
+
+D_MAP_6014360:
+  { type: TEXTURE, format: IA8, offset: 0xb014360, width: 176, height: 12, ctype: u8, symbol: D_MAP_6014360 }
+
+D_MAP_6014BA0:
+  { type: TEXTURE, format: IA8, offset: 0xb014ba0, width: 232, height: 19, ctype: u8, symbol: D_MAP_6014BA0 }
+
+D_MAP_6015CE0:
+  { type: TEXTURE, format: IA8, offset: 0xb015ce0, width: 96, height: 28, ctype: u8, symbol: D_MAP_6015CE0 }
+
+D_MAP_6016760:
+  { type: TEXTURE, format: IA8, offset: 0xb016760, width: 200, height: 19, ctype: u8, symbol: D_MAP_6016760 }
+
+D_MAP_6017640:
+  { type: TEXTURE, format: IA8, offset: 0xb017640, width: 112, height: 28, ctype: u8, symbol: D_MAP_6017640 }
+
+D_MAP_6018280:
+  { type: TEXTURE, format: IA8, offset: 0xb018280, width: 184, height: 19, ctype: u8, symbol: D_MAP_6018280 }
+
+aMapPrologueTextFadeTex:
+  { type: TEXTURE, format: IA8, offset: 0x6000000, width: 8, height: 16, ctype: u8, symbol: aMapPrologueTextFadeTex }
+
+aMapVenomCloudTex:
+  { type: TEXTURE, format: IA8, offset: 0x6000080, width: 96, height: 96, ctype: u8, symbol: aMapVenomCloudTex }
+
+aMapOptionBgTex:
+  { type: TEXTURE, format: IA8, offset: 0x6002480, width: 32, height: 32, ctype: u8, symbol: aMapOptionBgTex }
+
+aMapSectorXDL:
+  { type: GFX, offset: 0x6002880, symbol: aMapSectorXDL }
+
+D_MAP_601C160:
+  { type: TEXTURE, format: RGBA16, offset: 0x6002910, width: 32, height: 32, ctype: u16, symbol: D_MAP_601C160 }
+
+aMapSectorYDL:
+  { type: GFX, offset: 0x6003110, symbol: aMapSectorYDL }
+
+D_MAP_601C9F0:
+  { type: TEXTURE, format: RGBA16, offset: 0x60031a0, width: 32, height: 32, ctype: u16, symbol: D_MAP_601C9F0 }
+
+aMapMedalDL:
+  { type: GFX, offset: 0x60039a0, symbol: aMapMedalDL }
+
+aMapMedalTex:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 32, height: 64, offset: 0x6003aa0, symbol: aMapMedalTex, tlut: 0x60042a0 }
+
+D_MAP_601DAF0:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 144, offset: 0x60042a0, symbol: D_MAP_601DAF0 }
+
+aMapArwingIconTex:
+  { type: TEXTURE, ctype: u8, format: CI4, width: 16, height: 16, offset: 0x60043c0, symbol: aMapArwingIconTex, tlut: 0x6004440 }
+
+aMapArwingIconTLUT:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 8, offset: 0x6004440, symbol: aMapArwingIconTLUT }
+
+aMapXTex:
+  { type: TEXTURE, ctype: u8, format: CI4, width: 16, height: 7, offset: 0x6004450, symbol: aMapXTex, tlut: 0x6004488 }
+
+aMapXTLUT:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 5, offset: 0x6004488, symbol: aMapXTLUT }
+
+aMapCursorDL:
+  { type: GFX, offset: 0x60044a0, symbol: aMapCursorDL }
+
+D_MAP_601DDE8:
+  { type: TEXTURE, ctype: u8, format: CI4, width: 16, height: 16, offset: 0x6004598, symbol: D_MAP_601DDE8, tlut: 0x6004618 }
+
+D_MAP_601DE68:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 12, offset: 0x6004618, symbol: D_MAP_601DE68 }
+
+aMapArea6DL:
+  { type: GFX, offset: 0x6004630, symbol: aMapArea6DL }
+
+D_MAP_601F2B0:
+  { type: TEXTURE, ctype: u8, format: CI4, width: 32, height: 32, offset: 0x6005a60, symbol: D_MAP_601F2B0, tlut: 0x6005c60 }
+
+D_MAP_601F4B0:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 16, offset: 0x6005c60, symbol: D_MAP_601F4B0 }
+
+D_MAP_601E8F8:
+  { type: TEXTURE, ctype: u8, format: CI4, width: 16, height: 16, offset: 0x60050a8, symbol: D_MAP_601E8F8, tlut: 0x6005128 }
+
+D_MAP_601E978:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 16, offset: 0x6005128, symbol: D_MAP_601E978 }
+
+aMapArea6ShipDL:
+  { type: GFX, offset: 0x6005150, symbol: aMapArea6ShipDL }
+
+D_MAP_601F4D0:
+  { type: TEXTURE, ctype: u8, format: CI4, width: 16, height: 16, offset: 0x6005c80, symbol: D_MAP_601F4D0, tlut: 0x6005d00 }
+
+D_MAP_601F550:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 16, offset: 0x6005d00, symbol: D_MAP_601F550 }
+
+D_MAP_601F570:
+  { type: TEXTURE, ctype: u8, format: CI4, width: 16, height: 16, offset: 0x6005d20, symbol: D_MAP_601F570, tlut: 0x6005da0 }
+
+D_MAP_601F5F0:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 16, offset: 0x6005da0, symbol: D_MAP_601F5F0 }
+
+D_MAP_601F610:
+  { type: TEXTURE, ctype: u8, format: CI4, width: 16, height: 16, offset: 0x6005dc0, symbol: D_MAP_601F610, tlut: 0x6005e40 }
+
+D_MAP_601F690:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 16, offset: 0x6005e40, symbol: D_MAP_601F690 }
+
+aMapSectorZDL:
+  { type: GFX, offset: 0x6005e60, symbol: aMapSectorZDL }
+
+D_MAP_601F740:
+  { type: TEXTURE, format: RGBA16, offset: 0x6005ef0, width: 32, height: 32, ctype: u16, symbol: D_MAP_601F740 }
+
+aMapAquasTex:
+  { type: TEXTURE, format: CI8, offset: 0x60066f0, width: 96, height: 96, ctype: u8, symbol: aMapAquasTex, tlut: 0x6008af0 }
+
+gMapAquasTLUT:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 80, offset: 0x6008af0, symbol: gMapAquasTLUT }
+
+aMapVenomTex:
+  { type: TEXTURE, format: CI8, offset: 0x6008b90, width: 96, height: 96, ctype: u8, symbol: aMapVenomTex, tlut: 0x600af90 }
+
+gMapVenomTLUT:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 88, offset: 0x600af90, symbol: gMapVenomTLUT }
+
+aMapCorneriaTex:
+  { type: TEXTURE, format: CI8, offset: 0x600b040, width: 96, height: 96, ctype: u8, symbol: aMapCorneriaTex, tlut: 0x600d440 }
+
+gMapCorneriaTLUT:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 112, offset: 0x600d440, symbol: gMapCorneriaTLUT }
+
+aMapFortunaTex:
+  { type: TEXTURE, format: CI8, offset: 0x600d520, width: 96, height: 96, ctype: u8, symbol: aMapFortunaTex, tlut: 0x600f920 }
+
+gMapFortunaTLUT:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 88, offset: 0x600f920, symbol: gMapFortunaTLUT }
+
+aMapKatinaTex:
+  { type: TEXTURE, format: CI8, offset: 0x600f9d0, width: 96, height: 96, ctype: u8, symbol: aMapKatinaTex, tlut: 0x6011dd0 }
+
+gMapKatinaTLUT:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 88, offset: 0x6011dd0, symbol: gMapKatinaTLUT }
+
+aMapMacbethTex:
+  { type: TEXTURE, format: CI8, offset: 0x6011e80, width: 96, height: 96, ctype: u8, symbol: aMapMacbethTex, tlut: 0x6014280 }
+
+gMapMacbethTLUT:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 72, offset: 0x6014280, symbol: gMapMacbethTLUT }
+
+aMapTitaniaTex:
+  { type: TEXTURE, format: CI8, offset: 0x6014310, width: 96, height: 96, ctype: u8, symbol: aMapTitaniaTex, tlut: 0x6016710 }
+
+gMapTitaniaTLUT:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 56, offset: 0x6016710, symbol: gMapTitaniaTLUT }
+
+aMapZonessTex:
+  { type: TEXTURE, format: CI8, offset: 0x6016780, width: 96, height: 96, ctype: u8, symbol: aMapZonessTex, tlut: 0x6018b80 }
+
+gMapZonessTLUT:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 56, offset: 0x6018b80, symbol: gMapZonessTLUT }
+
+aMapRadioCharFalcoTex:
+  { type: TEXTURE, format: RGBA16, offset: 0x6018bf0, width: 28, height: 28, ctype: u16, symbol: aMapRadioCharFalcoTex }
+
+aMapRadioCharPeppyTex:
+  { type: TEXTURE, format: RGBA16, offset: 0x6019210, width: 28, height: 28, ctype: u16, symbol: aMapRadioCharPeppyTex }
+
+aMapPrologue3Tex:
+  { type: TEXTURE, format: RGBA16, offset: 0x6019830, width: 96, height: 52, ctype: u16, symbol: aMapPrologue3Tex }
+
+aMapPrologue2Tex:
+  { type: TEXTURE, format: RGBA16, offset: 0x601bf30, width: 96, height: 52, ctype: u16, symbol: aMapPrologue2Tex }
+
+aMapPrologue6Tex:
+  { type: TEXTURE, format: RGBA16, offset: 0x601e630, width: 96, height: 52, ctype: u16, symbol: aMapPrologue6Tex }
+
+aMapPrologue4Tex:
+  { type: TEXTURE, format: RGBA16, offset: 0x6020d30, width: 96, height: 52, ctype: u16, symbol: aMapPrologue4Tex }
+
+aMapPrologue7Tex:
+  { type: TEXTURE, format: RGBA16, offset: 0x6023430, width: 96, height: 52, ctype: u16, symbol: aMapPrologue7Tex }
+
+aMapPrologue5Tex:
+  { type: TEXTURE, format: RGBA16, offset: 0x6025b30, width: 96, height: 52, ctype: u16, symbol: aMapPrologue5Tex }
+
+aMapPrologue1Tex:
+  { type: TEXTURE, format: RGBA16, offset: 0x6028230, width: 96, height: 52, ctype: u16, symbol: aMapPrologue1Tex }
+
+aMapRadioCharSlippyTex:
+  { type: TEXTURE, format: RGBA16, offset: 0x602a930, width: 28, height: 28, ctype: u16, symbol: aMapRadioCharSlippyTex }
+
+aMapWhiteSquareTex:
+  { type: TEXTURE, format: RGBA16, offset: 0x602af50, width: 8, height: 8, ctype: u16, symbol: aMapWhiteSquareTex }
+
+D_MAP_6044820:
+  { type: TEXTURE, format: RGBA16, offset: 0x602afd0, width: 92, height: 51, ctype: u16, symbol: D_MAP_6044820 }
+
+D_MAP_6046CD0:
+  { type: TEXTURE, format: RGBA16, offset: 0x602d480, width: 32, height: 34, ctype: u16, symbol: D_MAP_6046CD0 }
+
+aMapPathBoxTex:
+  { type: TEXTURE, format: RGBA16, offset: 0x602dd00, width: 24, height: 24, ctype: u16, symbol: aMapPathBoxTex }
+
+aMapPlanetExplosionDL:
+  { type: GFX, offset: 0x602e180, symbol: aMapPlanetExplosionDL }
+
+D_MAP_6047A68:
+  { type: TEXTURE, format: IA8, offset: 0x602e218, width: 32, height: 32, ctype: u8, symbol: D_MAP_6047A68 }
+
+aMapVenomCloudDL:
+  { type: GFX, offset: 0x602e620, symbol: aMapVenomCloudDL }
+
+aMapVenomCloudEffectTex:
+  { type: TEXTURE, format: IA8, offset: 0x602e730, width: 64, height: 64, ctype: u8, symbol: aMapVenomCloudEffectTex }
+
+D_MAP_6048F80:
+  { type: TEXTURE, format: IA8, offset: 0x602f730, width: 64, height: 64, ctype: u8, symbol: D_MAP_6048F80 }
+
+aMapExplosion4DL:
+  { type: GFX, offset: 0x6030730, symbol: aMapExplosion4DL }
+
+D_MAP_604A048:
+  { type: TEXTURE, format: CI8, offset: 0x60307f8, width: 16, height: 16, ctype: u8, symbol: D_MAP_604A048, tlut: 0x6016710 }
+
+D_MAP_604A148:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 32, offset: 0x60308f8, symbol: D_MAP_604A148 }
+
+aMapExplosion3DL:
+  { type: GFX, offset: 0x6030940, symbol: aMapExplosion3DL }
+
+D_MAP_604A258:
+  { type: TEXTURE, format: CI8, offset: 0x6030a08, width: 16, height: 16, ctype: u8, symbol: D_MAP_604A258, tlut: 0x6030b08 }
+
+D_MAP_604A358:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 80, offset: 0x6030b08, symbol: D_MAP_604A358 }
+
+aMapExplosion2DL:
+  { type: GFX, offset: 0x6030bb0, symbol: aMapExplosion2DL }
+
+D_MAP_604A4C8:
+  { type: TEXTURE, format: CI8, offset: 0x6030c78, width: 16, height: 16, ctype: u8, symbol: D_MAP_604A4C8, tlut: 0x6030d78 }
+
+D_MAP_604A5C8:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 160, offset: 0x6030d78, symbol: D_MAP_604A5C8 }
+
+aMapExplosion1DL:
+  { type: GFX, offset: 0x6030ec0, symbol: aMapExplosion1DL }
+
+D_MAP_604A7D8:
+  { type: TEXTURE, format: CI8, offset: 0x6030f88, width: 16, height: 16, ctype: u8, symbol: D_MAP_604A7D8, tlut: 0x6031088 }
+
+D_MAP_604A8D8:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 136, offset: 0x6031088, symbol: D_MAP_604A8D8 }
+
+aMapArwingDL:
+  { type: GFX, offset: 0x60311a0, symbol: aMapArwingDL }
+
+ast_map_seg6_vtx_4AD50:
+  { type: VTX, offset: 0x6031500, count: 124, symbol: ast_map_seg6_vtx_4AD50 }
+
+D_MAP_604B510:
+  { type: TEXTURE, ctype: u8, format: CI4, width: 16, height: 16, offset: 0x6031cc0, symbol: D_MAP_604B510, tlut: 0x6031d40 }
+
+D_MAP_604B590:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 16, offset: 0x6031d40, symbol: D_MAP_604B590 }
+
+D_MAP_604B5B0:
+  { type: TEXTURE, ctype: u8, format: CI4, width: 16, height: 16, offset: 0x6031d60, symbol: D_MAP_604B5B0, tlut: 0x6031de0 }
+
+D_MAP_604B630:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 16, offset: 0x6031de0, symbol: D_MAP_604B630 }
+
+D_MAP_604B650:
+  { type: TEXTURE, format: RGBA16, offset: 0x6031e00, width: 8, height: 16, ctype: u16, symbol: D_MAP_604B650 }
+
+aMapBolseDL:
+  { type: GFX, offset: 0x6031f00, symbol: aMapBolseDL }
+
+D_MAP_604BC48:
+  { type: TEXTURE, ctype: u8, format: CI4, width: 32, height: 32, offset: 0x60323f8, symbol: D_MAP_604BC48, tlut: 0x60323f8 }
+
+D_MAP_604BE48:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 16, offset: 0x60325f8, symbol: D_MAP_604BE48 }
+
+D_MAP_604BE68:
+  { type: TEXTURE, ctype: u8, format: CI4, width: 32, height: 32, offset: 0x6032618, symbol: D_MAP_604BE68, tlut: 0x6032818 }
+
+D_MAP_604C068:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 16, offset: 0x6032818, symbol: D_MAP_604C068 }
+
+D_MAP_604C088:
+  { type: TEXTURE, ctype: u8, format: CI4, width: 32, height: 32, offset: 0x6032838, symbol: D_MAP_604C088, tlut: 0x6032a38 }
+
+D_MAP_604C288:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 16, offset: 0x6032a38, symbol: D_MAP_604C288 }
+
+D_MAP_604C2A8:
+  { type: TEXTURE, ctype: u8, format: CI4, width: 16, height: 16, offset: 0x6032a58, symbol: D_MAP_604C2A8, tlut: 0x6032ad8 }
+
+D_MAP_604C328:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 16, offset: 0x6032ad8, symbol: D_MAP_604C328 }
+
+aMapTvScreenGlowDL:
+  { type: GFX, offset: 0x6032b00, symbol: aMapTvScreenGlowDL }
+
+aMapTvScreenGlowTex:
+  { type: TEXTURE, format: IA8, offset: 0x6032c70, width: 8, height: 16, ctype: u8, symbol: aMapTvScreenGlowTex }
+
+aMapTitaniaRings1DL:
+  { type: GFX, offset: 0x6032cf0, symbol: aMapTitaniaRings1DL }
+
+D_MAP_604C5D8:
+  { type: TEXTURE, format: IA8, offset: 0x6032d88, width: 32, height: 64, ctype: u8, symbol: D_MAP_604C5D8 }
+
+aMapTitaniaRings2DL:
+  { type: GFX, offset: 0x6033590, symbol: aMapTitaniaRings2DL }
+
+D_MAP_604CE78:
+  { type: TEXTURE, format: IA8, offset: 0x6033628, width: 32, height: 64, ctype: u8, symbol: D_MAP_604CE78 }
+
+D_MAP_604D680:
+  { type: GFX, offset: 0x6033e30, symbol: D_MAP_604D680 }
+
+D_MAP_604D708:
+  { type: TEXTURE, format: IA8, offset: 0x6033eb8, width: 32, height: 32, ctype: u8, symbol: D_MAP_604D708 }
+
+aMapSolarDL:
+  { type: GFX, offset: 0x60342c0, symbol: aMapSolarDL }
+
+D_MAP_604DD20:
+  { type: TEXTURE, format: IA8, offset: 0x60344d0, width: 128, height: 32, ctype: u8, symbol: D_MAP_604DD20 }
+
+D_MAP_604ED20:
+  { type: TEXTURE, format: IA8, offset: 0x60354d0, width: 128, height: 32, ctype: u8, symbol: D_MAP_604ED20 }
+
+D_MAP_604FD20:
+  { type: TEXTURE, format: IA8, offset: 0x60364d0, width: 128, height: 32, ctype: u8, symbol: D_MAP_604FD20 }
+
+D_MAP_6050D20:
+  { type: TEXTURE, format: IA8, offset: 0x60374d0, width: 128, height: 32, ctype: u8, symbol: D_MAP_6050D20 }
+
+aMapGralPepperFace2DL:
+  { type: GFX, offset: 0x60384d0, symbol: aMapGralPepperFace2DL }
+
+D_MAP_6051F20:
+  { type: TEXTURE, format: RGBA16, offset: 0x60386d0, width: 64, height: 32, ctype: u16, symbol: D_MAP_6051F20 }
+
+D_MAP_6052F20:
+  { type: TEXTURE, format: RGBA16, offset: 0x60396d0, width: 64, height: 32, ctype: u16, symbol: D_MAP_6052F20 }
+
+D_MAP_6053F20:
+  { type: TEXTURE, format: RGBA16, offset: 0x603a6d0, width: 64, height: 32, ctype: u16, symbol: D_MAP_6053F20 }
+
+D_MAP_6054F20:
+  { type: TEXTURE, format: RGBA16, offset: 0x603b6d0, width: 64, height: 32, ctype: u16, symbol: D_MAP_6054F20 }
+
+aMapGralPepperFace1DL:
+  { type: GFX, offset: 0x603c6d0, symbol: aMapGralPepperFace1DL }
+
+D_MAP_6056120:
+  { type: TEXTURE, format: RGBA16, offset: 0x603c8d0, width: 64, height: 32, ctype: u16, symbol: D_MAP_6056120 }
+
+D_MAP_6057120:
+  { type: TEXTURE, format: RGBA16, offset: 0x603d8d0, width: 64, height: 32, ctype: u16, symbol: D_MAP_6057120 }
+
+D_MAP_6058120:
+  { type: TEXTURE, format: RGBA16, offset: 0x603e8d0, width: 64, height: 32, ctype: u16, symbol: D_MAP_6058120 }
+
+D_MAP_6059120:
+  { type: TEXTURE, format: RGBA16, offset: 0x603f8d0, width: 64, height: 32, ctype: u16, symbol: D_MAP_6059120 }
+
+D_MAP_605A120:
+  { type: GFX, offset: 0x60408d0, symbol: D_MAP_605A120 }
+
+D_MAP_605A230:
+  { type: TEXTURE, format: RGBA16, offset: 0x60409e0, width: 64, height: 32, ctype: u16, symbol: D_MAP_605A230 }
+
+D_MAP_605B230:
+  { type: TEXTURE, format: RGBA16, offset: 0x60419e0, width: 64, height: 32, ctype: u16, symbol: D_MAP_605B230 }
+
+D_MAP_605C230:
+  { type: GFX, offset: 0x60429e0, symbol: D_MAP_605C230 }
+
+D_MAP_605C610:
+  { type: TEXTURE, format: IA8, offset: 0x6042dc0, width: 64, height: 32, ctype: u8, symbol: D_MAP_605C610 }
+
+D_MAP_605CE10:
+  { type: TEXTURE, format: IA8, offset: 0x60435c0, width: 64, height: 32, ctype: u8, symbol: D_MAP_605CE10 }
+
+D_MAP_605D610:
+  { type: TEXTURE, format: IA8, offset: 0x6043dc0, width: 64, height: 32, ctype: u8, symbol: D_MAP_605D610 }
+
+D_MAP_605DE10:
+  { type: TEXTURE, format: IA8, offset: 0x60445c0, width: 64, height: 32, ctype: u8, symbol: D_MAP_605DE10 }
+
+D_MAP_605E610:
+  { type: TEXTURE, format: IA8, offset: 0x6044dc0, width: 64, height: 32, ctype: u8, symbol: D_MAP_605E610 }
+
+D_MAP_605EE10:
+  { type: TEXTURE, format: IA8, offset: 0x60455c0, width: 64, height: 32, ctype: u8, symbol: D_MAP_605EE10 }
+
+D_MAP_605F610:
+  { type: TEXTURE, format: IA8, offset: 0x6045dc0, width: 64, height: 32, ctype: u8, symbol: D_MAP_605F610 }
+
+D_MAP_605FE10:
+  { type: TEXTURE, format: IA8, offset: 0x60465c0, width: 64, height: 32, ctype: u8, symbol: D_MAP_605FE10 }
+
+aMapMeteorDL:
+  { type: GFX, offset: 0x6046dc0, symbol: aMapMeteorDL }
+
+D_MAP_6060698:
+  { type: TEXTURE, format: RGBA16, offset: 0x6046e48, width: 32, height: 32, ctype: u16, symbol: D_MAP_6060698 }

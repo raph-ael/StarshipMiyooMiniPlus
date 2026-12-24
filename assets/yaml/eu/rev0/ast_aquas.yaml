@@ -1,0 +1,774 @@
+# Made by miyoo/tools/eu_yaml.py
+:config:
+  segments:
+    - [0x6, 0x9c7200]
+  header:
+    code:
+      - '#include "assets/ast_aquas.h"'
+    header:
+      - '#include "gfx.h"'
+      - '#include "sf64object.h"'
+      - '#include "sf64level.h"'
+      - '#include "sf64event.h"'
+      - '#include "sf64player.h"'
+      - '#include "sf64audio_external.h"'
+      - '#include "sf64mesg.h"'
+
+aAqTitleCardTex:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 96, height: 13, offset: 0x6000000, symbol: aAqTitleCardTex }
+
+aAqSquidAnim:
+  { type: SF64:ANIM, offset: 0x6001574, symbol: aAqSquidAnim }
+
+aAqSquidSkel:
+  { type: SF64:SKELETON, offset: 0x6001840, symbol: aAqSquidSkel }
+
+aAqShellDL:
+  { type: GFX, offset: 0x60018a0, symbol: aAqShellDL }
+
+D_AQ_6001130:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x6001bc0, symbol: D_AQ_6001130 }
+
+aAqAnglerFishAnim:
+  { type: SF64:ANIM, offset: 0x60030b8, symbol: aAqAnglerFishAnim }
+
+aAqAnglerFishSkel:
+  { type: SF64:SKELETON, offset: 0x6003304, symbol: aAqAnglerFishSkel }
+
+aAqOysterDL:
+  { type: GFX, offset: 0x60036a0, symbol: aAqOysterDL }
+
+D_AQ_6002D58:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 32, height: 32, offset: 0x60037e8, symbol: D_AQ_6002D58, tlut: 0x6003be8 }
+
+D_AQ_6003158:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 248, offset: 0x6003be8, symbol: D_AQ_6003158 }
+
+D_AQ_6003350:
+  { type: GFX, offset: 0x6003de0, symbol: D_AQ_6003350 }
+
+D_AQ_6003610:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x60040a0, symbol: D_AQ_6003610 }
+
+D_AQ_60043B0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x6004e40, symbol: D_AQ_60043B0 }
+
+D_AQ_6004BB0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x6005640, symbol: D_AQ_6004BB0 }
+
+D_AQ_60040F0:
+  { type: GFX, offset: 0x6004b80, symbol: D_AQ_60040F0 }
+
+D_AQ_6004DB0:
+  { type: GFX, offset: 0x6005840, symbol: D_AQ_6004DB0 }
+
+D_AQ_60050F0:
+  { type: GFX, offset: 0x6005b80, symbol: D_AQ_60050F0 }
+
+aAqSculpinAnim:
+  { type: SF64:ANIM, offset: 0x60063e4, symbol: aAqSculpinAnim }
+
+aAqSculpinSkel:
+  { type: SF64:SKELETON, offset: 0x6006510, symbol: aAqSculpinSkel }
+
+D_AQ_6006160:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x6006bf0, symbol: D_AQ_6006160 }
+
+D_AQ_6006960:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x60073f0, symbol: D_AQ_6006960 }
+
+D_AQ_6007160:
+  { type: GFX, offset: 0x6007bf0, symbol: D_AQ_6007160 }
+
+D_AQ_6007378:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x6007e08, symbol: D_AQ_6007378 }
+
+D_AQ_6007B80:
+  { type: GFX, offset: 0x6008610, symbol: D_AQ_6007B80 }
+
+D_AQ_6007D70:
+  { type: GFX, offset: 0x6008800, symbol: D_AQ_6007D70 }
+
+D_AQ_6007F68:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x60089f8, symbol: D_AQ_6007F68 }
+
+D_AQ_6003FF0:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 8, height: 32, offset: 0x6004a80, symbol: D_AQ_6003FF0 }
+
+D_AQ_6008168:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x6008bf8, symbol: D_AQ_6008168 }
+
+aAqStarfishDL:
+  { type: GFX, offset: 0x6009400, symbol: aAqStarfishDL }
+
+D_AQ_6008EC8:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 16, height: 16, offset: 0x6009958, symbol: D_AQ_6008EC8, tlut: 0x6009a58 }
+
+D_AQ_6008FC8:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 224, offset: 0x6009a58, symbol: D_AQ_6008FC8 }
+
+D_AQ_6009188:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x6009c18, symbol: D_AQ_6009188 }
+
+D_AQ_6009990:
+  { type: GFX, offset: 0x600a420, symbol: D_AQ_6009990 }
+
+D_AQ_6009C28:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 32, height: 32, offset: 0x600a6b8, symbol: D_AQ_6009C28, tlut: 0x600aab8 }
+
+D_AQ_600A028:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 248, offset: 0x600aab8, symbol: D_AQ_600A028 }
+
+D_AQ_600A220:
+  { type: GFX, offset: 0x600acb0, symbol: D_AQ_600A220 }
+
+D_AQ_600A480:
+  { type: GFX, offset: 0x600af10, symbol: D_AQ_600A480 }
+
+D_AQ_600A520:
+  { type: GFX, offset: 0x600afb0, symbol: D_AQ_600A520 }
+
+D_AQ_600A720:
+  { type: GFX, offset: 0x600b1b0, symbol: D_AQ_600A720 }
+
+D_AQ_600A840:
+  { type: GFX, offset: 0x600b2d0, symbol: D_AQ_600A840 }
+
+D_AQ_600A8E0:
+  { type: GFX, offset: 0x600b370, symbol: D_AQ_600A8E0 }
+
+D_AQ_600A970:
+  { type: GFX, offset: 0x600b400, symbol: D_AQ_600A970 }
+
+D_AQ_600AB10:
+  { type: GFX, offset: 0x600b5a0, symbol: D_AQ_600AB10 }
+
+D_AQ_600AB68:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x600b5f8, symbol: D_AQ_600AB68 }
+
+D_AQ_600BD20:
+  { type: GFX, offset: 0x600c7b0, symbol: D_AQ_600BD20 }
+
+D_AQ_600B518:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x600bfa8, symbol: D_AQ_600B518 }
+
+aAqTunnel2DL:
+  { type: GFX, offset: 0x600ca10, symbol: aAqTunnel2DL }
+
+D_AQ_600C530:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 32, height: 32, offset: 0x600cfc0, symbol: D_AQ_600C530, tlut: 0x600d3c0 }
+
+D_AQ_600C930:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 248, offset: 0x600d3c0, symbol: D_AQ_600C930 }
+
+D_AQ_600CB20:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 32, height: 32, offset: 0x600d5b0, symbol: D_AQ_600CB20, tlut: 0x600d9b0 }
+
+D_AQ_600CF20:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 104, offset: 0x600d9b0, symbol: D_AQ_600CF20 }
+
+D_AQ_600CFF0:
+  { type: GFX, offset: 0x600da80, symbol: D_AQ_600CFF0 }
+
+D_AQ_600D390:
+  { type: GFX, offset: 0x600de20, symbol: D_AQ_600D390 }
+
+D_AQ_600D4A0:
+  { type: GFX, offset: 0x600df30, symbol: D_AQ_600D4A0 }
+
+D_AQ_600D720:
+  { type: GFX, offset: 0x600e1b0, symbol: D_AQ_600D720 }
+
+D_AQ_600D810:
+  { type: GFX, offset: 0x600e2a0, symbol: D_AQ_600D810 }
+
+D_AQ_600D900:
+  { type: GFX, offset: 0x600e390, symbol: D_AQ_600D900 }
+
+D_AQ_600DB80:
+  { type: GFX, offset: 0x600e610, symbol: D_AQ_600DB80 }
+
+D_AQ_600DF48:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x600e9d8, symbol: D_AQ_600DF48 }
+
+D_AQ_600E150:
+  { type: GFX, offset: 0x600ebe0, symbol: D_AQ_600E150 }
+
+D_AQ_600E368:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x600edf8, symbol: D_AQ_600E368 }
+
+aAqWall1DL:
+  { type: GFX, offset: 0x600f8a0, symbol: aAqWall1DL }
+
+aAqBump2DL:
+  { type: GFX, offset: 0x600f980, symbol: aAqBump2DL }
+
+D_AQ_600F030:
+  { type: GFX, offset: 0x600fac0, symbol: D_AQ_600F030 }
+
+D_AQ_600F1A0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x600fc30, symbol: D_AQ_600F1A0 }
+
+D_AQ_600F9A0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x6010430, symbol: D_AQ_600F9A0 }
+
+D_AQ_60101A0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x6010c30, symbol: D_AQ_60101A0 }
+
+D_AQ_60109A0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x6011430, symbol: D_AQ_60109A0 }
+
+D_AQ_60111A0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x6011c30, symbol: D_AQ_60111A0 }
+
+D_AQ_60119A0:
+  { type: GFX, offset: 0x6012430, symbol: D_AQ_60119A0 }
+
+D_AQ_6011A78:
+  { type: VTX, count: 38, offset: 0x6012508, symbol: D_AQ_6011A78 }
+
+D_AQ_6011CD8:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x6012768, symbol: D_AQ_6011CD8 }
+
+aAqTunnel1DL:
+  { type: GFX, offset: 0x6012970, symbol: aAqTunnel1DL }
+
+aAqRoofDL:
+  { type: GFX, offset: 0x6012b80, symbol: aAqRoofDL }
+
+D_AQ_60126A8:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 16, height: 64, offset: 0x6013138, symbol: D_AQ_60126A8, tlut: 0x6013538 }
+
+D_AQ_6012AA8:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 248, offset: 0x6013538, symbol: D_AQ_6012AA8 }
+
+D_AQ_6012C98:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 16, height: 16, offset: 0x6013728, symbol: D_AQ_6012C98, tlut: 0x6013828 }
+
+D_AQ_6012D98:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 136, offset: 0x6013828, symbol: D_AQ_6012D98 }
+
+D_AQ_6012EA8:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 32, height: 32, offset: 0x6013938, symbol: D_AQ_6012EA8, tlut: 0x6013d38 }
+
+D_AQ_60132A8:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 240, offset: 0x6013d38, symbol: D_AQ_60132A8 }
+
+aAqFishGroupAnim:
+  { type: SF64:ANIM, offset: 0x6014070, symbol: aAqFishGroupAnim }
+
+aAqFishGroupSkel1:
+  { type: SF64:SKELETON, offset: 0x601415c, symbol: aAqFishGroupSkel1 }
+
+aAqFishGroupSkel2:
+  { type: SF64:SKELETON, offset: 0x601425c, symbol: aAqFishGroupSkel2 }
+
+D_AQ_60137F0:
+  { type: GFX, offset: 0x6014280, symbol: D_AQ_60137F0 }
+
+D_AQ_6013CC0:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 16, height: 32, offset: 0x6014750, symbol: D_AQ_6013CC0, tlut: 0x6014950 }
+
+D_AQ_6013EC0:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 184, offset: 0x6014950, symbol: D_AQ_6013EC0 }
+
+D_AQ_6014030:
+  { type: GFX, offset: 0x6014ac0, symbol: D_AQ_6014030 }
+
+aAqStoneColumnAnim:
+  { type: SF64:ANIM, offset: 0x6014ec8, symbol: aAqStoneColumnAnim }
+
+aAqStoneColumnSkel:
+  { type: SF64:SKELETON, offset: 0x6014f94, symbol: aAqStoneColumnSkel }
+
+D_AQ_6014520:
+  { type: GFX, offset: 0x6014fb0, symbol: D_AQ_6014520 }
+
+D_AQ_60148B0:
+  { type: GFX, offset: 0x6015340, symbol: D_AQ_60148B0 }
+
+D_AQ_6014CD0:
+  { type: GFX, offset: 0x6015760, symbol: D_AQ_6014CD0 }
+
+D_AQ_6014E50:
+  { type: GFX, offset: 0x60158e0, symbol: D_AQ_6014E50 }
+
+aAqBoulderDL:
+  { type: GFX, offset: 0x6015a60, symbol: aAqBoulderDL }
+
+D_AQ_6015430:
+  { type: GFX, offset: 0x6015ec0, symbol: D_AQ_6015430 }
+
+D_AQ_60154F8:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 16, height: 16, offset: 0x6015f88, symbol: D_AQ_60154F8, tlut: 0x6016088 }
+
+D_AQ_60155F8:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 152, offset: 0x6016088, symbol: D_AQ_60155F8 }
+
+aAqArchDL:
+  { type: GFX, offset: 0x60161c0, symbol: aAqArchDL }
+
+D_AQ_6015DD0:
+  { type: GFX, offset: 0x6016860, symbol: D_AQ_6015DD0 }
+
+D_AQ_6015FF0:
+  { type: GFX, offset: 0x6016a80, symbol: D_AQ_6015FF0 }
+
+D_AQ_6017BD8:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 16, height: 16, offset: 0x6018668, symbol: D_AQ_6017BD8, tlut: 0x6018768 }
+
+D_AQ_6017CD8:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 64, offset: 0x6018768, symbol: D_AQ_6017CD8 }
+
+D_AQ_6018640:
+  { type: GFX, offset: 0x60190d0, symbol: D_AQ_6018640 }
+
+D_AQ_6018878:
+  { type: VTX, count: 64, offset: 0x6019308, symbol: D_AQ_6018878 }
+
+D_AQ_6018C78:
+  { type: VTX, count: 64, offset: 0x6019708, symbol: D_AQ_6018C78 }
+
+D_AQ_6019078:
+  { type: VTX, count: 28, offset: 0x6019b08, symbol: D_AQ_6019078 }
+
+D_AQ_6019238:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 16, height: 16, offset: 0x6019cc8, symbol: D_AQ_6019238, tlut: 0x6019dc8 }
+
+D_AQ_6019338:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 200, offset: 0x6019dc8, symbol: D_AQ_6019338 }
+
+D_AQ_60194D0:
+  { type: GFX, offset: 0x6019f60, symbol: D_AQ_60194D0 }
+
+D_AQ_6019880:
+  { type: GFX, offset: 0x601a310, symbol: D_AQ_6019880 }
+
+D_AQ_6019C28:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 16, height: 16, offset: 0x601a6b8, symbol: D_AQ_6019C28, tlut: 0x601a7b8 }
+
+D_AQ_6019D28:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 168, offset: 0x601a7b8, symbol: D_AQ_6019D28 }
+
+D_AQ_6019E80:
+  { type: GFX, offset: 0x601a910, symbol: D_AQ_6019E80 }
+
+D_AQ_601A308:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 32, height: 32, offset: 0x601ad98, symbol: D_AQ_601A308, tlut: 0x601b198 }
+
+D_AQ_601A708:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 248, offset: 0x601b198, symbol: D_AQ_601A708 }
+
+D_AQ_601AE70:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 16, height: 16, offset: 0x601b900, symbol: D_AQ_601AE70, tlut: 0x601ba00 }
+
+D_AQ_601AF70:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 64, offset: 0x601ba00, symbol: D_AQ_601AF70 }
+
+D_AQ_601AFF0:
+  { type: GFX, offset: 0x601ba80, symbol: D_AQ_601AFF0 }
+
+D_AQ_601B080:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 64, height: 32, offset: 0x601cba0, symbol: D_AQ_601C110 }
+
+D_AQ_601C080:
+  { type: GFX, offset: 0x601cb10, symbol: D_AQ_601C080 }
+
+D_AQ_601C110:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 64, height: 32, offset: 0x601bb10, symbol: D_AQ_601B080 }
+
+D_AQ_601D110:
+  { type: GFX, offset: 0x601dba0, symbol: D_AQ_601D110 }
+
+D_AQ_601DE50:
+  { type: SF64:ANIM, offset: 0x601e8e0, symbol: D_AQ_601DE50 }
+
+aAqCoralReef2DL:
+  { type: GFX, offset: 0x601e8f0, symbol: aAqCoralReef2DL }
+
+D_AQ_601E1F0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x601ec80, symbol: D_AQ_601E1F0 }
+
+D_AQ_601E9F0:
+  { type: GFX, offset: 0x601f480, symbol: D_AQ_601E9F0 }
+
+aAqCoralAnim:
+  { type: SF64:ANIM, offset: 0x601f6f8, symbol: aAqCoralAnim }
+
+aAqCoralSkel:
+  { type: SF64:SKELETON, offset: 0x601f844, symbol: aAqCoralSkel }
+
+D_AQ_601EDE0:
+  { type: GFX, offset: 0x601f870, symbol: D_AQ_601EDE0 }
+
+D_AQ_601F2F0:
+  { type: GFX, offset: 0x601fd80, symbol: D_AQ_601F2F0 }
+
+D_AQ_601F830:
+  { type: GFX, offset: 0x60202c0, symbol: D_AQ_601F830 }
+
+D_AQ_601FD70:
+  { type: GFX, offset: 0x6020800, symbol: D_AQ_601FD70 }
+
+aAqSeaweedAnim:
+  { type: SF64:ANIM, offset: 0x60214d0, symbol: aAqSeaweedAnim }
+
+aAqSeaweedSkel:
+  { type: SF64:SKELETON, offset: 0x60216fc, symbol: aAqSeaweedSkel }
+
+D_AQ_6021058:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x6021ae8, symbol: D_AQ_6021058 }
+
+D_AQ_6021858:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 32, height: 32, offset: 0x60222e8, symbol: D_AQ_6021858, tlut: 0x60226e8 }
+
+D_AQ_6021C58:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 232, offset: 0x60226e8, symbol: D_AQ_6021C58 }
+
+aAqOysterAnim:
+  { type: SF64:ANIM, offset: 0x6022aac, symbol: aAqOysterAnim }
+
+aAqOysterSkel:
+  { type: SF64:SKELETON, offset: 0x6022b78, symbol: aAqOysterSkel }
+
+D_AQ_6022110:
+  { type: GFX, offset: 0x6022ba0, symbol: D_AQ_6022110 }
+
+D_AQ_6022198:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 32, height: 32, offset: 0x6022c28, symbol: D_AQ_6022198, tlut: 0x6023028 }
+
+D_AQ_6022598:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 248, offset: 0x6023028, symbol: D_AQ_6022598 }
+
+D_AQ_6022788:
+  { type: TEXTURE, ctype: u8, format: CI8, width: 16, height: 16, offset: 0x6023218, symbol: D_AQ_6022788, tlut: 0x6023318 }
+
+D_AQ_6022888:
+  { type: TEXTURE, ctype: u16, format: TLUT, colors: 152, offset: 0x6023318, symbol: D_AQ_6022888 }
+
+D_AQ_60229B8:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x6023448, symbol: D_AQ_60229B8 }
+
+aAqCoralReef1DL:
+  { type: GFX, offset: 0x6023c50, symbol: aAqCoralReef1DL }
+
+aAqJellyfishAnim:
+  { type: SF64:ANIM, offset: 0x6024210, symbol: aAqJellyfishAnim }
+
+aAqJellyfishSkel:
+  { type: SF64:SKELETON, offset: 0x602439c, symbol: aAqJellyfishSkel }
+
+D_AQ_6023940:
+  { type: GFX, offset: 0x60243d0, symbol: D_AQ_6023940 }
+
+D_AQ_6023B80:
+  { type: GFX, offset: 0x6024610, symbol: D_AQ_6023B80 }
+
+D_AQ_6023D70:
+  { type: GFX, offset: 0x6024800, symbol: D_AQ_6023D70 }
+
+D_AQ_6023EB0:
+  { type: GFX, offset: 0x6024940, symbol: D_AQ_6023EB0 }
+
+D_AQ_6023F38:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x60249c8, symbol: D_AQ_6023F38 }
+
+D_AQ_6024738:
+  { type: TEXTURE, ctype: u16, format: IA16, width: 16, height: 16, offset: 0x60251c8, symbol: D_AQ_6024738 }
+
+D_AQ_6024938:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 8, height: 8, offset: 0x60253c8, symbol: D_AQ_6024938 }
+
+D_AQ_60249C0:
+  { type: GFX, offset: 0x6025450, symbol: D_AQ_60249C0 }
+
+aAqPearlDL:
+  { type: GFX, offset: 0x60254e0, symbol: aAqPearlDL }
+
+D_AQ_6024F80:
+  { type: SF64:ANIM, offset: 0x6025a10, symbol: D_AQ_6024F80 }
+
+aAqGaroaSkel:
+  { type: SF64:SKELETON, offset: 0x6025bbc, symbol: aAqGaroaSkel }
+
+aAqSpindlyFishAnim:
+  { type: SF64:ANIM, offset: 0x6026b7c, symbol: aAqSpindlyFishAnim }
+
+aAqSpindlyFishSkel:
+  { type: SF64:SKELETON, offset: 0x6026e88, symbol: aAqSpindlyFishSkel }
+
+D_AQ_6026460:
+  { type: GFX, offset: 0x6026ef0, symbol: D_AQ_6026460 }
+
+D_AQ_60266B0:
+  { type: GFX, offset: 0x6027140, symbol: D_AQ_60266B0 }
+
+D_AQ_6026950:
+  { type: GFX, offset: 0x60273e0, symbol: D_AQ_6026950 }
+
+D_AQ_6026BF0:
+  { type: GFX, offset: 0x6027680, symbol: D_AQ_6026BF0 }
+
+D_AQ_6026C80:
+  { type: GFX, offset: 0x6027710, symbol: D_AQ_6026C80 }
+
+D_AQ_6026D10:
+  { type: GFX, offset: 0x60277a0, symbol: D_AQ_6026D10 }
+
+D_AQ_6026DA0:
+  { type: GFX, offset: 0x6027830, symbol: D_AQ_6026DA0 }
+
+D_AQ_6026E30:
+  { type: GFX, offset: 0x60278c0, symbol: D_AQ_6026E30 }
+
+D_AQ_6026EC0:
+  { type: GFX, offset: 0x6027950, symbol: D_AQ_6026EC0 }
+
+D_AQ_6026F60:
+  { type: GFX, offset: 0x60279f0, symbol: D_AQ_6026F60 }
+
+D_AQ_6027330:
+  { type: GFX, offset: 0x6027dc0, symbol: D_AQ_6027330 }
+
+D_AQ_60273C0:
+  { type: GFX, offset: 0x6027e50, symbol: D_AQ_60273C0 }
+
+D_AQ_6027460:
+  { type: GFX, offset: 0x6027ef0, symbol: D_AQ_6027460 }
+
+D_AQ_60276F0:
+  { type: GFX, offset: 0x6028180, symbol: D_AQ_60276F0 }
+
+D_AQ_6027810:
+  { type: GFX, offset: 0x60282a0, symbol: D_AQ_6027810 }
+
+D_AQ_6027930:
+  { type: GFX, offset: 0x60283c0, symbol: D_AQ_6027930 }
+
+D_AQ_6027C90:
+  { type: GFX, offset: 0x6028720, symbol: D_AQ_6027C90 }
+
+D_AQ_6027FA0:
+  { type: GFX, offset: 0x6028a30, symbol: D_AQ_6027FA0 }
+
+D_AQ_6028240:
+  { type: GFX, offset: 0x6028cd0, symbol: D_AQ_6028240 }
+
+D_AQ_6028550:
+  { type: GFX, offset: 0x6028fe0, symbol: D_AQ_6028550 }
+
+D_AQ_60287F0:
+  { type: GFX, offset: 0x6029280, symbol: D_AQ_60287F0 }
+
+D_AQ_6028910:
+  { type: GFX, offset: 0x60293a0, symbol: D_AQ_6028910 }
+
+D_AQ_6028A80:
+  { type: GFX, offset: 0x6029510, symbol: D_AQ_6028A80 }
+
+D_AQ_6028F50:
+  { type: GFX, offset: 0x60299e0, symbol: D_AQ_6028F50 }
+
+D_AQ_60290C0:
+  { type: GFX, offset: 0x6029b50, symbol: D_AQ_60290C0 }
+
+D_AQ_60291B0:
+  { type: GFX, offset: 0x6029c40, symbol: D_AQ_60291B0 }
+
+D_AQ_6029240:
+  { type: GFX, offset: 0x6029cd0, symbol: D_AQ_6029240 }
+
+D_AQ_6029330:
+  { type: GFX, offset: 0x6029dc0, symbol: D_AQ_6029330 }
+
+D_AQ_60294A0:
+  { type: GFX, offset: 0x6029f30, symbol: D_AQ_60294A0 }
+
+D_AQ_6029530:
+  { type: GFX, offset: 0x6029fc0, symbol: D_AQ_6029530 }
+
+D_AQ_60296A0:
+  { type: GFX, offset: 0x602a130, symbol: D_AQ_60296A0 }
+
+D_AQ_6029790:
+  { type: GFX, offset: 0x602a220, symbol: D_AQ_6029790 }
+
+D_AQ_6029900:
+  { type: GFX, offset: 0x602a390, symbol: D_AQ_6029900 }
+
+D_AQ_602AC28:
+  { type: SF64:ANIM, offset: 0x602b6b8, symbol: D_AQ_602AC28 }
+
+D_AQ_602AC40:
+  { type: GFX, offset: 0x602b6d0, symbol: D_AQ_602AC40 }
+
+D_AQ_602ACC0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x602b750, symbol: D_AQ_602ACC0 }
+
+aAqRockDL:
+  { type: GFX, offset: 0x602bf50, symbol: aAqRockDL }
+
+D_AQ_602BD60:
+  { type: SF64:SKELETON, offset: 0x602c7f0, symbol: D_AQ_602BD60 }
+
+D_AQ_602BF88:
+  { type: SF64:ANIM, offset: 0x602ca18, symbol: D_AQ_602BF88 }
+
+D_AQ_602C014:
+  { type: SF64:SKELETON, offset: 0x602caa4, symbol: D_AQ_602C014 }
+
+D_AQ_602C030:
+  { type: GFX, offset: 0x602cac0, symbol: D_AQ_602C030 }
+
+D_AQ_602C088:
+  { type: GFX, offset: 0x602cb18, symbol: D_AQ_602C088 }
+
+D_AQ_602C160:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x602cbf0, symbol: D_AQ_602C160 }
+
+D_AQ_602C960:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x602d3f0, symbol: D_AQ_602C960 }
+
+D_AQ_602DA28:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x602e4b8, symbol: D_AQ_602DA28 }
+
+D_AQ_602DC28:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x602e6b8, symbol: D_AQ_602DC28 }
+
+D_AQ_602DE28:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x602e8b8, symbol: D_AQ_602DE28 }
+
+D_AQ_602E028:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x602eab8, symbol: D_AQ_602E028 }
+
+D_AQ_602E540:
+  { type: SF64:ENVIRONMENT, offset: 0x602efd0, symbol: D_AQ_602E540 }
+
+D_AQ_602E584:
+  { type: SF64:ENVIRONMENT, offset: 0x602f014, symbol: D_AQ_602E584 }
+
+D_AQ_602E5C8:
+  { type: SF64:OBJECT_INIT, offset: 0x602f058, symbol: D_AQ_602E5C8 }
+
+D_AQ_60308B8:
+  { type: SF64:SCRIPT, offset: 0x6031348, symbol: D_AQ_60308B8 }
+
+aBoss301Hitbox:
+  { type: SF64:HITBOX, offset: 0x60315a0, symbol: aBoss301Hitbox }
+
+aAqShellHitbox:
+  { type: SF64:HITBOX, offset: 0x60315a4, symbol: aAqShellHitbox }
+
+aAqStarfishHitbox:
+  { type: SF64:HITBOX, offset: 0x60315c0, symbol: aAqStarfishHitbox }
+
+aAqOysterEvHitbox:
+  { type: SF64:HITBOX, offset: 0x60315dc, symbol: aAqOysterEvHitbox }
+
+D_AQ_6030B68:
+  { type: SF64:HITBOX, offset: 0x60315f8, symbol: D_AQ_6030B68 }
+
+D_AQ_6030BAC:
+  { type: SF64:HITBOX, offset: 0x603163c, symbol: D_AQ_6030BAC }
+
+aAqActor188Hitbox:
+  { type: SF64:HITBOX, offset: 0x6031670, symbol: aAqActor188Hitbox }
+
+aAqActor255Hitbox:
+  { type: SF64:HITBOX, offset: 0x603168c, symbol: aAqActor255Hitbox }
+
+aAqActor256Hitbox:
+  { type: SF64:HITBOX, offset: 0x60316a8, symbol: aAqActor256Hitbox }
+
+aAqActor257Hitbox:
+  { type: SF64:HITBOX, offset: 0x60316d4, symbol: aAqActor257Hitbox }
+
+aAqCoralReef1Hitbox:
+  { type: SF64:HITBOX, offset: 0x60316f0, symbol: aAqCoralReef1Hitbox }
+
+aAqTunnel1Hitbox:
+  { type: SF64:HITBOX, offset: 0x603170c, symbol: aAqTunnel1Hitbox }
+
+aAqStoneColumnHitbox:
+  { type: SF64:HITBOX, offset: 0x60317b0, symbol: aAqStoneColumnHitbox }
+
+D_AQ_6030D3C:
+  { type: SF64:HITBOX, offset: 0x60317cc, symbol: D_AQ_6030D3C }
+
+D_AQ_6030D58:
+  { type: SF64:HITBOX, offset: 0x60317e8, symbol: D_AQ_6030D58 }
+
+aAqArchHitbox:
+  { type: SF64:HITBOX, offset: 0x6031804, symbol: aAqArchHitbox }
+
+aAqCoralReef2Hitbox:
+  { type: SF64:HITBOX, offset: 0x6031888, symbol: aAqCoralReef2Hitbox }
+
+aAqRockHitbox:
+  { type: SF64:HITBOX, offset: 0x60318a4, symbol: aAqRockHitbox }
+
+aAqWall1Hitbox:
+  { type: SF64:HITBOX, offset: 0x60318c0, symbol: aAqWall1Hitbox }
+
+aAqRoofHitbox:
+  { type: SF64:HITBOX, offset: 0x60318dc, symbol: aAqRoofHitbox }
+
+aAqTunnel2Hitbox:
+  { type: SF64:HITBOX, offset: 0x60318f8, symbol: aAqTunnel2Hitbox }
+
+aAqBacoonHitbox:
+  { type: SF64:HITBOX, offset: 0x6031a04, symbol: aAqBacoonHitbox }
+
+aAqAnglerFishHitbox:
+  { type: SF64:HITBOX, offset: 0x6031e28, symbol: aAqAnglerFishHitbox }
+
+aAqGaroaHitbox:
+  { type: SF64:HITBOX, offset: 0x6031e5c, symbol: aAqGaroaHitbox }
+
+aAqSculpinHitbox:
+  { type: SF64:HITBOX, offset: 0x6031e90, symbol: aAqSculpinHitbox }
+
+aAqSpindlyFishHitbox:
+  { type: SF64:HITBOX, offset: 0x6031edc, symbol: aAqSpindlyFishHitbox }
+
+aAqSquidHitbox:
+  { type: SF64:HITBOX, offset: 0x6031f10, symbol: aAqSquidHitbox }
+
+D_AQ_60314AC:
+  { type: SF64:HITBOX, offset: 0x6031f3c, symbol: D_AQ_60314AC }
+
+aAqOysterHitbox:
+  { type: SF64:HITBOX, offset: 0x6031f58, symbol: aAqOysterHitbox }
+
+D_AQ_60314E4:
+  { type: SF64:HITBOX, offset: 0x6031f74, symbol: D_AQ_60314E4 }
+
+aAqBoulderHitbox:
+  { type: SF64:HITBOX, offset: 0x6031f90, symbol: aAqBoulderHitbox }
+
+D_AQ_603151C:
+  { type: SF64:HITBOX, offset: 0x6031fac, symbol: D_AQ_603151C }
+
+aAqCoralHitbox:
+  { type: SF64:HITBOX, offset: 0x6031fc8, symbol: aAqCoralHitbox }
+
+aAqJellyfishHitbox:
+  { type: SF64:HITBOX, offset: 0x6031fe4, symbol: aAqJellyfishHitbox }
+
+aAqFishGroupHitbox:
+  { type: SF64:HITBOX, offset: 0x6032000, symbol: aAqFishGroupHitbox }
+
+D_AQ_603158C:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x603201c, symbol: D_AQ_603158C }
+
+D_AQ_6031D90:
+  { type: VTX, count: 34, offset: 0x6032820, symbol: D_AQ_6031D90 }
+
+D_AQ_6031FB0:
+  { type: SF64:TRIANGLE, count: 8, offset: 0x6032a40, symbol: D_AQ_6031FB0, mesh_symbol: D_AQ_OFFSET, mesh_count: 2, mesh_name_offset: -2704 }
+
+D_AQ_60320B8:
+  { type: SF64:TRIANGLE, count: 30, offset: 0x6032b48, symbol: D_AQ_60320B8, mesh_symbol: D_AQ_OFFSET, mesh_name_offset: -2704 }
+
+D_AQ_6032388:
+  { type: SF64:TRIANGLE, count: 28, offset: 0x6032e18, symbol: D_AQ_6032388, mesh_symbol: D_AQ_OFFSET, mesh_name_offset: -2704 }

@@ -1,0 +1,318 @@
+# Made by miyoo/tools/eu_yaml.py
+:config:
+  segments:
+    - [0x6, 0x9094c0]
+  header:
+    code:
+      - '#include "assets/ast_meteo.h"'
+    header:
+      - '#include "gfx.h"'
+      - '#include "sf64object.h"'
+      - '#include "sf64level.h"'
+      - '#include "sf64event.h"'
+      - '#include "sf64player.h"'
+      - '#include "sf64audio_external.h"'
+      - '#include "sf64mesg.h"'
+
+aMeTitleCardTex:
+  { type: TEXTURE, ctype: u8, format: IA8, width: 96, height: 28, offset: 0x6000a80, symbol: aMeTitleCardTex }
+
+D_ME_6000A80:
+  { type: GFX, offset: 0x6002100, symbol: D_ME_6000A80 }
+
+D_ME_6000B10:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x6002190, symbol: D_ME_6000B10 }
+
+aMeCrusherDL:
+  { type: GFX, offset: 0x6002990, symbol: aMeCrusherDL }
+
+D_ME_6004738:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x6005db8, symbol: D_ME_6004738 }
+
+D_ME_6004F38:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x60065b8, symbol: D_ME_6004F38 }
+
+D_ME_6005738:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x6006db8, symbol: D_ME_6005738 }
+
+D_ME_6005F38:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x60075b8, symbol: D_ME_6005F38 }
+
+D_ME_6006738:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x6007db8, symbol: D_ME_6006738 }
+
+D_ME_6006F38:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 8, height: 8, offset: 0x60085b8, symbol: D_ME_6006F38 }
+
+D_ME_6006FB8:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 8, height: 8, offset: 0x6008638, symbol: D_ME_6006FB8 }
+
+D_ME_6007038:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x60086b8, symbol: D_ME_6007038 }
+
+D_ME_6007838:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 8, height: 8, offset: 0x6008eb8, symbol: D_ME_6007838 }
+
+D_ME_60078B8:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x6008f38, symbol: D_ME_60078B8 }
+
+D_ME_60080C0:
+  { type: GFX, offset: 0x6009740, symbol: D_ME_60080C0 }
+
+D_ME_6008A18:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 8, height: 8, offset: 0x600a098, symbol: D_ME_6008A18 }
+
+aMeFlipBot1DL:
+  { type: GFX, offset: 0x600a120, symbol: aMeFlipBot1DL }
+
+D_ME_6009228:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x600a8a8, symbol: D_ME_6009228 }
+
+D_ME_6009A28:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x600b0a8, symbol: D_ME_6009A28 }
+
+D_ME_6009C28:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x600b2a8, symbol: D_ME_6009C28 }
+
+aMeFlipBot2DL:
+  { type: GFX, offset: 0x600b4b0, symbol: aMeFlipBot2DL }
+
+aMeBigMeteorDL:
+  { type: GFX, offset: 0x600b5d0, symbol: aMeBigMeteorDL }
+
+aMeMeteor7DL:
+  { type: GFX, offset: 0x600c2f0, symbol: aMeMeteor7DL }
+
+D_ME_600B540:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x600cbc0, symbol: D_ME_600B540 }
+
+aMeSecretMarker2DL:
+  { type: GFX, offset: 0x600d3c0, symbol: aMeSecretMarker2DL }
+
+D_ME_600BF30:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 16, height: 16, offset: 0x600d5b0, symbol: D_ME_600BF30 }
+
+aMeRockGull2DL:
+  { type: GFX, offset: 0x600d7b0, symbol: aMeRockGull2DL }
+
+aMeMeteor6DL:
+  { type: GFX, offset: 0x600d920, symbol: aMeMeteor6DL }
+
+aMeRockGull3DL:
+  { type: GFX, offset: 0x600ddc0, symbol: aMeRockGull3DL }
+
+aMeRockGull1DL:
+  { type: GFX, offset: 0x600e120, symbol: aMeRockGull1DL }
+
+aMeMeteorShower3DL:
+  { type: GFX, offset: 0x600e3e0, symbol: aMeMeteorShower3DL }
+
+D_ME_600CDE8:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 64, height: 32, offset: 0x600e468, symbol: D_ME_600CDE8 }
+
+D_ME_600DDF0:
+  { type: GFX, offset: 0x600f470, symbol: D_ME_600DDF0 }
+
+D_ME_600E238:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 64, offset: 0x600f8b8, symbol: D_ME_600E238 }
+
+D_ME_600F238:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 64, offset: 0x60108b8, symbol: D_ME_600F238 }
+
+D_ME_6010238:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 64, offset: 0x60118b8, symbol: D_ME_6010238 }
+
+D_ME_6011238:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 64, offset: 0x60128b8, symbol: D_ME_6011238 }
+
+D_ME_6012238:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 64, offset: 0x60138b8, symbol: D_ME_6012238 }
+
+D_ME_6013238:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 64, offset: 0x60148b8, symbol: D_ME_6013238 }
+
+D_ME_6014238:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 64, offset: 0x60158b8, symbol: D_ME_6014238 }
+
+D_ME_6015238:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 64, offset: 0x60168b8, symbol: D_ME_6015238 }
+
+aMeMeteorShower2DL:
+  { type: GFX, offset: 0x60178c0, symbol: aMeMeteorShower2DL }
+
+D_ME_60162C8:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 64, height: 32, offset: 0x6017948, symbol: D_ME_60162C8 }
+
+D_ME_60172C8:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x6018948, symbol: D_ME_60172C8 }
+
+aMeMeteorShower1DL:
+  { type: GFX, offset: 0x6019150, symbol: aMeMeteorShower1DL }
+
+aMeMeteor3DL:
+  { type: GFX, offset: 0x60191e0, symbol: aMeMeteor3DL }
+
+aMeLaserCannon2DL:
+  { type: GFX, offset: 0x6019ad0, symbol: aMeLaserCannon2DL }
+
+aMeMeteor5DL:
+  { type: GFX, offset: 0x6019fe0, symbol: aMeMeteor5DL }
+
+aMeMeteor1DL:
+  { type: GFX, offset: 0x601a280, symbol: aMeMeteor1DL }
+
+aMeMeteor4DL:
+  { type: GFX, offset: 0x601aab0, symbol: aMeMeteor4DL }
+
+D_ME_6019880:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x601af00, symbol: D_ME_6019880 }
+
+D_ME_601A080:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x601b700, symbol: D_ME_601A080 }
+
+aMeSecretMarker1DL:
+  { type: GFX, offset: 0x601bf00, symbol: aMeSecretMarker1DL }
+
+aMeMeteoTunnelDL:
+  { type: GFX, offset: 0x601c4c0, symbol: aMeMeteoTunnelDL }
+
+D_ME_601C8E0:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 44, height: 44, offset: 0x601df60, symbol: D_ME_601C8E0 }
+
+D_ME_601D800:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 44, height: 44, offset: 0x601ee80, symbol: D_ME_601D800 }
+
+aMeHopBotAnim:
+  { type: SF64:ANIM, offset: 0x601ff44, symbol: aMeHopBotAnim }
+
+aMeHopBotSkel:
+  { type: SF64:SKELETON, offset: 0x6020050, symbol: aMeHopBotSkel }
+
+D_ME_601EA00:
+  { type: GFX, offset: 0x6020080, symbol: D_ME_601EA00 }
+
+D_ME_601EA98:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x6020118, symbol: D_ME_601EA98 }
+
+aMeMeteor2DL:
+  { type: GFX, offset: 0x6020920, symbol: aMeMeteor2DL }
+
+D_ME_601F778:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x6020df8, symbol: D_ME_601F778 }
+
+D_ME_601FF80:
+  { type: GFX, offset: 0x6021600, symbol: D_ME_601FF80 }
+
+D_ME_6020008:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x6021688, symbol: D_ME_6020008 }
+
+aMeCorneriaBgDL:
+  { type: GFX, offset: 0x6021e90, symbol: aMeCorneriaBgDL }
+
+aMeCorneriaBg1Tex:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 64, height: 32, offset: 0x6021fa0, symbol: aMeCorneriaBg1Tex }
+
+aMeCorneriaBg2Tex:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 64, height: 32, offset: 0x6022fa0, symbol: aMeCorneriaBg2Tex }
+
+aMeLaserCannon1DL:
+  { type: GFX, offset: 0x6023fa0, symbol: aMeLaserCannon1DL }
+
+D_ME_6022E50:
+  { type: GFX, offset: 0x60244d0, symbol: D_ME_6022E50 }
+
+D_ME_60236F0:
+  { type: GFX, offset: 0x6024d70, symbol: D_ME_60236F0 }
+
+D_ME_6023788:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 8, height: 8, offset: 0x6024e08, symbol: D_ME_6023788 }
+
+D_ME_60231C0:
+  { type: GFX, offset: 0x6024840, symbol: D_ME_60231C0 }
+
+D_ME_6023290:
+  { type: GFX, offset: 0x6024910, symbol: D_ME_6023290 }
+
+D_ME_6023360:
+  { type: GFX, offset: 0x60249e0, symbol: D_ME_6023360 }
+
+D_ME_6023810:
+  { type: GFX, offset: 0x6024e90, symbol: D_ME_6023810 }
+
+D_ME_60238A8:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x6024f28, symbol: D_ME_60238A8 }
+
+D_ME_60240B0:
+  { type: GFX, offset: 0x6025730, symbol: D_ME_60240B0 }
+
+D_ME_6024AD0:
+  { type: GFX, offset: 0x6026150, symbol: D_ME_6024AD0 }
+
+aMeMolarRockDL:
+  { type: GFX, offset: 0x60261e0, symbol: aMeMolarRockDL }
+
+aMeMeteoBallDL:
+  { type: GFX, offset: 0x60271d0, symbol: aMeMeteoBallDL }
+
+D_ME_6025350:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x60269d0, symbol: D_ME_6025350 }
+
+D_ME_6025BE8:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x6027268, symbol: D_ME_6025BE8 }
+
+D_ME_60263F0:
+  { type: GFX, offset: 0x6027a70, symbol: D_ME_60263F0 }
+
+D_ME_6026478:
+  { type: TEXTURE, ctype: u16, format: RGBA16, width: 32, height: 32, offset: 0x6027af8, symbol: D_ME_6026478 }
+
+D_ME_6026CC4:
+  { type: SF64:OBJECT_INIT, offset: 0x6028344, symbol: D_ME_6026CC4 }
+
+D_ME_6026C80:
+  { type: SF64:ENVIRONMENT, offset: 0x6028300, symbol: D_ME_6026C80 }
+
+D_ME_602B148:
+  { type: SF64:OBJECT_INIT, offset: 0x602c7c8, symbol: D_ME_602B148 }
+
+D_ME_602F3AC:
+  { type: SF64:SCRIPT, offset: 0x6030a2c, symbol: D_ME_602F3AC }
+
+aMeFlipBotHitbox:
+  { type: SF64:HITBOX, offset: 0x6030c84, symbol: aMeFlipBotHitbox }
+
+D_ME_602F638:
+  { type: SF64:HITBOX, offset: 0x6030cb8, symbol: D_ME_602F638 }
+
+aMeMeteoBallHitbox:
+  { type: SF64:HITBOX, offset: 0x6030d04, symbol: aMeMeteoBallHitbox }
+
+aMeHopBotHitbox:
+  { type: SF64:HITBOX, offset: 0x6030d20, symbol: aMeHopBotHitbox }
+
+aMeMeteor1Hitbox:
+  { type: SF64:HITBOX, offset: 0x6030d6c, symbol: aMeMeteor1Hitbox }
+
+aMeMeteor2Hitbox:
+  { type: SF64:HITBOX, offset: 0x6030d88, symbol: aMeMeteor2Hitbox }
+
+aMeLaserCannon1Hitbox:
+  { type: SF64:HITBOX, offset: 0x6030da4, symbol: aMeLaserCannon1Hitbox }
+
+aMeLaserCannon2Hitbox:
+  { type: SF64:HITBOX, offset: 0x6030dc0, symbol: aMeLaserCannon2Hitbox }
+
+aMeCrusherHitbox:
+  { type: SF64:HITBOX, offset: 0x6030ddc, symbol: aMeCrusherHitbox }
+
+aMeCrusherShieldHitbox:
+  { type: SF64:HITBOX, offset: 0x60310d0, symbol: aMeCrusherShieldHitbox }
+
+D_ME_602FA9C:
+  { type: SF64:COLPOLY, count: 79, offset: 0x603111c, symbol: D_ME_602FA9C, mesh_symbol: D_ME_OFFSET, mesh_name_offset: -5760 }
+
+D_ME_6030208:
+  { type: SF64:COLPOLY, count: 42, offset: 0x6031888, symbol: D_ME_6030208, mesh_symbol: D_ME_OFFSET, mesh_name_offset: -5760 }
+
+D_ME_60305DC:
+  { type: SF64:COLPOLY, count: 236, offset: 0x6031c5c, symbol: D_ME_60305DC, mesh_symbol: D_ME_OFFSET, mesh_name_offset: -5760 }

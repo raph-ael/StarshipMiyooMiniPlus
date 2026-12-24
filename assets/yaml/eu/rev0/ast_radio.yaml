@@ -1,0 +1,123 @@
+# Made by miyoo/tools/eu_yaml.py
+:config:
+  segments:
+    - [0x8, 0xefb1a0]
+    - [0x10, 0x1050]
+  header:
+    code:
+      - '#include "sf64mesg.h"'
+      - ''
+      - '// clang-format off'
+      - 'typedef enum {'
+      - '    END, NWL, NP2, NP3, NP4, NP5, NP6, NP7,'
+      - '    PRI0, PRI1, PRI2, PRI3, SPC, HSP, QSP, NXT,'
+      - '    CLF, CUP, CRT, CDN, AUP, ALF, ADN, ART,'
+      - '    _A, _B, _C, _D, _E, _F, _G, _H,'
+      - '    _I, _J, _K, _L, _M, _N, _O, _P,'
+      - '    _Q, _R, _S, _T, _U, _V, _W, _X,'
+      - '    _Y, _Z, _a, _b, _c, _d, _e, _f,'
+      - '    _g, _h, _i, _j, _k, _l, _m, _n,'
+      - '    _o, _p, _q, _r, _s, _t, _u, _v,'
+      - '    _w, _x, _y, _z, EXM, QST, DSH, CMA,'
+      - '    PRD, _0, _1, _2, _3, _4, _5, _6,'
+      - '    _7, _8, _9, APS, LPR, RPR, CLN, PIP,'
+      - '} CharCode;'
+
+text_char_special_0:
+  { type: TEXTURE, offset: 0x100dca40, width: 16, height: 13, format: CI4, ctype: u8, symbol: gTextCharSpecial0 }
+
+text_char_special_4:
+  { type: TEXTURE, offset: 0x100dcaa8, width: 16, height: 13, format: CI4, ctype: u8, symbol: gTextCharSpecial4 }
+
+text_char_special_8:
+  { type: TEXTURE, offset: 0x100dcb10, width: 16, height: 13, format: CI4, ctype: u8, symbol: gTextCharSpecial8 }
+
+text_char_special_12:
+  { type: TEXTURE, offset: 0x100dcb78, width: 16, height: 13, format: CI4, ctype: u8, symbol: gTextCharSpecial12 }
+
+text_char_cdir:
+  { type: TEXTURE, offset: 0x100dcbe0, width: 16, height: 13, format: CI4, ctype: u8, symbol: gTextCharCDIR }
+
+text_char_adir:
+  { type: TEXTURE, offset: 0x100dcc48, width: 16, height: 13, format: CI4, ctype: u8, symbol: gTextCharADIR }
+
+text_char_abcd_upper:
+  { type: TEXTURE, offset: 0x100dccb0, width: 16, height: 13, format: CI4, ctype: u8, symbol: gTextCharABCD }
+
+text_char_efgh_upper:
+  { type: TEXTURE, offset: 0x100dcd18, width: 16, height: 13, format: CI4, ctype: u8, symbol: gTextCharEFGH }
+
+text_char_ijkl_upper:
+  { type: TEXTURE, offset: 0x100dcd80, width: 16, height: 13, format: CI4, ctype: u8, symbol: gTextCharIJKL }
+
+text_char_mnop_upper:
+  { type: TEXTURE, offset: 0x100dcde8, width: 16, height: 13, format: CI4, ctype: u8, symbol: gTextCharMNOP }
+
+text_char_qrst_upper:
+  { type: TEXTURE, offset: 0x100dce50, width: 16, height: 13, format: CI4, ctype: u8, symbol: gTextCharQRST }
+
+text_char_uvwx_upper:
+  { type: TEXTURE, offset: 0x100dceb8, width: 16, height: 13, format: CI4, ctype: u8, symbol: gTextCharUVWX }
+
+text_char_yzab_both:
+  { type: TEXTURE, offset: 0x100dcf20, width: 16, height: 13, format: CI4, ctype: u8, symbol: gTextCharYZABBoth }
+
+text_char_cdef_lower:
+  { type: TEXTURE, offset: 0x100dcf88, width: 16, height: 13, format: CI4, ctype: u8, symbol: gTextCharCDEFLower }
+
+text_char_ghij_lower:
+  { type: TEXTURE, offset: 0x100dcff0, width: 16, height: 13, format: CI4, ctype: u8, symbol: gTextCharGHIJLower }
+
+text_char_klmn_lower:
+  { type: TEXTURE, offset: 0x100dd058, width: 16, height: 13, format: CI4, ctype: u8, symbol: gTextCharKLMNLower }
+
+text_char_opqr_lower:
+  { type: TEXTURE, offset: 0x100dd0c0, width: 16, height: 13, format: CI4, ctype: u8, symbol: gTextCharOPQRLower }
+
+text_char_stuv_lower:
+  { type: TEXTURE, offset: 0x100dd128, width: 16, height: 13, format: CI4, ctype: u8, symbol: gTextCharSTUVLower }
+
+text_char_wxyz_lower:
+  { type: TEXTURE, offset: 0x100dd190, width: 16, height: 13, format: CI4, ctype: u8, symbol: gTextCharWXYZLower }
+
+text_char_pidc:
+  { type: TEXTURE, offset: 0x100dd1f8, width: 16, height: 13, format: CI4, ctype: u8, symbol: gTextCharPIDC }
+
+text_char_p012:
+  { type: TEXTURE, offset: 0x100dd260, width: 16, height: 13, format: CI4, ctype: u8, symbol: gTextCharP012 }
+
+text_char_3456:
+  { type: TEXTURE, offset: 0x100dd2c8, width: 16, height: 13, format: CI4, ctype: u8, symbol: gTextChar3456 }
+
+text_char_789a:
+  { type: TEXTURE, offset: 0x100dd330, width: 16, height: 13, format: CI4, ctype: u8, symbol: gTextChar789A }
+
+text_char_ppdp:
+  { type: TEXTURE, offset: 0x100dd398, width: 16, height: 13, format: CI4, ctype: u8, symbol: gTextCharPPDP }
+
+text_char_eu_96:
+  { type: TEXTURE, offset: 0x100dd400, width: 16, height: 13, format: CI4, ctype: u8, symbol: gTextCharEu96 }
+
+text_char_eu_100:
+  { type: TEXTURE, offset: 0x100dd468, width: 16, height: 13, format: CI4, ctype: u8, symbol: gTextCharEu100 }
+
+text_char_eu_104:
+  { type: TEXTURE, offset: 0x100dd4d0, width: 16, height: 13, format: CI4, ctype: u8, symbol: gTextCharEu104 }
+
+text_char_eu_108:
+  { type: TEXTURE, offset: 0x100dd538, width: 16, height: 13, format: CI4, ctype: u8, symbol: gTextCharEu108 }
+
+text_char_eu_112:
+  { type: TEXTURE, offset: 0x100dd5a0, width: 16, height: 13, format: CI4, ctype: u8, symbol: gTextCharEu112 }
+
+text_char_eu_116:
+  { type: TEXTURE, offset: 0x100dd608, width: 16, height: 13, format: CI4, ctype: u8, symbol: gTextCharEu116 }
+
+text_char_eu_120:
+  { type: TEXTURE, offset: 0x100dd670, width: 16, height: 13, format: CI4, ctype: u8, symbol: gTextCharEu120 }
+
+text_char_eu_124:
+  { type: TEXTURE, offset: 0x100dd6d8, width: 16, height: 13, format: CI4, ctype: u8, symbol: gTextCharEu124 }
+
+message_table:
+  { type: SF64:MSG_TABLE, offset: 0xc2ec, vram: 0x8017b230, ctype: u8, symbol: gMsgLookup }

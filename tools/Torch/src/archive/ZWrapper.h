@@ -1,12 +1,9 @@
 #pragma once
 
+#include <memory>
 #include <vector>
 #include <string>
 #include "BinaryWrapper.h"
-
-namespace miniz_cpp {
-class zip_file;
-}
 
 class ZWrapper : public BinaryWrapper {
 public:
@@ -16,5 +13,6 @@ public:
     bool AddFile(const std::string& path, std::vector<char> data) override;
     int32_t Close(void) override;
 
-    miniz_cpp::zip_file* mZip;
+private:
+    std::shared_ptr<void> mZip; // written to disk piece by piece, not collected in memory
 };

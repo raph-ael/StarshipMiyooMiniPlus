@@ -133,6 +133,10 @@ f32 sTitleDeckLauncherZpos;
 f32 D_menu_801B9048;
 f32 D_menu_801B904C;
 f32 D_menu_801B9050;
+// @port The European title shows a fox where the American one has the "64"
+#define TITLE_LOGO_X (Language_IsEuropean() ? 111.0f : 124.0f)
+#define TITLE_LOGO_Y (Language_IsEuropean() ? 253.0f : 242.0f)
+
 f32 sTitleStarfoxLogoXpos;
 f32 sTitleStarfoxLogoYpos;
 f32 D_menu_801B905C;
@@ -419,7 +423,15 @@ void Title_Ranking_Draw(void) {
     s32 xPos = 36;
 
     // LTodo: [HD-Texture] Is Broken
-    u8* aTextKanjiCOMPLETE_Data = LOAD_ASSET_RAW(aTextKanjiCOMPLETE);
+    static u8 sWhiteLine[16 * 2];
+    u8* line = sWhiteLine;
+
+    // @port The European game does not contain the kanji
+    if (Language_IsEuropean()) {
+        memset(sWhiteLine, 0xFF, sizeof(sWhiteLine));
+    } else {
+        line = (u8*) LOAD_ASSET_RAW(aTextKanjiCOMPLETE) + 288;
+    }
 
     // Ranking header
     RCP_SetupDL(&gMasterDisp, SETUPDL_83_OPTIONAL);
@@ -436,7 +448,7 @@ void Title_Ranking_Draw(void) {
     gDPSetPrimColor(gMasterDisp++, 0, 0, 255, 255, 255, 255);
 
     // This Kanji texture was used to draw a white line.
-    Lib_TextureRect_IA8(&gMasterDisp, &aTextKanjiCOMPLETE_Data[288], 16, 2, 36, 32, 15.2f, 1.0f);
+    Lib_TextureRect_IA8(&gMasterDisp, line, 16, 2, 36, 32, 15.2f, 1.0f);
 
     RCP_SetupDL(&gMasterDisp, SETUPDL_83_OPTIONAL);
 
@@ -550,12 +562,12 @@ void Title_Screen_Setup(void) {
     D_menu_801B831C = 6;
     D_menu_801B8320 = 1;
     D_menu_801B8324 = 11;
-    sTitleStarfoxLogoXpos = 26.0f;
+    sTitleStarfoxLogoXpos = Language_IsEuropean() ? 22.0f : 26.0f;
     sTitleStarfoxLogoYpos = 37.0f;
     D_menu_801B9068 = 1.5f;
-    D_menu_801B906C = 3.0f;
-    D_menu_801B905C = 124.0f;
-    D_menu_801B9060 = 242.0f;
+    D_menu_801B906C = Language_IsEuropean() ? 1.5f : 3.0f;
+    D_menu_801B905C = TITLE_LOGO_X;
+    D_menu_801B9060 = TITLE_LOGO_Y;
     D_menu_801B9064 = 100.0f;
 
     gFillScreenAlpha = 0;
@@ -835,8 +847,8 @@ void Title_Screen_Update(void) {
     if ((D_menu_801B86A4 >= 3) && (D_menu_801B9040 != 0)) {
         Math_SmoothStepToF(&D_menu_801B86C8, -10.0f, D_menu_801B82D0, 100.0f, 0.0001f);
         Math_SmoothStepToF(&D_menu_801B86CC, 57.0f, D_menu_801B82D0, 100.0f, 0.0001f);
-        Math_SmoothStepToF(&D_menu_801B905C, 124.0f, D_menu_801B82D0, 100.0f, 0.0001f);
-        Math_SmoothStepToF(&D_menu_801B9060, 242.0f, D_menu_801B82D0, 100.0f, 0.0001f);
+        Math_SmoothStepToF(&D_menu_801B905C, TITLE_LOGO_X, D_menu_801B82D0, 100.0f, 0.0001f);
+        Math_SmoothStepToF(&D_menu_801B9060, TITLE_LOGO_Y, D_menu_801B82D0, 100.0f, 0.0001f);
 
         for (i = 0; i < ARRAY_COUNT(sTitleTeam); i++) {
             Math_SmoothStepToF(&sTitleTeam[i].unk_28, 0.0f, D_menu_801B82D0, 100.0f, 0.01f);
@@ -851,7 +863,7 @@ void Title_Screen_Update(void) {
 
         D_menu_801B82D0 *= 1.1f;
 
-        if ((D_menu_801B905C == 124.0f) && (D_menu_801B9060 == 242.0f)) {
+        if ((D_menu_801B905C == TITLE_LOGO_X) && (D_menu_801B9060 == TITLE_LOGO_Y)) {
             D_menu_801B9040 = 0;
             D_menu_801B82D0 = 0.08f;
             D_menu_801B86A4 = 0;
@@ -2911,6 +2923,13 @@ void Title_StarfoxLogo_Draw(void) {
     RCP_SetupDL(&gMasterDisp, SETUPDL_83_OPTIONAL);
     gDPSetPrimColor(gMasterDisp++, 0, 0, 255, 255, 255, 255);
 
+    // @port "Lylat Wars"
+    if (Language_IsEuropean()) {
+        Lib_TextureRect_RGBA16(&gMasterDisp, aTitleStarfoxLogoTex, 216, 43, sTitleStarfoxLogoXpos,
+                               sTitleStarfoxLogoYpos, 1.0f, 1.0f);
+        return;
+    }
+
     // LTodo: Validate this
     Lib_TextureRect_RGBA16(&gMasterDisp, aTitleStarfoxLogoTex, 236, 60, sTitleStarfoxLogoXpos, sTitleStarfoxLogoYpos,
                            1.0f, 1.0f);
@@ -2923,13 +2942,17 @@ void Title_64Logo_Draw(void) {
     Matrix_Scale(gGfxMatrix, D_menu_801B9068, D_menu_801B906C, 1.0f, MTXF_APPLY);
     Matrix_RotateX(gGfxMatrix, M_DTOR * 90, MTXF_APPLY);
     Matrix_SetGfxMtx(&gMasterDisp);
-    gSPDisplayList(gMasterDisp++, a64LogoDL);
+    gSPDisplayList(gMasterDisp++, Language_IsEuropean() ? aTitleFoxLogoDL : a64LogoDL);
     Matrix_Pop(&gGfxMatrix);
 }
 
 void Title_CopyrightSymbol_Draw(void) {
     RCP_SetupDL(&gMasterDisp, SETUPDL_83_OPTIONAL);
     gDPSetPrimColor(gMasterDisp++, 0, 0, 255, 255, 255, 255);
+    if (Language_IsEuropean()) {
+        Lib_TextureRect_IA8(&gMasterDisp, aTitleTrademarkTex, 32, 10, 224.0f, 19.0f, 1.0f, 1.0f);
+        return;
+    }
     Lib_TextureRect_IA8(&gMasterDisp, aTitleCopyrightTex, 16, 16, 234.0f, 20.0f, 1.0f, 1.0f);
 }
 
@@ -3171,15 +3194,25 @@ void Title_SunGlare2_Draw(void) {
 // Draws the Starfox and N64 logos
 void Title_Logos_Draw(void) {
     s32 i;
+    // @port Sizes and positions from the European game: English, French, German
+    static u16 sLogoWidth[] = { 256, 144, 144 };
+    static u16 sLogoHeight[] = { 13, 31, 47 };
+    static f32 sLogoYpos[] = { 110.0f, 101.0f, 95.0f };
+    static u16 sInWidth[] = { 32, 144, 80 };
+    static u16 sInHeight[] = { 13, 16, 14 };
+    static f32 sInXpos[] = { 150.0f, 86.0f, 121.0f };
+    static f32 sInYpos[] = { 110.0f, 111.0f, 119.0f };
+    s32 lang = Language_Get();
 
     switch (sTitleLogoState) {
         case TITLE_LOGO_STARFOX_IN:
             RCP_SetupDL(&gMasterDisp, SETUPDL_85_OPTIONAL);
             gDPSetPrimColor(gMasterDisp++, 0, 0, 255, 255, 255, (s32) sStarfoxLogoAlpha);
-            Lib_TextureRect_CI4(&gMasterDisp, aIntroStarfoxLogoTex, aIntroStarfoxLogoTLUT, 256, 13, 90.0f, 110.0f, 1.0f,
-                                1.0f);
+            Lib_TextureRect_CI4(&gMasterDisp, aIntroStarfoxLogoTex, aIntroStarfoxLogoTLUT, sLogoWidth[lang],
+                                sLogoHeight[lang], 90.0f, sLogoYpos[lang], 1.0f, 1.0f);
             gDPSetPrimColor(gMasterDisp++, 0, 0, 255, 255, 255, (s32) sInAlpha);
-            Lib_TextureRect_CI4(&gMasterDisp, aIntroInTex, aIntroInTLUT, 32, 13, 150.0f, 110.0f, 1.0f, 1.0f);
+            Lib_TextureRect_CI4(&gMasterDisp, aIntroInTex, aIntroInTLUT, sInWidth[lang], sInHeight[lang], sInXpos[lang],
+                                sInYpos[lang], 1.0f, 1.0f);
             break;
 
         case TITLE_LOGO_NINTENDO_64:

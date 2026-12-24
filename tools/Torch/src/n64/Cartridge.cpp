@@ -3,6 +3,23 @@
 #include "lib/binarytools/BinaryReader.h"
 #include <Companion.h>
 
+void N64::ToBigEndian(std::vector<uint8_t>& rom) {
+    if (rom.size() < 4) {
+        return;
+    }
+    const uint32_t magic = rom[0] << 24 | rom[1] << 16 | rom[2] << 8 | rom[3];
+    if (magic == 0x37804012) {
+        for (size_t i = 0; i + 1 < rom.size(); i += 2) {
+            std::swap(rom[i], rom[i + 1]);
+        }
+    } else if (magic == 0x40123780) {
+        for (size_t i = 0; i + 3 < rom.size(); i += 4) {
+            std::swap(rom[i], rom[i + 3]);
+            std::swap(rom[i + 1], rom[i + 2]);
+        }
+    }
+}
+
 void N64::Cartridge::Initialize() {
     LUS::BinaryReader reader((char*) this->gRomData.data(), this->gRomData.size());
     reader.SetEndianness(Torch::Endianness::Big);

@@ -1,0 +1,200 @@
+# Made by miyoo/tools/eu_yaml.py
+:config:
+  segments:
+    - [0x6, 0xa422a0]
+  header:
+    code:
+      - '#include "assets/ast_venom_2.h"'
+    header:
+      - '#include "gfx.h"'
+      - '#include "sf64object.h"'
+      - '#include "sf64level.h"'
+      - '#include "sf64event.h"'
+      - '#include "sf64player.h"'
+      - '#include "sf64audio_external.h"'
+
+aVe2TitleCardTex:
+  { type: TEXTURE, format: IA8, width: 128, height: 28, offset: 0x60016f0, ctype: u8, symbol: aVe2TitleCardTex }
+
+D_VE2_60020D0:
+  { type: TEXTURE, format: IA8, width: 104, height: 19, offset: 0x60024f0, ctype: u8, symbol: D_VE2_60020D0 }
+
+D_VE2_6002890:
+  { type: TEXTURE, format: IA8, width: 16, height: 16, offset: 0x6003de0, ctype: u8, symbol: D_VE2_6002890 }
+
+aAndPathExitDL:
+  { type: GFX, offset: 0x6003ee0, symbol: aAndPathExitDL }
+
+aAndPathIntersectionDL:
+  { type: GFX, offset: 0x6004550, symbol: aAndPathIntersectionDL }
+
+D_VE2_60038E0:
+  { type: GFX, offset: 0x6004e30, symbol: D_VE2_60038E0 }
+
+D_VE2_6003970:
+  { type: TEXTURE, format: RGBA16, width: 32, height: 32, offset: 0x6004ec0, ctype: u16, symbol: D_VE2_6003970 }
+
+aAndPathEntranceDL:
+  { type: GFX, offset: 0x60056c0, symbol: aAndPathEntranceDL }
+
+D_VE2_6004888:
+  { type: TEXTURE, format: RGBA16, width: 32, height: 32, offset: 0x6005dd8, ctype: u16, symbol: D_VE2_6004888 }
+
+D_VE2_6005088:
+  { type: TEXTURE, format: RGBA16, width: 32, height: 32, offset: 0x60065d8, ctype: u16, symbol: D_VE2_6005088 }
+
+D_VE2_6005888:
+  { type: TEXTURE, format: RGBA16, width: 32, height: 32, offset: 0x6006dd8, ctype: u16, symbol: D_VE2_6005888 }
+
+D_VE2_6006088:
+  { type: TEXTURE, format: RGBA16, width: 32, height: 32, offset: 0x60075d8, ctype: u16, symbol: D_VE2_6006088 }
+
+D_VE2_60030D8:
+  { type: TEXTURE, format: RGBA16, width: 32, height: 32, offset: 0x6004628, ctype: u16, symbol: D_VE2_60030D8 }
+
+aAndPathWallsDL:
+  { type: GFX, offset: 0x6007de0, symbol: aAndPathWallsDL }
+
+D_VE2_6006E20:
+  { type: GFX, offset: 0x6008370, symbol: D_VE2_6006E20 }
+
+D_VE2_6007650:
+  { type: GFX, offset: 0x6008ba0, symbol: D_VE2_6007650 }
+
+aAndLaserEmitterDL:
+  { type: GFX, offset: 0x6009370, symbol: aAndLaserEmitterDL }
+
+D_VE2_6008170:
+  { type: TEXTURE, format: RGBA16, width: 16, height: 16, offset: 0x60096c0, ctype: u16, symbol: D_VE2_6008170 }
+
+aVe2TowerDL:
+  { type: GFX, offset: 0x60098c0, symbol: aVe2TowerDL }
+
+D_VE2_6008AF8:
+  { type: TEXTURE, format: RGBA16, width: 32, height: 32, offset: 0x600a048, ctype: u16, symbol: D_VE2_6008AF8 }
+
+aAndBrainWasteDL:
+  { type: GFX, offset: 0x600a850, symbol: aAndBrainWasteDL }
+
+D_VE2_6009390:
+  { type: TEXTURE, format: RGBA16, width: 32, height: 32, offset: 0x600a8e0, ctype: u16, symbol: D_VE2_6009390 }
+
+D_VE2_6009B90:
+  { type: GFX, offset: 0x600b0e0, symbol: D_VE2_6009B90 }
+
+D_VE2_6009E80:
+  { type: TEXTURE, format: RGBA16, width: 32, height: 32, offset: 0x600b3d0, ctype: u16, symbol: D_VE2_6009E80 }
+
+D_VE2_600A680:
+  { type: GFX, offset: 0x600bbd0, symbol: D_VE2_600A680 }
+
+D_VE2_600B708:
+  { type: TEXTURE, format: RGBA16, width: 32, height: 32, offset: 0x600cc58, ctype: u16, symbol: D_VE2_600B708 }
+
+D_VE2_600C038:
+  { type: SF64:ANIM, offset: 0x600d588, symbol: D_VE2_600C038 }
+
+D_VE2_600C0A4:
+  { type: SF64:SKELETON, offset: 0x600d5f4, symbol: D_VE2_600C0A4 }
+
+D_VE2_600C200:
+  { type: SF64:ANIM, offset: 0x600d750, symbol: D_VE2_600C200 }
+
+D_VE2_600C2AC:
+  { type: SF64:SKELETON, offset: 0x600d7fc, symbol: D_VE2_600C2AC }
+
+D_VE2_600C2D0:
+  { type: GFX, offset: 0x600d820, symbol: D_VE2_600C2D0 }
+
+D_VE2_600C360:
+  { type: TEXTURE, format: RGBA16, width: 16, height: 16, offset: 0x600d8b0, ctype: u16, symbol: D_VE2_600C360 }
+
+D_VE2_600C560:
+  { type: GFX, offset: 0x600dab0, symbol: D_VE2_600C560 }
+
+D_VE2_600C5F0:
+  { type: TEXTURE, format: RGBA16, width: 16, height: 16, offset: 0x600db40, ctype: u16, symbol: D_VE2_600C5F0 }
+
+D_VE2_600C7F0:
+  { type: GFX, offset: 0x600dd40, symbol: D_VE2_600C7F0 }
+
+D_VE2_600C8F0:
+  { type: GFX, offset: 0x600de40, symbol: D_VE2_600C8F0 }
+
+D_VE2_600CA50:
+  { type: GFX, offset: 0x600dfa0, symbol: D_VE2_600CA50 }
+
+D_VE2_600CBB0:
+  { type: GFX, offset: 0x600e100, symbol: D_VE2_600CBB0 }
+
+D_VE2_600D7F0:
+  { type: TEXTURE, format: RGBA16, width: 32, height: 32, offset: 0x600ed40, ctype: u16, symbol: D_VE2_600D7F0 }
+
+D_VE2_600DFF0:
+  { type: GFX, offset: 0x600f540, symbol: D_VE2_600DFF0 }
+
+D_VE2_600E3E0:
+  { type: GFX, offset: 0x600f930, symbol: D_VE2_600E3E0 }
+
+D_VE2_600E780:
+  { type: GFX, offset: 0x600fcd0, symbol: D_VE2_600E780 }
+
+D_VE2_600EB40:
+  { type: GFX, offset: 0x6010090, symbol: D_VE2_600EB40 }
+
+D_VE2_600EEF0:
+  { type: GFX, offset: 0x6010440, symbol: D_VE2_600EEF0 }
+
+D_VE2_600F290:
+  { type: GFX, offset: 0x60107e0, symbol: D_VE2_600F290 }
+
+D_VE2_600F670:
+  { type: GFX, offset: 0x6010bc0, symbol: D_VE2_600F670 }
+
+D_VE2_600F700:
+  { type: TEXTURE, format: RGBA16, width: 64, height: 32, offset: 0x6010c50, ctype: u16, symbol: D_VE2_600F700 }
+
+D_VE2_6010700:
+  { type: GFX, offset: 0x6011c50, symbol: D_VE2_6010700 }
+
+aVe2MountainDL:
+  { type: GFX, offset: 0x6011eb0, symbol: aVe2MountainDL }
+
+D_VE2_6010CA0:
+  { type: TEXTURE, format: RGBA16, width: 32, height: 32, offset: 0x60121f0, ctype: u16, symbol: D_VE2_6010CA0 }
+
+D_VE2_60114A0:
+  { type: TEXTURE, format: RGBA16, width: 32, height: 32, offset: 0x60129f0, ctype: u16, symbol: D_VE2_60114A0 }
+
+D_VE2_6013AF8:
+  { type: TEXTURE, format: RGBA16, width: 16, height: 16, offset: 0x6015048, ctype: u16, symbol: D_VE2_6013AF8 }
+
+aVe2AndrossGateAnim:
+  { type: SF64:ANIM, offset: 0x6015ba8, symbol: aVe2AndrossGateAnim }
+
+aVe2AndrossGateSkel:
+  { type: SF64:SKELETON, offset: 0x6015d94, symbol: aVe2AndrossGateSkel }
+
+aVe2BaseAnim:
+  { type: SF64:ANIM, offset: 0x6015e54, symbol: aVe2BaseAnim }
+
+aVe2BaseSkel:
+  { type: SF64:SKELETON, offset: 0x6015f20, symbol: aVe2BaseSkel }
+
+D_VE2_6014D50:
+  { type: SF64:ENVIRONMENT, offset: 0x60162a0, symbol: D_VE2_6014D50 }
+
+D_VE2_6014D94:
+  { type: SF64:OBJECT_INIT, offset: 0x60162e4, symbol: D_VE2_6014D94 }
+
+D_VE2_6014FEC:
+  { type: SF64:COLPOLY, count: 250, offset: 0x601653c, symbol: D_VE2_6014FEC, mesh_symbol: D_VE2_OFFSET, mesh_name_offset: -5456 }
+
+aVe2TowerHitbox:
+  { type: SF64:HITBOX, offset: 0x6017bdc, symbol: aVe2TowerHitbox }
+
+aVe2BaseHitbox:
+  { type: SF64:HITBOX, offset: 0x6017c44, symbol: aVe2BaseHitbox }
+
+aVe2MountainHitbox:
+  { type: SF64:HITBOX, offset: 0x6017c64, symbol: aVe2MountainHitbox }
