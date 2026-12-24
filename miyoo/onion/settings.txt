@@ -1,0 +1,7 @@
+# Settings of Star Fox 64, only used with a European ROM.
+
+# Texts: auto (like Onion), en, de or fr
+LANGUAGE=auto
+
+# Voices: english or lylat (the animal language of the European version)
+VOICES=english

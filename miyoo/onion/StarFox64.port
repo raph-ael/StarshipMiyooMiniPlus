@@ -1,0 +1,20 @@
+#!/bin/sh
+# Standalone Ports Script Template
+
+# main configuration :
+GameName="Star Fox 64 (Port)"
+GameDir="StarFox64"
+GameExecutable="start.sh"
+# sf64.o2r is created by start.sh, so check for a file that is always there
+GameDataFile="starship.o2r"
+
+# additional configuration
+KillAudioserver=1
+PerformanceMode=1
+
+# specific to this port :
+Arguments=""
+
+# running command line :
+/mnt/SDCARD/Emu/PORTS/launch_standalone.sh "$GameName" "$GameDir" "$GameExecutable" "$Arguments" "$GameDataFile" "$KillAudioserver" "$PerformanceMode"
+
