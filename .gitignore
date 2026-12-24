@@ -1,0 +1,32 @@
+# Game data never belongs into this repository
+*.n64
+*.z64
+*.v64
+*.u64
+*.o2r
+*.otr
+*.sav
+*.bin
+*.mio0
+*.ppm
+/mods*/
+/src/assets/
+/src/eu/
+/src/jp/
+/src/cn/
+torch.hash.yml
+
+# Build products and downloads
+/miyoo/work/
+/miyoo/out/
+/build*/
+/properties.h
+*.log
+logs/
+starship.cfg.json
+imgui.ini
+__pycache__/
+.idea/
+.vs/
+.vscode/
+.DS_Store

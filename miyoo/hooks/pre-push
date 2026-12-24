@@ -1,0 +1,3 @@
+#!/bin/sh
+# Game data must never get into this repository
+exec python3 "$(git rev-parse --show-toplevel)/miyoo/check-no-gamedata.py" --history
