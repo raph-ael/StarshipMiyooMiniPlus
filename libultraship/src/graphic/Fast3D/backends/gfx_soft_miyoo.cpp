@@ -203,6 +203,25 @@ static void ClearPages() {
     }
 }
 
+static bool ReadMode() {
+    return sFb >= 0 && ioctl(sFb, FBIOGET_VSCREENINFO, &sVar) == 0 && ioctl(sFb, FBIOGET_FSCREENINFO, &sFix) == 0;
+}
+
+static bool HasTwoPages() { return sVar.yres_virtual >= sVar.yres * 2 && sVar.bits_per_pixel == 32; }
+
+// Onion keeps two pages of 32 bits, but another program may have left a different mode behind, for example after a crash
+static bool SetTwoPages() {
+    sVar.yres_virtual = sVar.yres * 2;
+    sVar.yoffset = 0;
+    sVar.bits_per_pixel = 32;
+    sVar.red = { 16, 8, 0 };
+    sVar.green = { 8, 8, 0 };
+    sVar.blue = { 0, 8, 0 };
+    sVar.transp = { 24, 8, 0 };
+    sVar.activate = FB_ACTIVATE_NOW;
+    return ioctl(sFb, FBIOPUT_VSCREENINFO, &sVar) == 0 && ReadMode() && HasTwoPages();
+}
+
 bool DisplayInit(int width, int height) {
     if (!InitSys()) {
         return false;
@@ -214,9 +233,9 @@ bool DisplayInit(int width, int height) {
         return false;
     }
     sFb = open("/dev/fb0", O_RDWR | O_CLOEXEC);
-    if (sFb < 0 || ioctl(sFb, FBIOGET_FSCREENINFO, &sFix) != 0 || ioctl(sFb, FBIOGET_VSCREENINFO, &sVar) != 0 ||
-        sVar.yres_virtual < sVar.yres * 2 || sVar.bits_per_pixel != 32) {
-        fprintf(stderr, "[miyoo] unexpected framebuffer\n");
+    if (!ReadMode() || (!HasTwoPages() && !SetTwoPages())) {
+        fprintf(stderr, "[miyoo] unexpected framebuffer: %ux%u, %u rows in memory, %u bits\n", sVar.xres, sVar.yres,
+                sVar.yres_virtual, sVar.bits_per_pixel);
         return false;
     }
     const int stride = (width + Fast::Soft::kStridePad + 15) & ~15;
