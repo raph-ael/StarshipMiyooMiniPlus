@@ -9,7 +9,7 @@
 If ROM dumps lie next to the repository (or in $SF64_ROMS, separated by ':'),
 all files are compared with their unpacked content as well.
 """
-import glob, hashlib, io, os, re, subprocess, sys, zipfile
+import glob, hashlib, io, os, re, struct, subprocess, sys, zipfile
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'tools'))
 sys.dont_write_bytecode = True
@@ -28,6 +28,12 @@ CHUNK = 64
 KNOWN = {l.split()[0] for l in open(os.path.join(ROOT, 'miyoo/tools/known-tables.txt')) if not l.startswith('#')}
 
 
+def is_counting(c):
+    """Nothing but 1, 2, 3 ... in 8, 16 or 32 bits: fonts and libraries have such tables, too"""
+    return any(all(b == a + 1 for a, b in zip(v, v[1:]))
+               for v in (struct.unpack(f, c) for f in ('64B', '>32H', '<32H', '>16I', '<16I')))
+
+
 def rom_index():
     paths = os.environ.get('SF64_ROMS', '').split(':') if os.environ.get('SF64_ROMS') else \
         [p for d in (ROOT, os.path.dirname(ROOT)) for e in ('n64', 'z64', 'v64') for p in glob.glob(glob.escape(d) + '/*.' + e)]
@@ -40,7 +46,7 @@ def rom_index():
         for part in [raw, z] + [x for _, x in segments(z)]:
             for i in range(0, len(part) - CHUNK, CHUNK):
                 c = part[i:i + CHUNK]
-                if len(set(c)) >= 14:
+                if len(set(c)) >= 14 and not is_counting(c):
                     index.add(c)
     return index, len(paths)
 
